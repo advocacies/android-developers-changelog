@@ -1,0 +1,13 @@
+diff --git a/docs/about/versions/android-3.1-highlights.md b/docs/about/versions/android-3.1-highlights.md
+index db5e362..c7b518b 100644
+--- a/docs/about/versions/android-3.1-highlights.md
++++ b/docs/about/versions/android-3.1-highlights.md
+@@ -203,7 +203,7 @@ when the Wi-Fi access point is connected, and may optionally be used by other
+ apps. The proxy and IP configuration is now backed up and restored across system
+ updates and resets.
+ 
+-To meet the needs of tablet users, the platform now allows a "encrypted
++To meet the needs of tablet users, the platform now allows an "encrypted
+ storage card" device policy to be accepted on devices with emulated storage
+ cards and encrypted primary storage.
+ 
