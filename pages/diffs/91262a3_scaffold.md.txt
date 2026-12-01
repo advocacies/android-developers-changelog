@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/components/scaffold.md b/docs/develop/ui/compose/components/scaffold.md
+index 020b064..d2370f1 100644
+--- a/docs/develop/ui/compose/components/scaffold.md
++++ b/docs/develop/ui/compose/components/scaffold.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/components/scaffold
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/compose/components/llms.txt
++
+ # Scaffold
+ 
+ In Material Design, a scaffold is a fundamental structure that provides a

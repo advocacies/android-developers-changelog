@@ -1,0 +1,13 @@
+diff --git a/docs/guide/navigation/navigation-3/recipes/retain.md b/docs/guide/navigation/navigation-3/recipes/retain.md
+index cfe3845..8a5b30e 100644
+--- a/docs/guide/navigation/navigation-3/recipes/retain.md
++++ b/docs/guide/navigation/navigation-3/recipes/retain.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/guide/navigation/navigation-3/recipes/retain
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/guide/navigation/navigation-3/llms.txt
++
+ # Retain Recipe
+ 
+ This recipe demonstrates how to retain values for items on the back stack.

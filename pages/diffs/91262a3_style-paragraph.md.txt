@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/text/style-paragraph.md b/docs/develop/ui/compose/text/style-paragraph.md
+index 013b25f..5911b1c 100644
+--- a/docs/develop/ui/compose/text/style-paragraph.md
++++ b/docs/develop/ui/compose/text/style-paragraph.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/text/style-paragraph
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/compose/text/llms.txt
++
+ This page describes how you can style text for your
+ paragraph. To set paragraph-level styling, you can configure parameters like
+ `textAlign` and `lineHeight` or define your own `ParagraphStyle`.

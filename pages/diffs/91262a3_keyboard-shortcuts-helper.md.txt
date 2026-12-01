@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/touch-input/keyboard-input/keyboard-shortcuts-helper.md b/docs/develop/ui/compose/touch-input/keyboard-input/keyboard-shortcuts-helper.md
+index f5bb624..4cff4ef 100644
+--- a/docs/develop/ui/compose/touch-input/keyboard-input/keyboard-shortcuts-helper.md
++++ b/docs/develop/ui/compose/touch-input/keyboard-input/keyboard-shortcuts-helper.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/touch-input/keyboard-input
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/compose/touch-input/llms.txt
++
+ Keyboard Shortcuts Helper enables users to discover keyboard shortcuts for the
+ platform and open apps. Publish your app's shortcuts in Keyboard Shortcuts Helper
+ to improve user productivity and ease of use.

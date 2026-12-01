@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/glance/glance-app-widget.md b/docs/develop/ui/compose/glance/glance-app-widget.md
+index 0d5857d..d54ecba 100644
+--- a/docs/develop/ui/compose/glance/glance-app-widget.md
++++ b/docs/develop/ui/compose/glance/glance-app-widget.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/glance/glance-app-widget
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/compose/glance/llms.txt
++
+ The following sections describe how to update `GlanceAppWidget` and manage its
+ state.
+ 

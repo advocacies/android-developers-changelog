@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/touch-input/pointer-input/understand-gestures.md b/docs/develop/ui/compose/touch-input/pointer-input/understand-gestures.md
+index a26b78b..a5a1053 100644
+--- a/docs/develop/ui/compose/touch-input/pointer-input/understand-gestures.md
++++ b/docs/develop/ui/compose/touch-input/pointer-input/understand-gestures.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/touch-input/pointer-input/
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/compose/touch-input/pointer-input/llms.txt
++
+ [Video](https://www.youtube.com/watch?v=1tkVjBxdGrk)
+ 
+ There are several terms and concepts that are important to understand

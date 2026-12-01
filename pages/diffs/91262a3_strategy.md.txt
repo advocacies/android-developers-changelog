@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/migrate/strategy.md b/docs/develop/ui/compose/migrate/strategy.md
+index 8dfbefb..0e331c3 100644
+--- a/docs/develop/ui/compose/migrate/strategy.md
++++ b/docs/develop/ui/compose/migrate/strategy.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/migrate/strategy
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/compose/migrate/llms.txt
++
+ [Video](https://www.youtube.com/watch?v=y10I6Suhvtc)
+ 
+ If you have an existing View-based app, you may not want to rewrite its entire

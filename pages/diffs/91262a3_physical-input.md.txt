@@ -1,0 +1,13 @@
+diff --git a/docs/develop/xr/jetpack-xr-sdk/glasses/physical-input.md b/docs/develop/xr/jetpack-xr-sdk/glasses/physical-input.md
+index 609c5e5..a64f827 100644
+--- a/docs/develop/xr/jetpack-xr-sdk/glasses/physical-input.md
++++ b/docs/develop/xr/jetpack-xr-sdk/glasses/physical-input.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/xr/jetpack-xr-sdk/glasses/physical-in
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/xr/jetpack-xr-sdk/llms.txt
++
+ <br />
+ 
+ 

@@ -1,0 +1,31 @@
+diff --git a/docs/develop/ui/compose/quick-guides/content/support-multiple-links.md b/docs/develop/ui/compose/quick-guides/content/support-multiple-links.md
+index 36a6c13..6f0591e 100644
+--- a/docs/develop/ui/compose/quick-guides/content/support-multiple-links.md
++++ b/docs/develop/ui/compose/quick-guides/content/support-multiple-links.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/quick-guides/content/suppo
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/compose/quick-guides/llms.txt
++
+ <br />
+ 
+ You can support multiple links in a single string of text to perform different
+@@ -20,7 +22,7 @@ higher.
+ 
+ ### Dependencies
+ 
+-<iframe src="https://android.devsite.google/frame/develop/ui/compose/quick-guides/content/support-multiple-links_c0e8dcc7f3ad3b99555a1d7352ddf5655e18bb6ebdb6b259b7456cdeee0069a7.frame" class="framebox inherit-locale " allow="clipboard-write https://android.devsite.google" allowfullscreen is-upgraded></iframe>
++<iframe src="https://android.devsite.google/frame/develop/ui/compose/quick-guides/content/support-multiple-links_3d9573b58b517f66871f0fcd6b42c2ac6ca01b3312b7b968dc68607bd4a2d9ae.frame" class="framebox inherit-locale " allow="clipboard-write https://android.devsite.google" allowfullscreen is-upgraded></iframe>
+ 
+ ## Display multiple links in a single string
+ 
+@@ -74,7 +76,7 @@ broader Android development goals:
+ 
+ ### Display text
+ 
+-Text is a central piece of any UI. Find out different ways you can present text in your app to provide a delightful user experience. [Quick guide collection](https://developer.android.com/develop/ui/compose/quick-guides/collections/display-text) ![](https://developer.android.com/static/images/picto-icons/help.svg)
++Text is a central piece of any UI. Find out different ways you can present text in your app to provide a delightful user experience. [Quick guide collection](https://developer.android.com/develop/ui/compose/quick-guides/collections/display-text.md.txt) ![](https://developer.android.com/static/images/picto-icons/help.svg)
+ 
+ ## Have questions or feedback
+ 

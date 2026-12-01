@@ -1,0 +1,46 @@
+diff --git a/docs/develop/ui/compose/quick-guides/content/create-bottom-sheet.md b/docs/develop/ui/compose/quick-guides/content/create-bottom-sheet.md
+index b69835a..7ad1ab1 100644
+--- a/docs/develop/ui/compose/quick-guides/content/create-bottom-sheet.md
++++ b/docs/develop/ui/compose/quick-guides/content/create-bottom-sheet.md
+@@ -4,16 +4,15 @@ url: https://developer.android.com/develop/ui/compose/quick-guides/content/creat
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/compose/quick-guides/llms.txt
++
+ <br />
+ 
+ A bottom sheet shows secondary content, anchored to the bottom of the screen.
+ 
+ ## Results
+ 
+-![](https://developer.android.com/static/develop/ui/compose/images/layouts/material/m3-bottom-sheet.png)
+-**Figure 1.** A standard bottom sheet (left) and a modal bottom sheet (right).
+-
+-<br />
++![Two bottom sheets with drag handles anchored to the bottom of a phone screen](https://developer.android.com/static/develop/ui/compose/images/layouts/material/m3-bottom-sheet.png) **Figure 1.** A standard bottom sheet (left) and a modal bottom sheet (right).
+ 
+ ## Version compatibility
+ 
+@@ -22,18 +21,18 @@ higher.
+ 
+ ### Dependencies
+ 
+-<iframe src="https://android.devsite.google/frame/develop/ui/compose/quick-guides/content/create-bottom-sheet_2519fd3fbb696c8d700357eb8e799d84d0caaa5d9a7dd3ddcb421fcba3615386.frame" class="framebox inherit-locale " allow="clipboard-write https://android.devsite.google" allowfullscreen is-upgraded></iframe>
++<iframe src="https://android.devsite.google/frame/develop/ui/compose/quick-guides/content/create-bottom-sheet_630dc3fda361b26b3f06afc462e52e395d9965e06f499e54a9885213163de133.frame" class="framebox inherit-locale " allow="clipboard-write https://android.devsite.google" allowfullscreen is-upgraded></iframe>
+ 
+ ## Implement a bottom sheet
+ 
+ To implement a [bottom sheet](https://m3.material.io/components/bottom-sheets/overview), use the [`ModalBottomSheet`](https://developer.android.com/reference/kotlin/androidx/compose/material3/ModalBottomSheet.composable.md.txt)
+ composable:
+-<iframe src="https://android.devsite.google/frame/develop/ui/compose/quick-guides/content/create-bottom-sheet_862f12752f4b5cabc3a2d6d6a3dffbdf8fb8bd31c6d5cf1376d12b4f39c3c654.frame" class="framebox inherit-locale " allow="clipboard-write https://android.devsite.google" allowfullscreen is-upgraded></iframe>
++<iframe src="https://android.devsite.google/frame/develop/ui/compose/quick-guides/content/create-bottom-sheet_90e0eb60ad318caa399eed4a432ae967caacdd285a60665284e20659aeffda5b.frame" class="framebox inherit-locale " allow="clipboard-write https://android.devsite.google" allowfullscreen is-upgraded></iframe>
+ 
+ ## Expand and collapse the sheet
+ 
+ To expand and collapse the sheet, use [`SheetState`](https://developer.android.com/reference/kotlin/androidx/compose/material3/SheetState.md.txt):
+-<iframe src="https://android.devsite.google/frame/develop/ui/compose/quick-guides/content/create-bottom-sheet_c3746e1926c431ffd4e0e703439a9ad70adcff63ed5f7fca95f2e9a6ddba5309.frame" class="framebox inherit-locale " allow="clipboard-write https://android.devsite.google" allowfullscreen is-upgraded></iframe>
++<iframe src="https://android.devsite.google/frame/develop/ui/compose/quick-guides/content/create-bottom-sheet_3a77c9befaaddf7c3e9b4a8ed07fb1d15749a2545246cc1d7a646ccf43beb8d3.frame" class="framebox inherit-locale " allow="clipboard-write https://android.devsite.google" allowfullscreen is-upgraded></iframe>
+ 
+ ### Key points
+ 

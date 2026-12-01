@@ -1,0 +1,13 @@
+diff --git a/docs/develop/background-work/background-tasks/awake/wakelock/release.md b/docs/develop/background-work/background-tasks/awake/wakelock/release.md
+index bfa744a..94ce22c 100644
+--- a/docs/develop/background-work/background-tasks/awake/wakelock/release.md
++++ b/docs/develop/background-work/background-tasks/awake/wakelock/release.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/background-work/background-tasks/awak
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/background-work/background-tasks/awake/wakelock/llms.txt
++
+ This page describes how to release a wake lock held by your app.
+ It's important to release a wake lock as soon as your app is
+ finished using it to avoid draining the battery.

@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/touch-input/user-interactions/migrate-indication-ripple.md b/docs/develop/ui/compose/touch-input/user-interactions/migrate-indication-ripple.md
+index 7cedfac..f10e4b0 100644
+--- a/docs/develop/ui/compose/touch-input/user-interactions/migrate-indication-ripple.md
++++ b/docs/develop/ui/compose/touch-input/user-interactions/migrate-indication-ripple.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/touch-input/user-interacti
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/compose/touch-input/llms.txt
++
+ To improve composition performance of interactive components that use
+ `Modifier.clickable`, we've introduced new APIs. These APIs allow for more
+ efficient `Indication` implementations, such as ripples.

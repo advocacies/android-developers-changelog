@@ -1,0 +1,13 @@
+diff --git a/docs/courses/quizzes/android-basics-compose-unit-6-pathway-1/android-basics-compose-unit-6-pathway-1.md b/docs/courses/quizzes/android-basics-compose-unit-6-pathway-1/android-basics-compose-unit-6-pathway-1.md
+index f6512b2..db93790 100644
+--- a/docs/courses/quizzes/android-basics-compose-unit-6-pathway-1/android-basics-compose-unit-6-pathway-1.md
++++ b/docs/courses/quizzes/android-basics-compose-unit-6-pathway-1/android-basics-compose-unit-6-pathway-1.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/courses/quizzes/android-basics-compose-unit-6
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/courses/llms.txt
++
+ # Introduction to SQL
+ 
+ <br />

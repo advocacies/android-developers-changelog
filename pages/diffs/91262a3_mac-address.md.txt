@@ -1,0 +1,13 @@
+diff --git a/docs/about/versions/11/privacy/mac-address.md b/docs/about/versions/11/privacy/mac-address.md
+index 5a9d2b0..efdb7a4 100644
+--- a/docs/about/versions/11/privacy/mac-address.md
++++ b/docs/about/versions/11/privacy/mac-address.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/about/versions/11/privacy/mac-address
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/about/versions/11/privacy/llms.txt
++
+ Android 11 introduces changes related to MAC addresses. These
+ changes affect apps only if they target Android 11. For more
+ information on these changes, see [Android

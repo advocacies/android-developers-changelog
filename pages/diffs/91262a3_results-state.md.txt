@@ -1,0 +1,13 @@
+diff --git a/docs/guide/navigation/navigation-3/recipes/results-state.md b/docs/guide/navigation/navigation-3/recipes/results-state.md
+index 91fcafd..2c6881a 100644
+--- a/docs/guide/navigation/navigation-3/recipes/results-state.md
++++ b/docs/guide/navigation/navigation-3/recipes/results-state.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/guide/navigation/navigation-3/recipes/results
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/guide/navigation/navigation-3/llms.txt
++
+ # Returning a Result (State-Based)
+ 
+ This recipe demonstrates how to return a result from one screen to a previous screen using a state-based approach.

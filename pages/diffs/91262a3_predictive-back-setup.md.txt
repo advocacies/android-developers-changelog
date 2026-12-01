@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/system/predictive-back-setup.md b/docs/develop/ui/compose/system/predictive-back-setup.md
+index 6e45aad..a3a4b82 100644
+--- a/docs/develop/ui/compose/system/predictive-back-setup.md
++++ b/docs/develop/ui/compose/system/predictive-back-setup.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/system/predictive-back-set
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/llms.txt
++
+ Predictive back and system animations are enabled by default. If your app
+ intercepts the back event and you haven't migrated to predictive back,
+ [update your app to use supported back navigation APIs](https://developer.android.com/guide/navigation/custom-back/predictive-back-gesture.md.txt#update-custom).

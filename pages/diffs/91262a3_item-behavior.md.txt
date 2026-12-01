@@ -1,0 +1,13 @@
+diff --git a/docs/develop/adaptive-apps/guides/flexbox/item-behavior.md b/docs/develop/adaptive-apps/guides/flexbox/item-behavior.md
+index 06dee83..c569ad0 100644
+--- a/docs/develop/adaptive-apps/guides/flexbox/item-behavior.md
++++ b/docs/develop/adaptive-apps/guides/flexbox/item-behavior.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/adaptive-apps/guides/flexbox/item-beh
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/adaptive-apps/guides/flexbox/llms.txt
++
+ Use `Modifier.flex` to control how an item changes size, order, and is aligned
+ inside a `FlexBox`.
+ 

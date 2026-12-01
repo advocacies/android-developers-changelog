@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/touch-input/focus/focus-target.md b/docs/develop/ui/compose/touch-input/focus/focus-target.md
+index 998e70b..6e347b0 100644
+--- a/docs/develop/ui/compose/touch-input/focus/focus-target.md
++++ b/docs/develop/ui/compose/touch-input/focus/focus-target.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/touch-input/focus/focus-ta
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/compose/touch-input/focus/llms.txt
++
+ A focus target is a UI element that keyboard focus can move to. Users can move
+ keyboard focus with the <kbd>Tab</kbd> key or directional (arrow) keys:
+ 

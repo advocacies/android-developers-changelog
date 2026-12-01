@@ -1,0 +1,17 @@
+diff --git a/docs/podcasts/apps-games-insights/archive.md b/docs/podcasts/apps-games-insights/archive.md
+index fccb263..309e392 100644
+--- a/docs/podcasts/apps-games-insights/archive.md
++++ b/docs/podcasts/apps-games-insights/archive.md
+@@ -4,8 +4,8 @@ url: https://developer.android.com/podcasts/apps-games-insights/archive
+ source: md.txt
+ ---
+ 
+-# Apps, Games, & Insights Archive
++> Documentation index: https://developer.android.com/podcasts/apps-games-insights/llms.txt
+ 
+ ### Apps, Games, \& Insights Archive
+ 
+-[\< Learn more about the podcast](http://developer.android.com/podcasts/apps-games-insights)
+\ No newline at end of file
++[\< Learn more about the podcast](http://developer.android.com/podcasts/apps-games-insights.md.txt)
+\ No newline at end of file

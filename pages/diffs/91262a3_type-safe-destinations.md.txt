@@ -1,0 +1,93 @@
+diff --git a/docs/guide/navigation/type-safe-destinations.md b/docs/guide/navigation/type-safe-destinations.md
+index f4bf33c..c61682a 100644
+--- a/docs/guide/navigation/type-safe-destinations.md
++++ b/docs/guide/navigation/type-safe-destinations.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/guide/navigation/type-safe-destinations
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/guide/navigation/llms.txt
++
+ This guide outlines the process of replacing string-based routes with
+ serializable Kotlin types to achieve compile-time safety and eliminate runtime
+ crashes caused by typos or incorrect argument types.
+@@ -45,17 +47,19 @@ const val ROUTE_PROFILE = "profile/{userId}"
+ 
+ **After (type safe):**
+ 
++
+ ```kotlin
+-import kotlinx.serialization.Serializable
++// import kotlinx.serialization.Serializable
+ 
+ @Serializable
+ data object Home
+ 
+ @Serializable
+ data class Profile(val userId: String)
+-
+ ```
+ 
++<br />
++
+ ## Step 2: Update the NavHost Configuration
+ 
+ Update your `NavHost` to use the new generic types in the `composable` and
+@@ -103,11 +107,13 @@ navController.navigate("profile/user123")
+ 
+ **After:**
+ 
++
+ ```kotlin
+ navController.navigate(Profile(userId = "user123"))
+-
+ ```
+ 
++<br />
++
+ ## Step 4: Accessing Arguments in ViewModels
+ 
+ If you use a `ViewModel`, you can now extract the route object directly from the
+@@ -131,24 +137,28 @@ class ProfileViewModel(
+ If you need to pass complex data classes (not just primitives), you must define
+ a custom `NavType`.
+ 
+-1. **Create the Custom Type** : \`\`\`kotlin val SearchFilterType = object : NavType(isNullableAllowed = false) { override fun get(bundle: Bundle, key: String): SearchFilter? = Json.decodeFromString(bundle.getString(key) ?: return null)
+-
+-    override fun parseValue(value: String): SearchFilter =
+-        Json.decodeFromString(Uri.decode(value))
++1. **Create the Custom Type**:
+ 
+-    override fun put(bundle: Bundle, key: String, value: SearchFilter) {
+-        bundle.putString(key, Json.encodeToString(value))
+-    }
+-
+-}
++   ```kotlin
++   val SearchFilterType = object : NavType<SearchFilter>(isNullableAllowed = false) {
++       override fun get(bundle: Bundle, key: String): SearchFilter? =
++           Json.decodeFromString(bundle.getString(key) ?: return null)
+ 
++       override fun parseValue(value: String): SearchFilter =
++           Json.decodeFromString(Uri.decode(value))
+ 
++       override fun put(bundle: Bundle, key: String, value: SearchFilter) {
++           bundle.putString(key, Json.encodeToString(value))
++       }
++   }
++   ```
++2. **Register it in the Graph**:
+ 
+-    2. **Register it in the Graph**:
+-    ```kotlin
+-    composable<Search>(
+-        typeMap = mapOf(typeOf<SearchFilter>() to SearchFilterType)
+-    ) { ... }
++   ```kotlin
++   composable<Search>(
++       typeMap = mapOf(typeOf<SearchFilter>() to SearchFilterType)
++   ) { ... }
++   ```
+ 
+ ## Best practices and tips
+ 

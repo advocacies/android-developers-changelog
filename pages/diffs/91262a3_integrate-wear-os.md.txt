@@ -1,0 +1,13 @@
+diff --git a/docs/health-and-fitness/fitness/basic-app/integrate-wear-os.md b/docs/health-and-fitness/fitness/basic-app/integrate-wear-os.md
+index 0b89935..a8ed6af 100644
+--- a/docs/health-and-fitness/fitness/basic-app/integrate-wear-os.md
++++ b/docs/health-and-fitness/fitness/basic-app/integrate-wear-os.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/health-and-fitness/fitness/basic-app/integrat
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/health-and-fitness/fitness/llms.txt
++
+ Enhance your app's health and fitness experience by expanding it onto wearable
+ devices powered by [Wear OS](https://developer.android.com/wear).
+ 

@@ -1,0 +1,13 @@
+diff --git a/docs/guide/navigation/navigation-3/recipes/deeplinks-syntheticbackstack.md b/docs/guide/navigation/navigation-3/recipes/deeplinks-syntheticbackstack.md
+index 60423cf..a4fa098 100644
+--- a/docs/guide/navigation/navigation-3/recipes/deeplinks-syntheticbackstack.md
++++ b/docs/guide/navigation/navigation-3/recipes/deeplinks-syntheticbackstack.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/guide/navigation/navigation-3/recipes/deeplin
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/guide/navigation/navigation-3/llms.txt
++
+ # Deep Link Synthetic BackStack Recipe
+ 
+ This recipe demonstrates how to apply the principles of navigation in the context of deep links by

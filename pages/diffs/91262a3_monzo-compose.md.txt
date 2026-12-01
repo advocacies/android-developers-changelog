@@ -1,0 +1,13 @@
+diff --git a/docs/stories/apps/monzo-compose.md b/docs/stories/apps/monzo-compose.md
+index f4b27d7..545b8ba 100644
+--- a/docs/stories/apps/monzo-compose.md
++++ b/docs/stories/apps/monzo-compose.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/stories/apps/monzo-compose
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/stories/llms.txt
++
+ [Monzo](https://monzo.com/) is a bank and app offering
+ digital financial services. Their mission is to make money work
+ for everyone. Monzo's design system started to deviate from Material Design so

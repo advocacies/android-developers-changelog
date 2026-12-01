@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/kotlin.md b/docs/develop/ui/compose/kotlin.md
+index b9db2d0..f8aea50 100644
+--- a/docs/develop/ui/compose/kotlin.md
++++ b/docs/develop/ui/compose/kotlin.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/kotlin
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/llms.txt
++
+ Jetpack Compose is built around Kotlin. In some cases, Kotlin provides special
+ idioms that make it easier to write good Compose code. If you think in another
+ programming language and mentally translate that language to Kotlin, you're

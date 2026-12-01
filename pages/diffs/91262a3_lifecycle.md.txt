@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/lifecycle.md b/docs/develop/ui/compose/lifecycle.md
+index 7136f66..9ed15e0 100644
+--- a/docs/develop/ui/compose/lifecycle.md
++++ b/docs/develop/ui/compose/lifecycle.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/lifecycle
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/llms.txt
++
+ In this page, you'll learn about the lifecycle of a composable and
+ how Compose decides whether a composable needs recomposition.
+ 

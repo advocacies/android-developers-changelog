@@ -1,0 +1,13 @@
+diff --git a/docs/training/wearables/compose.md b/docs/training/wearables/compose.md
+index 3558dc4..c680e97 100644
+--- a/docs/training/wearables/compose.md
++++ b/docs/training/wearables/compose.md
+@@ -139,7 +139,7 @@ dependencies:
+ ```kotlin
+ dependencies {
+ 
+-    val composeBom = platform("androidx.compose:compose-bom:2026.09.00")
++    val composeBom = platform("androidx.compose:compose-bom:2026.11.01")
+ 
+     // General compose dependencies
+     implementation(composeBom)

@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/system/insets-views-compose.md b/docs/develop/ui/compose/system/insets-views-compose.md
+index d7c2c82..e6da2e2 100644
+--- a/docs/develop/ui/compose/system/insets-views-compose.md
++++ b/docs/develop/ui/compose/system/insets-views-compose.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/system/insets-views-compos
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/llms.txt
++
+ If your app contains both Compose and View code, you may need to be explicit
+ about which system insets each one should consume and ensure that insets are
+ dispatched to sibling views.

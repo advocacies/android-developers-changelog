@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/views/appwidgets/host.md b/docs/develop/ui/views/appwidgets/host.md
+index 9f8d38a..5861ade 100644
+--- a/docs/develop/ui/views/appwidgets/host.md
++++ b/docs/develop/ui/views/appwidgets/host.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/views/appwidgets/host
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/views/appwidgets/llms.txt
++
+ The Android home screen, available on most Android-powered devices, lets the
+ user embed [app widgets](https://developer.android.com/guide/topics/appwidgets/overview) (or *widgets* ) for
+ quick access to content. If you're building a home screen replacement or a

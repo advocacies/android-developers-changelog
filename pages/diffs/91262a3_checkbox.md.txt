@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/components/checkbox.md b/docs/develop/ui/compose/components/checkbox.md
+index 812cc23..b95b32a 100644
+--- a/docs/develop/ui/compose/components/checkbox.md
++++ b/docs/develop/ui/compose/components/checkbox.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/components/checkbox
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/compose/components/llms.txt
++
+ Checkboxes let users select one or more items from a list. You might use a
+ checkbox to let the user do the following:
+ 

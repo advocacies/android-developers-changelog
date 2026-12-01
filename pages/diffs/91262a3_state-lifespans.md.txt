@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/state-lifespans.md b/docs/develop/ui/compose/state-lifespans.md
+index ba8fa47..cab16c5 100644
+--- a/docs/develop/ui/compose/state-lifespans.md
++++ b/docs/develop/ui/compose/state-lifespans.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/state-lifespans
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/ui/llms.txt
++
+ In Jetpack Compose, composable functions often hold state using the `remember`
+ function. Values that are remembered can be reused across recompositions, as
+ explained in [State and Jetpack Compose](https://developer.android.com/develop/ui/compose/state.md.txt).

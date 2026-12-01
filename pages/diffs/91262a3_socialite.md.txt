@@ -1,0 +1,13 @@
+diff --git a/docs/ai/samples/socialite.md b/docs/ai/samples/socialite.md
+index d9fccc0..4b9f938 100644
+--- a/docs/ai/samples/socialite.md
++++ b/docs/ai/samples/socialite.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/ai/samples/socialite
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/ai/samples/llms.txt
++
+ ![Animated screenshot showing the SociaLite chatbot in
+ action](https://developer.android.com/static/images/ai/socialite-ai-chat.gif)
+ 

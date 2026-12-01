@@ -1,0 +1,13 @@
+diff --git a/docs/develop/xr/jetpack-xr-sdk/optimize-environment-assets.md b/docs/develop/xr/jetpack-xr-sdk/optimize-environment-assets.md
+index 8dfa6c5..b1a0821 100644
+--- a/docs/develop/xr/jetpack-xr-sdk/optimize-environment-assets.md
++++ b/docs/develop/xr/jetpack-xr-sdk/optimize-environment-assets.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/xr/jetpack-xr-sdk/optimize-environmen
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/develop/xr/jetpack-xr-sdk/llms.txt
++
+ <br />
+ 
+ 

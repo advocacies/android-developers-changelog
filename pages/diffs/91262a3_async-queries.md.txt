@@ -1,0 +1,13 @@
+diff --git a/docs/training/data-storage/room/async-queries.md b/docs/training/data-storage/room/async-queries.md
+index d0a180e..ba80718 100644
+--- a/docs/training/data-storage/room/async-queries.md
++++ b/docs/training/data-storage/room/async-queries.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/training/data-storage/room/async-queries
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/training/data-storage/room/llms.txt
++
+ To prevent queries from blocking the UI, Room doesn't support database access
+ on the main thread. This restriction means you must make your [DAO queries](https://developer.android.com/training/data-storage/room/accessing-data.md.txt)
+ asynchronous. The Room library includes integrations with several frameworks to

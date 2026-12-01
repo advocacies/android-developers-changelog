@@ -1,0 +1,13 @@
+diff --git a/docs/training/app-links/tools.md b/docs/training/app-links/tools.md
+index 7f6ef7e..7239330 100644
+--- a/docs/training/app-links/tools.md
++++ b/docs/training/app-links/tools.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/training/app-links/tools
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/training/app-links/llms.txt
++
+ You can use these tools to simplify and manage your App Links.
+ 
+ ## Android Studio App Links Assistant

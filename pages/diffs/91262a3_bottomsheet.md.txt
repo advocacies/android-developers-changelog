@@ -1,0 +1,13 @@
+diff --git a/docs/guide/navigation/navigation-3/recipes/bottomsheet.md b/docs/guide/navigation/navigation-3/recipes/bottomsheet.md
+index f691c09..ef8e80a 100644
+--- a/docs/guide/navigation/navigation-3/recipes/bottomsheet.md
++++ b/docs/guide/navigation/navigation-3/recipes/bottomsheet.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/guide/navigation/navigation-3/recipes/bottoms
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/guide/navigation/navigation-3/llms.txt
++
+ # Bottom Sheet Recipe
+ 
+ This recipe demonstrates how to display a destination as a modal bottom sheet.

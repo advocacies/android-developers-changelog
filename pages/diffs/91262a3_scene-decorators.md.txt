@@ -1,0 +1,13 @@
+diff --git a/docs/guide/navigation/navigation-3/scenes/scene-decorators.md b/docs/guide/navigation/navigation-3/scenes/scene-decorators.md
+index 1c99875..23b312c 100644
+--- a/docs/guide/navigation/navigation-3/scenes/scene-decorators.md
++++ b/docs/guide/navigation/navigation-3/scenes/scene-decorators.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/guide/navigation/navigation-3/scenes/scene-de
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/guide/navigation/navigation-3/scenes/llms.txt
++
+ Scene decorators let you modify the scene calculated by your app's [scene
+ strategy](https://developer.android.com/guide/navigation/navigation-3/scenes#understand-scene). In effect, they are used for a second phase of constructing the
+ content that's displayed by a [`NavDisplay`](https://developer.android.com/reference/kotlin/androidx/navigation3/ui/package-summary.md.txt#top-level-functions-summary).

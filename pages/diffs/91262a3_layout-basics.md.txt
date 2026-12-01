@@ -1,0 +1,13 @@
+diff --git a/docs/design/ui/mobile/guides/layout-and-content/layout-basics.md b/docs/design/ui/mobile/guides/layout-and-content/layout-basics.md
+index 433c5b1..8ea016b 100644
+--- a/docs/design/ui/mobile/guides/layout-and-content/layout-basics.md
++++ b/docs/design/ui/mobile/guides/layout-and-content/layout-basics.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/design/ui/mobile/guides/layout-and-content/la
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/design/ui/mobile/llms.txt
++
+ ![Hero layout basics illustration](https://developer.android.com/static/images/design/ui/mobile/layout-basics-hero.png)
+ 
+ A layout defines the visual structure for a user to interface with your app,
