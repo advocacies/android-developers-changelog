@@ -4,6 +4,8 @@ url: https://developer.android.com/health-and-fitness/health-connect/aggregate-d
 source: md.txt
 ---
 
+> Documentation index: https://developer.android.com/health-and-fitness/health-connect/llms.txt
+
 Aggregating data in Health Connect includes basic aggregations or aggregating
 data into buckets. The following workflows show you how to do both.
 

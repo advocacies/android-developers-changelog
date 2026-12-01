@@ -119,7 +119,7 @@ this behavior is expected and appropriate.
 A useful capability of all feature modules is the ability to uninstall
 them, individually. If a feature module is no longer being used, you can reduce
 the size of your app on a user's device by requesting Google Play to
-[uninstall that module](https://developer.android.com/guide/playcore/dynamic-delivery#uninstall_modules).
+[uninstall that module](https://developer.android.com/guide/playcore/feature-delivery/on-demand.md.txt#uninstall_modules).
 
 For example, your app may have a robust onboarding flow, perhaps containing rich
 media. After a user has completed the onboarding flow, or after they've been

@@ -4,6 +4,8 @@ url: https://developer.android.com/courses/pathways/passkeys
 source: md.txt
 ---
 
+> Documentation index: https://developer.android.com/courses/llms.txt
+
 # Passkeys on Android and other platforms
 
 
@@ -83,4 +85,4 @@ This session will detail the benefits of passkeys, how to use them to deliver st
 ## Quiz
 
 Test your knowledge and earn your Passkeys badge.
-[Take the quiz](https://developer.android.com/courses/quizzes/passkeys)
+[Take the quiz](https://developer.android.com/courses/quizzes/passkeys.md.txt)

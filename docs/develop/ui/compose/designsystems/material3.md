@@ -4,6 +4,8 @@ url: https://developer.android.com/develop/ui/compose/designsystems/material3
 source: md.txt
 ---
 
+> Documentation index: https://developer.android.com/develop/ui/compose/designsystems/llms.txt
+
 Jetpack Compose offers an implementation of Material You and
 [Material 3 Expressive](https://m3.material.io/), the next evolution of Material Design. M3 Expressive
 is an expansion of Material Design 3, including research-backed updates to
