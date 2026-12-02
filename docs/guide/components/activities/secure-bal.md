@@ -202,7 +202,7 @@ myIntentSender.sendIntent(context, code, intent, onFinished, handler,
         requiredPermission, options.toBundle())
 ```
 
-- Using [ActivityResultLauncher\<IntentSenderRequest\>](https://developer.android.com/reference/kotlin/androidx/activity/result/ActivityResultLauncher.md.txt): This AndroidX API uses [Context.startIntentSender()internally](https://developer.android.com/reference/android/content/Context.md.txt#startIntentSender(android.content.IntentSender,%20android.content.Intent,%20int,%20int,%20int,%20android.os.Bundle)) and is therefore affected by BAL restrictions.
+- Using [ActivityResultLauncher\<IntentSenderRequest\>](https://developer.android.com/reference/kotlin/androidx/activity/result/ActivityResultLauncher.md.txt): This AndroidX API uses [Context.startIntentSender() internally](https://developer.android.com/reference/android/content/Context.md.txt#startIntentSender(android.content.IntentSender,%20android.content.Intent,%20int,%20int,%20int,%20android.os.Bundle)) and is therefore affected by BAL restrictions.
 
 ## Sequence Diagram: BAL Restrictions
 

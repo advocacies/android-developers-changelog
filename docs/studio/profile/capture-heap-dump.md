@@ -193,7 +193,7 @@ You can also trigger a memory leak in one of the following ways:
 - Switch between your app and another app while in different activity states. For example, navigate to the home screen, then return to your app.
 
 > [!TIP]
-> **Tip:** You can also conduct UI testing using [App Crawler](https://developer.android.com/studio/test/other-testing-tools/app-crawler) or [UI Automator](https://developer.android.com/training/testing/other-components/ui-automator.md.txt).
+> **Tip:** You can also conduct UI testing using [UI Automator](https://developer.android.com/training/testing/other-components/ui-automator.md.txt).
 
 ## Export and import a heap dump recording
 

@@ -85,4 +85,4 @@ This session will detail the benefits of passkeys, how to use them to deliver st
 ## Quiz
 
 Test your knowledge and earn your Passkeys badge.
-[Take the quiz](https://developer.android.com/courses/quizzes/passkeys.md.txt)
+[Take the quiz](https://developer.android.com/courses/quizzes/passkeys)

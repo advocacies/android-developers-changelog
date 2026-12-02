@@ -59,4 +59,4 @@ Learn how to implement best practices for content labeling, touch target impleme
 ## Make your Android app accessible quiz
 
 Test your knowledge earn a badge.
-[Take the quiz](https://developer.android.com/courses/quizzes/make-your-android-app-accessible/accessibility-on-android.md.txt)
+[Take the quiz](https://developer.android.com/courses/quizzes/make-your-android-app-accessible/accessibility-on-android)

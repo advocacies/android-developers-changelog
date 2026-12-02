@@ -14,6 +14,19 @@ needs to be issued and verified to assert the authenticity of an entity.
 
 The Verifier API is supported on Android 9 (API level 28) and higher.
 
+
+## Android skills
+
+[View on GitHub](https://github.com/android/skills/tree/main/identity/digital-credentials/credential-verifier)
+
+### Request and verify digital credentials
+
+Use the credential-verifier [Android skill](https://developer.android.com/tools/agents/android-skills.md.txt) to request and verify ISO mdoc and SD-JWT credentials with Jetpack Credential Manager. To install the skill from the [Android CLI](https://developer.android.com/tools/agents/android-cli.md.txt), run:
+
+    android skills add credential-verifier
+
+<br />
+
 ## Implementation
 
 To verify digital credentials in your Android project, do the following:

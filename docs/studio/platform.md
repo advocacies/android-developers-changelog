@@ -70,6 +70,8 @@ Click the gutter icon next to any module to build it, or run and debug test modu
 Create and manage multidevice Cuttlefish virtual device setups in **Device Manager** using your local AOSP checkout.
 
 Use built-in Cuttlefish multi-screen display mirroring in the dedicated **Cuttlefish** tool window---built for multi-display Android Automotive OS (AAOS) and Software-Defined Vehicle (SDV) development.
+
+Compare prebuilt cloud workstation and local Linux setups for AAOS and SDV. For more information, see [Development environment](https://source.android.com/docs/automotive/sdv/getting-started/development-environment) on source.android.com.
 [Manage Cuttlefish devices](https://developer.android.com/studio/platform/projects.md.txt#cuttlefish-devices) ![Cuttlefish virtual device management and multi-screen mirroring in ASfP](https://developer.android.com/static/studio/platform/images/asfp_cuttlefish_mirroring.png) Develop
 
 ### Rust language support

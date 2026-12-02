@@ -36,7 +36,7 @@ Games.
 > **Warning:** Make sure to remove the `<IsDeveloperMode>` tag before publishing your game.
 
 Enable developer mode for your application by setting `IsDeveloperMode` to
-`true` inside of the your application's `manifest.xml`.
+`true` inside of your application's `manifest.xml`.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -53,7 +53,7 @@ Enable developer mode for your application by setting `IsDeveloperMode` to
 > [!WARNING]
 > **Warning:** The early access partner GUID is a secret. Don't share this value.
 
-Enable early access on the device where your are testing by setting the
+Enable early access on the device where you are testing by setting the
 `EarlyAccessPartnerGuid` string value under the
 `HKLM\Software\Google\Play Games Services\EarlyAccessPartnerGuid` registry key.
 

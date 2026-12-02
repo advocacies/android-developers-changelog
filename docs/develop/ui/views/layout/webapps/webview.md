@@ -13,6 +13,12 @@ doesn't include the features of a fully developed web browser, such as
 navigation controls or an address bar. All `WebView` does, by default, is show a
 web page.
 
+This document describes how to get started with `WebView`, how to bind
+JavaScript from your web page to client-side code in your Android app, how to
+handle page navigation, and how to manage windows when using `WebView`.
+
+## When to use WebView
+
 `WebView` can help you provide information in your app that you might need to
 update, such as an end-user agreement or a user guide. Within your Android app,
 you can create an [`Activity`](https://developer.android.com/reference/android/app/Activity.md.txt) that contains a
@@ -25,10 +31,6 @@ page with all the user data, rather than performing a network request, then
 parsing the data and rendering it in an Android layout. Instead, you can design
 a web page that's tailored for Android-powered devices and then implement a
 `WebView` in your Android app that loads the web page.
-
-This document describes how to get started with `WebView`, how to bind
-JavaScript from your web page to client-side code in your Android app, how to
-handle page navigation, and how to manage windows when using `WebView`.
 
 ## Work with WebView on earlier versions of Android
 
@@ -43,7 +45,7 @@ Add it to your `build.gradle` file as follows:
 
 ```kotlin
 dependencies {
-    implementation("androidx.webkit:webkit:1.8.0")
+    implementation("androidx.webkit:webkit:1.18.0")
 }
 ```
 
@@ -51,7 +53,7 @@ dependencies {
 
 ```groovy
 dependencies {
-    implementation ("androidx.webkit:webkit:1.8.0")
+    implementation ("androidx.webkit:webkit:1.18.0")
 }
 ```
 

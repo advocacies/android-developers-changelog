@@ -89,7 +89,7 @@ development, see [Standalone versus Non-Standalone Wear OS Apps](https://develop
 ## Development validation
 
 To prepare for a successful launch on Wear OS, review the [Wear OS development
-resources](https://developer.android.com/training/wearables) and the [Wear OS design](https://developer.android.com/design/ui/wear.md.txt) guidance, and verify that your app
+resources](https://developer.android.com/training/wearables) and the [Wear OS design](https://developer.android.com/design/ui/wear) guidance, and verify that your app
 adheres to the [Wear OS quality standards](https://developer.android.com/docs/quality-guidelines/wear-app-quality.md.txt).
 
 ### Valid packaging
@@ -147,7 +147,7 @@ The following sections provide an overview of how to publish and distribute your
 Wear OS app using the [Play Console](https://play.google.com/console/). For more detailed instructions, refer
 to the steps in [Prepare and stage a release](https://support.google.com/googleplay/android-developer/answer/9859348).
 
-If you are new to the Play Console, use the [Google Play Console overview](https://developer.android.com/distribute/console.md.txt#manage) to
+If you are new to the Play Console, use the [Google Play Console overview](https://developer.android.com/distribute/console#manage) to
 get started, and use the Play Store [Launch Checklist](https://google.play/business/guides/releasewithconfidence/) to stay on track.
 
 ### Set up the Play Console for Wear OS
