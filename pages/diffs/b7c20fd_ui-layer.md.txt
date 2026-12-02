@@ -1,0 +1,13 @@
+diff --git a/docs/topic/architecture/ui-layer.md b/docs/topic/architecture/ui-layer.md
+index b7796f8..e89d0cc 100644
+--- a/docs/topic/architecture/ui-layer.md
++++ b/docs/topic/architecture/ui-layer.md
+@@ -55,7 +55,7 @@ layer.
+ 
+ The term *UI* refers to UI elements such as containers and composable functions
+ that display data. For building Android UIs,
+-[Jetpack Compose](https://developer.android.com/compose.md.txt) is the recommended toolkit.
++[Jetpack Compose](https://developer.android.com/compose) is the recommended toolkit.
+ Because the role of the [data
+ layer](https://developer.android.com/jetpack/guide/data-layer) is to hold, manage, and provide access to the
+ app data, the UI layer must perform the following steps:

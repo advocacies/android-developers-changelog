@@ -1,0 +1,12 @@
+diff --git a/docs/games/pgs/branding.md b/docs/games/pgs/branding.md
+index edd8b69..212bee0 100644
+--- a/docs/games/pgs/branding.md
++++ b/docs/games/pgs/branding.md
+@@ -187,4 +187,4 @@ Google Play game controller must still be shown on the same screen
+ ## Download files
+ 
+ You can download the image files for Play Games Services branding on the
+-[downloads](https://developer.android.com/games/pgs/downloads.md.txt#graphics) page.
+\ No newline at end of file
++[downloads](https://developer.android.com/games/pgs/downloads.md.txt#images-resources) page.
+\ No newline at end of file

@@ -1,0 +1,13 @@
+diff --git a/docs/studio/projects.md b/docs/studio/projects.md
+index 98d455b..edbdc1b 100644
+--- a/docs/studio/projects.md
++++ b/docs/studio/projects.md
+@@ -185,7 +185,7 @@ and directories, including the following:
+ 
+         `cpp/`
+         :   Contains native C or C++ code using the Java Native Interface (JNI). For more information, see
+-            the [Android NDK documentation](https://developer.android.com/ndk.md.txt).
++            the [Android NDK documentation](https://developer.android.com/ndk).
+ 
+         `main/`
+         :   Contains the "main" source set files: the Android code and resources

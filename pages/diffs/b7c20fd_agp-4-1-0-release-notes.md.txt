@@ -1,0 +1,32 @@
+diff --git a/docs/build/releases/agp-4-1-0-release-notes.md b/docs/build/releases/agp-4-1-0-release-notes.md
+index 9095bb8..88c1948 100644
+--- a/docs/build/releases/agp-4-1-0-release-notes.md
++++ b/docs/build/releases/agp-4-1-0-release-notes.md
+@@ -137,16 +137,11 @@ using `kotlin-reflect`.
+ 
+ To keep Kotlin metadata, add the following keep rules:
+ 
+-```none
+--keep class kotlin.Metadata { *; }
+-
+ <br />
+ 
++    -keep class kotlin.Metadata { *; }
+ 
+-
+-
+-`-keepattributes RuntimeVisibleAnnotations`
+-```
++    -keepattributes RuntimeVisibleAnnotations
+ 
+ This will instruct R8 to keep Kotlin metadata for all classes that are
+ directly kept.
+@@ -162,8 +157,6 @@ active.
+ 
+ <br />
+ 
+-<br />
+-
+ ## Behavior changes
+ 
+ ### Android Gradle plugin build cache removed

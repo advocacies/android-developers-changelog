@@ -1,0 +1,13 @@
+diff --git a/docs/games/playgames/input-sdk-start.md b/docs/games/playgames/input-sdk-start.md
+index ad77fed..97b9c0a 100644
+--- a/docs/games/playgames/input-sdk-start.md
++++ b/docs/games/playgames/input-sdk-start.md
+@@ -992,7 +992,7 @@ display the keys set by the user.
+ ![UI reacting to remapping events using the InputRemappingListener callback.](https://developer.android.com/static/images/games/playgames/input-sdk-10.png)
+ 
+ This functionality is achieved by registering an `InputRemappingListener`
+-callback. To implement this feautre, start by registering an
++callback. To implement this feature, start by registering an
+ `InputRemappingListener` instance:
+ 
+ ### Kotlin

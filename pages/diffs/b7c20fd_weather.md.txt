@@ -1,0 +1,13 @@
+diff --git a/docs/training/wearables/wff/weather.md b/docs/training/wearables/wff/weather.md
+index aa8fad9..4f16488 100644
+--- a/docs/training/wearables/wff/weather.md
++++ b/docs/training/wearables/wff/weather.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/training/wearables/wff/weather
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/training/wearables/wff/llms.txt
++
+ Since version 2, the Watch Face Format includes support for weather data.
+ This data covers a range of metrics and timeframes, from the current conditions
+ to hourly and daily forecasts.

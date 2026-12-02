@@ -1,0 +1,13 @@
+diff --git a/docs/guide/components/activities/secure-bal.md b/docs/guide/components/activities/secure-bal.md
+index 8ef2bbe..d8eb4d1 100644
+--- a/docs/guide/components/activities/secure-bal.md
++++ b/docs/guide/components/activities/secure-bal.md
+@@ -202,7 +202,7 @@ myIntentSender.sendIntent(context, code, intent, onFinished, handler,
+         requiredPermission, options.toBundle())
+ ```
+ 
+-- Using [ActivityResultLauncher\<IntentSenderRequest\>](https://developer.android.com/reference/kotlin/androidx/activity/result/ActivityResultLauncher.md.txt): This AndroidX API uses [Context.startIntentSender()internally](https://developer.android.com/reference/android/content/Context.md.txt#startIntentSender(android.content.IntentSender,%20android.content.Intent,%20int,%20int,%20int,%20android.os.Bundle)) and is therefore affected by BAL restrictions.
++- Using [ActivityResultLauncher\<IntentSenderRequest\>](https://developer.android.com/reference/kotlin/androidx/activity/result/ActivityResultLauncher.md.txt): This AndroidX API uses [Context.startIntentSender() internally](https://developer.android.com/reference/android/content/Context.md.txt#startIntentSender(android.content.IntentSender,%20android.content.Intent,%20int,%20int,%20int,%20android.os.Bundle)) and is therefore affected by BAL restrictions.
+ 
+ ## Sequence Diagram: BAL Restrictions
+ 

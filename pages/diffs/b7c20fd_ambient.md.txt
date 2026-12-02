@@ -1,0 +1,13 @@
+diff --git a/docs/training/wearables/wff/ambient.md b/docs/training/wearables/wff/ambient.md
+index 0dbb40c..e988527 100644
+--- a/docs/training/wearables/wff/ambient.md
++++ b/docs/training/wearables/wff/ambient.md
+@@ -4,6 +4,8 @@ url: https://developer.android.com/training/wearables/wff/ambient
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/training/wearables/wff/llms.txt
++
+ All watch faces should have not only an interactive mode, but also ambient mode.
+ The Wear OS App Quality guidelines specify that only [15% of pixels are
+ illuminated in ambient mode](https://developer.android.com/docs/quality-guidelines/wear-app-quality#wff).

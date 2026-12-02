@@ -1,0 +1,13 @@
+diff --git a/docs/about/versions/13/features/large-screens.md b/docs/about/versions/13/features/large-screens.md
+index 7f1eee1..8053dda 100644
+--- a/docs/about/versions/13/features/large-screens.md
++++ b/docs/about/versions/13/features/large-screens.md
+@@ -109,7 +109,7 @@ and handle changes in the inset's dimensions as described in
+ 
+ ## Improved compatibility experience
+ 
+-[Many apps are already optimized for large screen devices](https://developer.android.com/large-screens/stories.md.txt)
++[Many apps are already optimized for large screen devices](https://developer.android.com/large-screens/stories)
+ and offer great experiences through responsive layouts, support for multi-window
+ mode, continuity across screen size and device posture changes, and more.
+ 

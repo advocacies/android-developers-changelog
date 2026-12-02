@@ -1,0 +1,12 @@
+diff --git a/docs/about/versions/10/highlights.md b/docs/about/versions/10/highlights.md
+index 8ae0fc9..f3bb370 100644
+--- a/docs/about/versions/10/highlights.md
++++ b/docs/about/versions/10/highlights.md
+@@ -376,4 +376,4 @@ that reduces your development and testing costs.
+ ## Get started
+ 
+ For complete developer resources for Android 10, visit
+-[developer.android.com/10](https://developer.android.com/about/versions/10.md.txt).
+\ No newline at end of file
++[developer.android.com/10](https://developer.android.com/about/versions/10).
+\ No newline at end of file

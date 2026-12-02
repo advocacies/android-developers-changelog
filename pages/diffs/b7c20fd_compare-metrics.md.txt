@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/migrate/compare-metrics.md b/docs/develop/ui/compose/migrate/compare-metrics.md
+index 93b52aa..32db46f 100644
+--- a/docs/develop/ui/compose/migrate/compare-metrics.md
++++ b/docs/develop/ui/compose/migrate/compare-metrics.md
+@@ -74,7 +74,7 @@ when adopting Compose. For example, the [Play Store team](https://android-develo
+ that **writing UI requires much less code, sometimes up to 50%**, thereby
+ increasing productivity and maintainability of code.
+ 
+-You can read more case studies in [Adopt Compose for Teams](https://developer.android.com/develop/ui/compose/adopt/for-large-teams.md.txt).
++You can read more case studies in [Adopt Compose for Teams](https://developer.android.com/develop/ui/compose/adopt/for-large-teams).
+ 
+ ## Runtime performance
+ 

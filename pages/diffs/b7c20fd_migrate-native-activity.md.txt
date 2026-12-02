@@ -1,0 +1,13 @@
+diff --git a/docs/games/agdk/game-activity/migrate-native-activity.md b/docs/games/agdk/game-activity/migrate-native-activity.md
+index 7e9b5bc..302db1b 100644
+--- a/docs/games/agdk/game-activity/migrate-native-activity.md
++++ b/docs/games/agdk/game-activity/migrate-native-activity.md
+@@ -179,7 +179,7 @@ inside NDK. You must replace it with GameActivity's version of
+ `native_app_glue`. Other than that, all `cmake` steps documented inside the
+ getting started guide apply:
+ 
+-- Import either the C/C++ static library or the C/++ source code into your
++- Import either the C/C++ static library or the C/C++ source code into your
+   project as follows.
+ 
+   ### Static library

@@ -1,0 +1,31 @@
+diff --git a/docs/tools/agents/android-cli/commands/auth_status.md b/docs/tools/agents/android-cli/commands/auth_status.md
+index 6d68906..22500e8 100644
+--- a/docs/tools/agents/android-cli/commands/auth_status.md
++++ b/docs/tools/agents/android-cli/commands/auth_status.md
+@@ -4,11 +4,15 @@ url: https://developer.android.com/tools/agents/android-cli/commands/auth_status
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/tools/agents/android-cli/commands/llms.txt
++
+ Prints the currently signed-in account.
+ 
+ ## Usage
+ 
+-    android auth status [-h]
++```bash
++android auth status [-h]
++```
+ 
+ ## Options
+ 
+@@ -31,4 +35,6 @@ for checking authentication in scripts.
+ 
+ Show the signed-in account:
+ 
+-    android auth status
+\ No newline at end of file
++```bash
++android auth status
++```
+\ No newline at end of file

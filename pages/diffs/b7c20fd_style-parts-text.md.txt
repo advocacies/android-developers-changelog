@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/quick-guides/content/style-parts-text.md b/docs/develop/ui/compose/quick-guides/content/style-parts-text.md
+index 7c3f72a..b68c012 100644
+--- a/docs/develop/ui/compose/quick-guides/content/style-parts-text.md
++++ b/docs/develop/ui/compose/quick-guides/content/style-parts-text.md
+@@ -65,7 +65,7 @@ broader Android development goals:
+ 
+ ### Display text
+ 
+-Text is a central piece of any UI. Find out different ways you can present text in your app to provide a delightful user experience. [Quick guide collection](https://developer.android.com/develop/ui/compose/quick-guides/collections/display-text.md.txt) ![](https://developer.android.com/static/images/picto-icons/help.svg)
++Text is a central piece of any UI. Find out different ways you can present text in your app to provide a delightful user experience. [Quick guide collection](https://developer.android.com/develop/ui/compose/quick-guides/collections/display-text) ![](https://developer.android.com/static/images/picto-icons/help.svg)
+ 
+ ## Have questions or feedback
+ 

@@ -1,0 +1,38 @@
+diff --git a/docs/tools/agents/android-cli/commands/emulator_stop.md b/docs/tools/agents/android-cli/commands/emulator_stop.md
+index 7817867..9f9a445 100644
+--- a/docs/tools/agents/android-cli/commands/emulator_stop.md
++++ b/docs/tools/agents/android-cli/commands/emulator_stop.md
+@@ -4,11 +4,15 @@ url: https://developer.android.com/tools/agents/android-cli/commands/emulator_st
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/tools/agents/android-cli/commands/llms.txt
++
+ Stops the specified virtual device.
+ 
+ ## Usage
+ 
+-    android emulator stop [-h] [<device>]
++```bash
++android emulator stop [-h] [<device>]
++```
+ 
+ ## Options
+ 
+@@ -36,8 +40,12 @@ multiple emulators are running, specify either the AVD name (for example,
+ 
+ Stop the only running emulator:
+ 
+-    android emulator stop
++```bash
++android emulator stop
++```
+ 
+ Stop a specific emulator by its serial number:
+ 
+-    android emulator stop emulator-5554
+\ No newline at end of file
++```bash
++android emulator stop emulator-5554
++```
+\ No newline at end of file

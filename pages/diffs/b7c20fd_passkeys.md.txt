@@ -1,0 +1,12 @@
+diff --git a/docs/courses/pathways/passkeys.md b/docs/courses/pathways/passkeys.md
+index d9b2e04..7938cb7 100644
+--- a/docs/courses/pathways/passkeys.md
++++ b/docs/courses/pathways/passkeys.md
+@@ -85,4 +85,4 @@ This session will detail the benefits of passkeys, how to use them to deliver st
+ ## Quiz
+ 
+ Test your knowledge and earn your Passkeys badge.
+-[Take the quiz](https://developer.android.com/courses/quizzes/passkeys.md.txt)
+\ No newline at end of file
++[Take the quiz](https://developer.android.com/courses/quizzes/passkeys)
+\ No newline at end of file

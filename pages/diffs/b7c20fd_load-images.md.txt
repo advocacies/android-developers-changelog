@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/quick-guides/content/load-images.md b/docs/develop/ui/compose/quick-guides/content/load-images.md
+index 6924cb0..d948c77 100644
+--- a/docs/develop/ui/compose/quick-guides/content/load-images.md
++++ b/docs/develop/ui/compose/quick-guides/content/load-images.md
+@@ -120,7 +120,7 @@ broader Android development goals:
+ 
+ ### Display images
+ 
+-Discover techniques for using bright, engaging visuals to give your Android app a beautiful look and feel. [Quick guide collection](https://developer.android.com/develop/ui/compose/quick-guides/collections/display-images.md.txt) ![](https://developer.android.com/static/images/picto-icons/help.svg)
++Discover techniques for using bright, engaging visuals to give your Android app a beautiful look and feel. [Quick guide collection](https://developer.android.com/develop/ui/compose/quick-guides/collections/display-images) ![](https://developer.android.com/static/images/picto-icons/help.svg)
+ 
+ ## Have questions or feedback
+ 

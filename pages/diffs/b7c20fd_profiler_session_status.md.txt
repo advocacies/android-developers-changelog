@@ -1,0 +1,21 @@
+diff --git a/docs/tools/agents/android-cli/commands/profiler_session_status.md b/docs/tools/agents/android-cli/commands/profiler_session_status.md
+index e8c623e..3b94a10 100644
+--- a/docs/tools/agents/android-cli/commands/profiler_session_status.md
++++ b/docs/tools/agents/android-cli/commands/profiler_session_status.md
+@@ -4,11 +4,15 @@ url: https://developer.android.com/tools/agents/android-cli/commands/profiler_se
+ source: md.txt
+ ---
+ 
++> Documentation index: https://developer.android.com/tools/agents/android-cli/commands/llms.txt
++
+ Query profiling session status.
+ 
+ ## Usage
+ 
+-    android profiler session status [-h] [--device=PARAM] [--session=PARAM]
++```bash
++android profiler session status [-h] [--device=PARAM] [--session=PARAM]
++```
+ 
+ ## Options
+ 

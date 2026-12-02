@@ -1,0 +1,21 @@
+diff --git a/docs/develop/ui/compose/performance/stability/diagnose.md b/docs/develop/ui/compose/performance/stability/diagnose.md
+index 49b9e8f..6fee978 100644
+--- a/docs/develop/ui/compose/performance/stability/diagnose.md
++++ b/docs/develop/ui/compose/performance/stability/diagnose.md
+@@ -144,6 +144,7 @@ unstable class Snack {
+ 
+ For reference, the following is the definition of `Snack`:
+ 
++
+ ```kotlin
+ data class Snack(
+     val id: Long,
+@@ -155,6 +156,8 @@ data class Snack(
+ )
+ ```
+ 
++<br />
++
+ The Compose compiler has marked `Snack` as unstable. This is because the type of
+ the `tags` parameter is `Set<String>`. This is an immutable type, given that it
+ is not a `MutableSet`. However, standard collection classes such as `Set`,

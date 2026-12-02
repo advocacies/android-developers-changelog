@@ -1,0 +1,17 @@
+diff --git a/docs/develop/ui/compose/quick-guides/content/create-bottom-sheet.md b/docs/develop/ui/compose/quick-guides/content/create-bottom-sheet.md
+index 7ad1ab1..0376fc8 100644
+--- a/docs/develop/ui/compose/quick-guides/content/create-bottom-sheet.md
++++ b/docs/develop/ui/compose/quick-guides/content/create-bottom-sheet.md
+@@ -37,10 +37,10 @@ To expand and collapse the sheet, use [`SheetState`](https://developer.android.c
+ ### Key points
+ 
+ - Use the `content` slot, which uses a [`ColumnScope`](https://developer.android.com/reference/kotlin/androidx/compose/foundation/layout/ColumnScope.md.txt) to lay out sheet content composables in a column.
+-- Use [`rememberSheetState`](https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary.md.txt#rememberSheetState(kotlin.Boolean,kotlin.Function1)) to create an instance of `SheetState` that you pass to `ModalBottomSheet` with the `sheetState` parameter.
++- Use [`rememberBottomSheetState`](https://developer.android.com/reference/kotlin/androidx/compose/material3/rememberBottomSheetState.composable.md.txt) with `initialValue` set to [`SheetValue.Hidden`](https://developer.android.com/reference/kotlin/androidx/compose/material3/SheetValue.md.txt#Hidden) to create an instance of `SheetState` that you pass to `ModalBottomSheet` with the `sheetState` parameter.
+ - `SheetState` provides access to the [`show`](https://developer.android.com/reference/kotlin/androidx/compose/material3/SheetState.md.txt#show()) and [`hide`](https://developer.android.com/reference/kotlin/androidx/compose/material3/SheetState.md.txt#hide()) functions
+   and to properties related to the current sheet state. These functions
+-  require a `CoroutineScope` --- for example, [`rememberCoroutineScope`](https://developer.android.com/reference/kotlin/androidx/compose/runtime/package-summary.md.txt#remembercoroutinescope) ---
++  require a `CoroutineScope` --- for example, [`rememberCoroutineScope`](https://developer.android.com/reference/kotlin/androidx/compose/runtime/rememberCoroutineScope.composable.md.txt) ---
+   and can be called in response to UI events.
+ 
+ - Make sure to remove the `ModalBottomSheet` from composition when you hide

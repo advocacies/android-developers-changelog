@@ -1,0 +1,13 @@
+diff --git a/docs/privacy-and-security/local-network-permission.md b/docs/privacy-and-security/local-network-permission.md
+index f40a692..cb28633 100644
+--- a/docs/privacy-and-security/local-network-permission.md
++++ b/docs/privacy-and-security/local-network-permission.md
+@@ -35,7 +35,7 @@ permission. The following table lists some common cases:
+ | Making an outgoing TCP connection | yes |
+ | Accepting an incoming TCP connection | yes |
+ | Sending a UDP unicast, multicast, broadcast | yes |
+-| Receiving a incoming UDP unicast, multicast, broadcast | yes |
++| Receiving an incoming UDP unicast, multicast, broadcast | yes |
+ 
+ These restrictions are implemented deep in the networking stack, and thus they
+ apply to **all networking APIs** . This includes sockets created in the platform

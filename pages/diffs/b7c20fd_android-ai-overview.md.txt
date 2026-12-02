@@ -1,0 +1,21 @@
+diff --git a/docs/courses/pathways/android-ai-overview.md b/docs/courses/pathways/android-ai-overview.md
+index 7aab19d..eb915b1 100644
+--- a/docs/courses/pathways/android-ai-overview.md
++++ b/docs/courses/pathways/android-ai-overview.md
+@@ -34,7 +34,7 @@ The Android AI Sample Catalog provides access to individual, self-contained exam
+ 
+ <br />
+ 
+-[Read article](https://developer.android.com/ai/samples.md.txt)
++[Read article](https://developer.android.com/ai/samples)
+ 
+ ## Run generative AI on device with ML Kit's GenAI APIs
+ 
+@@ -105,4 +105,4 @@ The Gemini API provides access to generative AI models, enabling new application
+ ## Android AI-ML quiz
+ 
+ Test your knowledge of Android AI-ML solutions and earn your AI-ML Overview badge.
+-[Take the quiz](https://developer.android.com/courses/quizzes/android-ai-overview.md.txt)
+\ No newline at end of file
++[Take the quiz](https://developer.android.com/courses/quizzes/android-ai-overview)
+\ No newline at end of file

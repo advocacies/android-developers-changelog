@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/quick-guides/content/clipped-image.md b/docs/develop/ui/compose/quick-guides/content/clipped-image.md
+index 82c80db..25f8ee7 100644
+--- a/docs/develop/ui/compose/quick-guides/content/clipped-image.md
++++ b/docs/develop/ui/compose/quick-guides/content/clipped-image.md
+@@ -118,7 +118,7 @@ broader Android development goals:
+ 
+ ### Display images
+ 
+-Discover techniques for using bright, engaging visuals to give your Android app a beautiful look and feel. [Quick guide collection](https://developer.android.com/develop/ui/compose/quick-guides/collections/display-images.md.txt) ![](https://developer.android.com/static/images/picto-icons/help.svg)
++Discover techniques for using bright, engaging visuals to give your Android app a beautiful look and feel. [Quick guide collection](https://developer.android.com/develop/ui/compose/quick-guides/collections/display-images) ![](https://developer.android.com/static/images/picto-icons/help.svg)
+ 
+ ## Have questions or feedback
+ 
