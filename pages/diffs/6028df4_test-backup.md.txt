@@ -1,0 +1,59 @@
+diff --git a/docs/jetpack/androidx/releases/test-backup.md b/docs/jetpack/androidx/releases/test-backup.md
+index ab93c93..2d905e2 100644
+--- a/docs/jetpack/androidx/releases/test-backup.md
++++ b/docs/jetpack/androidx/releases/test-backup.md
+@@ -12,7 +12,7 @@ Automated testing framework to verify that user data and account credentials saf
+ 
+ | Latest Update | Stable Release | Release Candidate | Beta Release | Alpha Release |
+ |---|---|---|---|---|
+-| November 04, 2026 | - | - | - | [1.0.0-alpha04](https://developer.android.com/jetpack/androidx/releases/test-backup.md.txt#1.0.0-alpha04) |
++| December 02, 2026 | - | - | - | [1.0.0-alpha05](https://developer.android.com/jetpack/androidx/releases/test-backup.md.txt#1.0.0-alpha05) |
+ 
+ ## Declaring dependencies
+ 
+@@ -27,8 +27,8 @@ your app or module:
+ 
+ ```groovy
+ dependencies {
+-    implementation "androidx.test.backup:backup:1.0.0-alpha04"
+-    implementation "androidx.test.backup:backup-host:1.0.0-alpha04"
++    implementation "androidx.test.backup:backup:1.0.0-alpha05"
++    implementation "androidx.test.backup:backup-host:1.0.0-alpha05"
+ }
+ ```
+ 
+@@ -36,8 +36,8 @@ dependencies {
+ 
+ ```kotlin
+ dependencies {
+-    implementation("androidx.test.backup:backup:1.0.0-alpha04")
+-    implementation("androidx.test.backup:backup-host:1.0.0-alpha04")
++    implementation("androidx.test.backup:backup:1.0.0-alpha05")
++    implementation("androidx.test.backup:backup-host:1.0.0-alpha05")
+ }
+ ```
+ 
+@@ -58,6 +58,23 @@ for more information.
+ 
+ ## Automated Backup Restore Test Version 1.0
+ 
++### Version 1.0.0-alpha05
++
++December 02, 2026
++
++`androidx.test.backup:backup:1.0.0-alpha05` and `androidx.test.backup:backup-host:1.0.0-alpha05` are released. Version 1.0.0-alpha05 contains [these commits](https://android.googlesource.com/platform/frameworks/support/+log/a021adf44194ae86e596ae25ca43d5e4e18f6926..5086ec67fb0ed9263046241f1efff502af9cf5ba/test/backup).
++
++**New Features**
++
++- Added recording of executed steps, device details, host logs, and backup rule diagnostics in backup and restore test reports, along with failure notices identifying the failed step and likely causes. ([I6377c](https://android-review.googlesource.com/#/q/I6377c0c393279df1867fcb68e7d3eaf3358b92d7))
++
++**Bug Fixes**
++
++- Updated `runBackupRestoreFlow` to batch consecutive built-in `StorageDomain` seed and verify actions on the same device into a single device run. ([Ibed6a](https://android-review.googlesource.com/#/q/Ibed6a73f6d634b991690c582aac012bad0431d69))
++- Updated `BackupRestoreController` so it no longer stops or launches the app UI before backup unless the package is in the stopped state. ([I97f03](https://android-review.googlesource.com/#/q/I97f03db3f0ea398859a2e123e11af16d530bed24))
++- Improved `BackupTransportMode.LOCAL` backup and restore speed in `performBackup`, `performRestore`, and `runBackupRestoreFlow`. ([I5f285](https://android-review.googlesource.com/#/q/I5f2856bc182b1c349e4c9e206361602e34b37218))
++- Upgraded Guava in `androidx.test.backup:backup-host` to version 33.7.2-jre to remediate a vulnerability. ([Ic2d490](https://android-review.googlesource.com/#/q/Ic2d4906b038e63ffd375d145469198bd9ec4b8bc))
++
+ ### Version 1.0.0-alpha04
+ 
+ November 04, 2026

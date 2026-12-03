@@ -1,0 +1,12 @@
+diff --git a/docs/develop/ui/compose/layouts/flow.md b/docs/develop/ui/compose/layouts/flow.md
+index 2c532e8..0cb0b98 100644
+--- a/docs/develop/ui/compose/layouts/flow.md
++++ b/docs/develop/ui/compose/layouts/flow.md
+@@ -315,5 +315,5 @@ FlowColumn(
+ 
+ - Note: link text is displayed when JavaScript is off
+ - [Compose layout basics](https://developer.android.com/jetpack/compose/layouts/basics)
+-- [ConstraintLayout in Compose](https://developer.android.com/jetpack/compose/layouts/constraintlayout)
++- [ConstraintLayout in Compose](https://developer.android.com/develop/ui/compose/layouts/constraintlayout.md.txt)
+ - [Editor actions {:#editor-actions}](https://developer.android.com/jetpack/compose/tooling/editor-actions)
+\ No newline at end of file
