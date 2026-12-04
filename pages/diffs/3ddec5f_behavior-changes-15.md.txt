@@ -1,0 +1,13 @@
+diff --git a/docs/about/versions/15/behavior-changes-15.md b/docs/about/versions/15/behavior-changes-15.md
+index f2d958e..0b1f159 100644
+--- a/docs/about/versions/15/behavior-changes-15.md
++++ b/docs/about/versions/15/behavior-changes-15.md
+@@ -180,7 +180,7 @@ adb shell am broadcast -a android.intent.action.BOOT_COMPLETED your-package-name
+ 
+ Previously, if an app held the `SYSTEM_ALERT_WINDOW` permission, it could launch
+ a foreground service even if the app was currently in the background (as
+-discussed in [exemptions from background start restrictions](https://developer.android.com/develop/background-work/services/fgs/restrictions-bg-start.md.txt#background-start-restriction-exemptions))).
++discussed in [exemptions from background start restrictions](https://developer.android.com/develop/background-work/services/fgs/restrictions-bg-start.md.txt#background-start-restriction-exemptions)).
+ 
+ If an app targets Android 15, this exemption is now narrower. The app now needs
+ to have the `SYSTEM_ALERT_WINDOW` permission and *also* have a visible overlay

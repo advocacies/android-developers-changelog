@@ -1,0 +1,13 @@
+diff --git a/docs/studio/releases/past-releases/as-3-2-0-release-notes.md b/docs/studio/releases/past-releases/as-3-2-0-release-notes.md
+index 3efa5c3..d35b029 100644
+--- a/docs/studio/releases/past-releases/as-3-2-0-release-notes.md
++++ b/docs/studio/releases/past-releases/as-3-2-0-release-notes.md
+@@ -68,7 +68,7 @@ Android Jetpack helps to accelerate Android development with components, tools,
+ and guidance that eliminate repetitive tasks and enable you to more quickly and
+ easily build high-quality, testable apps. Android Studio includes the following
+ updates to support Jetpack. For more information, see the
+-[Jetpack documentation](https://developer.android.com/jetpack).
++[Jetpack documentation](https://developer.android.com/jetpack.md.txt).
+ 
+ ### Navigation Editor
+ 

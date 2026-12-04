@@ -1,0 +1,14 @@
+diff --git a/docs/guide/topics/resources/color-list-resource.md b/docs/guide/topics/resources/color-list-resource.md
+index 1a9285b..25021ef 100644
+--- a/docs/guide/topics/resources/color-list-resource.md
++++ b/docs/guide/topics/resources/color-list-resource.md
+@@ -133,8 +133,8 @@ elements:
+ example:
+ :   XML file saved at `res/color/button_text.xml`:
+ 
++
+     ```xml
+-    <?xml version="1.0" encoding="utf-8"?>
+     <selector xmlns:android="http://schemas.android.com/apk/res/android">
+         <item android:state_pressed="true"
+               android:color="#ffff0000"/> <!-- pressed -->

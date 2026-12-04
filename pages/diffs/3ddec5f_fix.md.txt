@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/compose/performance/stability/fix.md b/docs/develop/ui/compose/performance/stability/fix.md
+index 3666ece..d35c01c 100644
+--- a/docs/develop/ui/compose/performance/stability/fix.md
++++ b/docs/develop/ui/compose/performance/stability/fix.md
+@@ -207,7 +207,7 @@ An example configuration:
+     com.example.GenericClass<*,_>
+ 
+ To enable this feature, pass the path of the configuration file to the
+-`composeCompiler` options block of the [Compose compiler Gradle plugin](https://developer.android.com/develop/ui/compose/compiler)
++`composeCompiler` options block of the [Compose compiler Gradle plugin](https://developer.android.com/develop/ui/compose/setup-compose-dependencies-and-compiler.md.txt#configuration-options)
+ configuration.
+ 
+ ```kotlin

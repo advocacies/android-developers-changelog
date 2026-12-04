@@ -1,0 +1,15 @@
+diff --git a/docs/develop/background-work/background-tasks/persistent/configuration/custom-configuration.md b/docs/develop/background-work/background-tasks/persistent/configuration/custom-configuration.md
+index 4ff163d..4f3434b 100644
+--- a/docs/develop/background-work/background-tasks/persistent/configuration/custom-configuration.md
++++ b/docs/develop/background-work/background-tasks/persistent/configuration/custom-configuration.md
+@@ -77,8 +77,8 @@ WorkManager, make sure to call the method
+ `getWorkManagerConfiguration` method to discover its `Configuration`. You don't
+ need to call `WorkManager.initialize` yourself.
+ 
+-> [!NOTE]
+-> **Note:** If you call the deprecated no-parameter `WorkManager.getInstance()` method before WorkManager has been initialized, the method throws an exception. You should always use the `WorkManager.getInstance(Context)` method, even if you're not customizing WorkManager.
++> [!WARNING]
++> **The no-parameter [`WorkManager.getInstance()`](https://developer.android.com/reference/androidx/work/WorkManager.md.txt#getInstance()) method is deprecated in WorkManager 2.1.0.** Use [`WorkManager.getInstance(Context)`](https://developer.android.com/reference/androidx/work/WorkManager.md.txt#getInstance(android.content.Context)) instead. Do this even if you're not customizing WorkManager. If you call `WorkManager.getInstance()` before WorkManager has been initialized, the method throws an exception.
+ 
+ Here's an example of a custom `getWorkManagerConfiguration()` implementation:
+ 

@@ -1,0 +1,84 @@
+diff --git a/docs/topic/architecture/recommendations.md b/docs/topic/architecture/recommendations.md
+index ae3b5dd..4383792 100644
+--- a/docs/topic/architecture/recommendations.md
++++ b/docs/topic/architecture/recommendations.md
+@@ -56,15 +56,18 @@ for the UI layer:
+ The following snippet outlines how to collect the UI state in a lifecycle-aware
+ manner:
+ 
++
+ ```kotlin
+-  @Composable
+-  fun MyScreen(
+-      viewModel: MyViewModel = viewModel()
+-  ) {
+-      val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+-  }
++@Composable
++fun MyScreen(
++    viewModel: MyViewModel = viewModel()
++) {
++    val uiState by viewModel.uiState.collectAsStateWithLifecycle()
++}
+ ```
+ 
++<br />
++
+ ## ViewModel
+ 
+ [ViewModels](https://developer.android.com/topic/architecture/ui-layer/stateholders.md.txt#business-logic) are responsible for providing the UI state and accessing the
+@@ -81,6 +84,7 @@ data layer. Here are some best practices for ViewModels:
+ 
+ The following snippet outlines how to expose UI state from a ViewModel:
+ 
++
+ ```kotlin
+ @HiltViewModel
+ class BookmarksViewModel @Inject constructor(
+@@ -101,6 +105,8 @@ class BookmarksViewModel @Inject constructor(
+ }
+ ```
+ 
++<br />
++
+ ## Lifecycle
+ 
+ Follow best practices for working with the [Activity
+@@ -113,12 +119,13 @@ lifecycle](https://developer.android.com/guide/components/activities/activity-li
+ The following snippet outlines how to perform operations given a certain
+ Lifecycle state:
+ 
++
+ ```kotlin
+-  @Composable
+-  fun LocationChangedEffect(
++@Composable
++fun LocationChangedEffect(
+     locationManager: LocationManager,
+     onLocationChanged: (Location) -> Unit
+-  ) {
++) {
+     val currentOnLocationChanged by rememberUpdatedState(onLocationChanged)
+ 
+     LifecycleStartEffect(locationManager) {
+@@ -134,16 +141,18 @@ Lifecycle state:
+                 listener,
+             )
+         } catch (e: SecurityException) {
+-            // TODO: Handle missing permissions
++            // TODO: Handle missing permissions.
+         }
+ 
+         onStopOrDispose {
+             locationManager.removeUpdates(listener)
+         }
+     }
+-  }
++}
+ ```
+ 
++<br />
++
+ ## Handle dependencies
+ 
+ Follow best practices when managing dependencies

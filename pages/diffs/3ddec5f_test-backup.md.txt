@@ -1,0 +1,58 @@
+diff --git a/docs/jetpack/androidx/releases/test-backup.md b/docs/jetpack/androidx/releases/test-backup.md
+index 2d905e2..7e828c7 100644
+--- a/docs/jetpack/androidx/releases/test-backup.md
++++ b/docs/jetpack/androidx/releases/test-backup.md
+@@ -12,7 +12,7 @@ Automated testing framework to verify that user data and account credentials saf
+ 
+ | Latest Update | Stable Release | Release Candidate | Beta Release | Alpha Release |
+ |---|---|---|---|---|
+-| December 02, 2026 | - | - | - | [1.0.0-alpha05](https://developer.android.com/jetpack/androidx/releases/test-backup.md.txt#1.0.0-alpha05) |
++| December 03, 2026 | - | - | - | [1.0.0-alpha06](https://developer.android.com/jetpack/androidx/releases/test-backup.md.txt#1.0.0-alpha06) |
+ 
+ ## Declaring dependencies
+ 
+@@ -27,8 +27,8 @@ your app or module:
+ 
+ ```groovy
+ dependencies {
+-    implementation "androidx.test.backup:backup:1.0.0-alpha05"
+-    implementation "androidx.test.backup:backup-host:1.0.0-alpha05"
++    implementation "androidx.test.backup:backup:1.0.0-alpha06"
++    implementation "androidx.test.backup:backup-host:1.0.0-alpha06"
+ }
+ ```
+ 
+@@ -36,8 +36,8 @@ dependencies {
+ 
+ ```kotlin
+ dependencies {
+-    implementation("androidx.test.backup:backup:1.0.0-alpha05")
+-    implementation("androidx.test.backup:backup-host:1.0.0-alpha05")
++    implementation("androidx.test.backup:backup:1.0.0-alpha06")
++    implementation("androidx.test.backup:backup-host:1.0.0-alpha06")
+ }
+ ```
+ 
+@@ -58,6 +58,22 @@ for more information.
+ 
+ ## Automated Backup Restore Test Version 1.0
+ 
++### Version 1.0.0-alpha06
++
++December 03, 2026
++
++`androidx.test.backup:backup:1.0.0-alpha06` and `androidx.test.backup:backup-host:1.0.0-alpha06` are released. Version 1.0.0-alpha06 contains [these commits](https://android.googlesource.com/platform/frameworks/support/+log/5086ec67fb0ed9263046241f1efff502af9cf5ba..d41a274a0997f9c58c0a49be06e85e8e21e27be1/test/backup).
++
++**API Changes**
++
++- Added `BackupRestoreController.reinstallApp` and `AppResetMode`. With `AppResetMode.REINSTALL`, `runBackupRestoreFlow` reinstalls the app before the restore instead of clearing its data. `AppResetMode.REINSTALL` can't be used with `BackupTransportMode.LOCAL`. ([I26f04](https://android-review.googlesource.com/#/q/I26f04811fd423d674ea285a3ac826bd91aaff583))
++- `StorageDomain.CustomData` takes `populateArgs` and `verifyArgs`, one for each action, instead of `args`: pass both, or neither. `BackupRestoreExtension.resolveParameter` and `supportsParameter` now take non-null parameters. ([I2ec38](https://android-review.googlesource.com/#/q/I2ec386fec0197cd290f6478572f867802a96d380))
++
++**Bug Fixes**
++
++- Backups in `BackupTransportMode.CLOUD_UNENCRYPTED` no longer include authentication data, such as restore credentials. ([I0ec40](https://android-review.googlesource.com/#/q/I0ec4048cce99f04cbeb79e5768737575054a9d9e))
++- `performBackup` and `performRestore` now succeed when a backup has only authentication data, such as a restore credential: for a device-to-device backup of an app with `android:allowBackup=false`, and for a restore whose app data is skipped. `runBackupRestoreFlow` still fails then, unless all its storage domains are `CustomData` or `ExcludedData`. ([I83f55](https://android-review.googlesource.com/#/q/I83f5564d4903323bf7031d2c6776cd879e5a7e89))
++
+ ### Version 1.0.0-alpha05
+ 
+ December 02, 2026

@@ -1,0 +1,20 @@
+diff --git a/docs/games/engines/unreal/unreal-perceptible-service.md b/docs/games/engines/unreal/unreal-perceptible-service.md
+index 341045b..629b6ce 100644
+--- a/docs/games/engines/unreal/unreal-perceptible-service.md
++++ b/docs/games/engines/unreal/unreal-perceptible-service.md
+@@ -15,8 +15,6 @@ Send feedback
+ 
+ 
+ 
+-
+-
+ This guide covers the configuration and implementation needed to run an Android
+ perceptible service (FGS) in a private process from an Unreal application.
+ 
+@@ -312,4 +310,5 @@ starts, call `RequestNotificationPermission` in `BeginPlay`.
+ 
+ 
+ 
++
+ Send feedback
+\ No newline at end of file
