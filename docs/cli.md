@@ -4,10 +4,16 @@ url: https://developer.android.com/cli
 source: md.txt
 ---
 
-## Bring Android CLI to your
+# Bring Android CLI to your
 terminal and coding agent
 
-Download Android CLI and start building in about two minutes. It connects your terminal directly to Android Studio's code intelligence and platform tools. Use it yourself or hand the same commands to the coding agent you already work with. Download options for all platforms
+
+Android CLI is an official command-line interface that equips AI coding agents---such as
+Claude Code, OpenAI Codex, Cursor, and Antigravity---with Android build, test, and emulation
+tools. By connecting agents directly to Android Studio intelligence, Android CLI enables
+agents to create projects, execute Gradle builds, run tests, stream virtual devices, and
+diagnose errors autonomously from the terminal.
+Download options for all platforms
 
 ## Linux
 
