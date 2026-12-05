@@ -9,11 +9,9 @@ source: md.txt
 # Start with an idea. Build with AI. Ship on Android
 
 
-To build an Android app with an AI agent, install Android CLI and use it with the coding
-agent you already have --- Claude Code, OpenAI Codex, Cursor, Gemini CLI, or Google's
-Antigravity. Android CLI gives the agent official tools to create a project, run it on an
-emulator, inspect the UI, run tests, and ground itself in current Android guidance. Finish
-and ship in Android Studio.
+Whether you're exploring AI-assisted development, building with your favorite code editors
+and terminal agents, or developing apps professionally in Android Studio, Google's Android
+workflows help you turn prompts into real Android experiences.
 [Learn more](http://developer.android.com/tools/agents.md.txt)
 
 ## Build with your favorite tools and agents
@@ -76,9 +74,9 @@ Configure your coding agents with modular capability packages containing verifie
 
 Help AI agents generate more reliable Android code by connecting them to authoritative Android documentation, APIs, sample code, and platform guidance. Reduce guesswork and keep development grounded in up-to-date Android best practices. ![](https://developer.android.com/static/images/ai-tools/grounding-trusted-knowledge.png) [Learn more](http://developer.android.com/studio/gemini/access-helpful-resources.md.txt#android-knowledge-base) Feature
 
-### [Measure AI performance on Android](http://developer.android.com/bench.md.txt)
+### [Measure AI performance on Android](http://developer.android.com/bench)
 
-Explore Android Bench to see how models perform on real Android development tasks. Compare task completion rates, efficiency, and accuracy across different model capabilities. ![](https://developer.android.com/static/images/ai-tools/grounding-android-bench.png) [Learn more](http://developer.android.com/bench.md.txt) Feature
+Explore Android Bench to see how models perform on real Android development tasks. Compare task completion rates, efficiency, and accuracy across different model capabilities. ![](https://developer.android.com/static/images/ai-tools/grounding-android-bench.png) [Learn more](http://developer.android.com/bench) Feature
 
 ### Orchestrate parallel agents with Git worktrees
 
