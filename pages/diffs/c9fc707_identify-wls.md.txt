@@ -1,0 +1,15 @@
+diff --git a/docs/develop/background-work/background-tasks/awake/wakelock/identify-wls.md b/docs/develop/background-work/background-tasks/awake/wakelock/identify-wls.md
+index 1db49c3..95a715e 100644
+--- a/docs/develop/background-work/background-tasks/awake/wakelock/identify-wls.md
++++ b/docs/develop/background-work/background-tasks/awake/wakelock/identify-wls.md
+@@ -141,8 +141,8 @@ The wake lock is released once the FCM broadcast
+ 
+ #### Wake lock names
+ 
+-When a FCM message is received on the device, a brief wake lock is held with the
+-name `GOOGLE_C2DM`, on Android 16+ the wake lock name is `GCM_MESSAGE`.
++When an FCM message is received on the device, a brief wake lock is held with
++the name `GOOGLE_C2DM`, on Android 16+ the wake lock name is `GCM_MESSAGE`.
+ 
+ #### Recommendation
+ 

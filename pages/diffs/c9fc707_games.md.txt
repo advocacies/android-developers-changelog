@@ -1,0 +1,13 @@
+diff --git a/docs/training/tv/games.md b/docs/training/tv/games.md
+index 54189a5..a8e356f 100644
+--- a/docs/training/tv/games.md
++++ b/docs/training/tv/games.md
+@@ -13,7 +13,7 @@ are viewing it simultaneously.
+ ## Display
+ 
+ 
+-The two main things to keep in mind when developing games for the TV screen are designing your
++The two main things to keep in mind when developing games for the TV screen are designing
+ your game for a landscape orientation and providing support for low latency.
+ 
+ ### Support landscape display
