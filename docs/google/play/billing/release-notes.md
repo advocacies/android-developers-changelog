@@ -557,7 +557,7 @@ plugin are now available.
 ### Java and Kotlin Bug fixes
 
 - Fix memory leak when [`endConnection()`](https://developer.android.com/reference/com/android/billingclient/api/BillingClient.md.txt#endConnection()) is called.
-- Fix issue when the Google Play Billing Library is used by apps which use the single task launch mode. A [`onPurchasesUpdated()`](https://developer.android.com/reference/com/android/billingclient/api/PurchasesUpdatedListener.md.txt#onpurchasesupdated) callback will be triggered when an app is resumed from the Android launcher and the billing dialog was visible prior to being suspended.
+- Fix issue when the Google Play Billing Library is used by apps which use the single task launch mode. An [`onPurchasesUpdated()`](https://developer.android.com/reference/com/android/billingclient/api/PurchasesUpdatedListener.md.txt#onpurchasesupdated) callback will be triggered when an app is resumed from the Android launcher and the billing dialog was visible prior to being suspended.
 
 ### Unity Bug fixes
 
@@ -618,7 +618,7 @@ of this update, the developer payload functionality has been deprecated and will
 be removed in a future release. For more information, including recommended
 alternatives, see [Developer payload](https://developer.android.com/google/play/billing/developer-payload.md.txt).
 
-### Google Play Billing Billing Library 2 for Unity
+### Google Play Billing Library 2 for Unity
 
 In addition to the current Java and Kotlin versions of Google Play Billing
 Library 2, we released a version of the library for use with Unity. Game
@@ -1238,7 +1238,7 @@ public void onConsumeResponse(@BillingResponse int responseCode, String outToken
 #### Unwrapped PurchaseResult object
 
 [`PurchaseResult`](https://developer.android.com/reference/com/android/billingclient/api/Purchase.PurchasesResult.md.txt)
-has been unwraped to be consistent across our API:
+has been unwrapped to be consistent across our API:
 
 ### Kotlin
 

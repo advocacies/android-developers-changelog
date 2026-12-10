@@ -86,29 +86,39 @@ context menu when a user touches and holds a grid image:
 
 
 ```kotlin
-var contextMenuPhotoId by rememberSaveable { mutableStateOf<Int?>(null) }
-val haptics = LocalHapticFeedback.current
-LazyVerticalGrid(columns = GridCells.Adaptive(minSize = 128.dp)) {
-    items(photos, { it.id }) { photo ->
-        ImageItem(
-            photo,
-            Modifier
-                .combinedClickable(
-                    onClick = { activePhotoId = photo.id },
-                    onLongClick = {
-                        haptics.performHapticFeedback(HapticFeedbackType.LongPress)
-                        contextMenuPhotoId = photo.id
-                    },
-                    onLongClickLabel = stringResource(R.string.open_context_menu)
-                )
+@Composable
+private fun ImageGridContextMenu(photos: List<Photo>) {
+    var activePhotoId by rememberSaveable { mutableStateOf<Int?>(null) }
+    var contextMenuPhotoId by rememberSaveable { mutableStateOf<Int?>(null) }
+    val haptics = LocalHapticFeedback.current
+    LazyVerticalGrid(columns = GridCells.Adaptive(minSize = 128.dp)) {
+        items(photos, { it.id }) { photo ->
+            ImageItem(
+                photo,
+                Modifier
+                    .combinedClickable(
+                        onClick = { activePhotoId = photo.id },
+                        onLongClick = {
+                            haptics.performHapticFeedback(HapticFeedbackType.LongPress)
+                            contextMenuPhotoId = photo.id
+                        },
+                        onLongClickLabel = stringResource(R.string.open_context_menu)
+                    )
+            )
+        }
+    }
+    if (contextMenuPhotoId != null) {
+        PhotoActionsSheet(
+            photo = photos.first { it.id == contextMenuPhotoId },
+            onDismissSheet = { contextMenuPhotoId = null }
         )
     }
-}
-if (contextMenuPhotoId != null) {
-    PhotoActionsSheet(
-        photo = photos.first { it.id == contextMenuPhotoId },
-        onDismissSheet = { contextMenuPhotoId = null }
-    )
+    if (activePhotoId != null) {
+        FullScreenImage(
+            photo = photos.first { it.id == activePhotoId },
+            onDismiss = { activePhotoId = null }
+        )
+    }
 }
 ```
 
@@ -191,28 +201,37 @@ calculation:
 
 
 ```kotlin
-var zoomed by remember { mutableStateOf(false) }
-var zoomOffset by remember { mutableStateOf(Offset.Zero) }
-Image(
-    painter = rememberAsyncImagePainter(model = photo.highResUrl),
-    contentDescription = null,
-    modifier = modifier
-        .pointerInput(Unit) {
-            detectTapGestures(
-                onDoubleTap = { tapOffset ->
-                    zoomOffset = if (zoomed) Offset.Zero else
-                        calculateOffset(tapOffset, size)
-                    zoomed = !zoomed
-                }
-            )
-        }
-        .graphicsLayer {
-            scaleX = if (zoomed) 2f else 1f
-            scaleY = if (zoomed) 2f else 1f
-            translationX = zoomOffset.x
-            translationY = zoomOffset.y
-        }
-)
+@Composable
+private fun ImageWithZoom(photo: Photo, modifier: Modifier = Modifier) {
+    var zoomed by remember { mutableStateOf(false) }
+    var zoomOffset by remember { mutableStateOf(Offset.Zero) }
+    Image(
+        painter = rememberAsyncImagePainter(model = photo.highResUrl),
+        contentDescription = null,
+        modifier = modifier
+            .pointerInput(Unit) {
+                detectTapGestures(
+                    onDoubleTap = { tapOffset ->
+                        zoomOffset = if (zoomed) Offset.Zero else
+                            calculateOffset(tapOffset, size)
+                        zoomed = !zoomed
+                    }
+                )
+            }
+            .graphicsLayer {
+                scaleX = if (zoomed) 2f else 1f
+                scaleY = if (zoomed) 2f else 1f
+                translationX = zoomOffset.x
+                translationY = zoomOffset.y
+            }
+    )
+}
+
+private fun calculateOffset(tapOffset: Offset, size: IntSize): Offset {
+    val offsetX = (-(tapOffset.x - (size.width / 2f)) * 2f)
+        .coerceIn(-size.width / 2f, size.width / 2f)
+    return Offset(offsetX, 0f)
+}
 ```
 
 <br />

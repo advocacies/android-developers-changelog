@@ -95,7 +95,9 @@ An app component can have any number of intent filters (defined with the
 element), each one describing a different capability of that component.
 
 
-For more information, see the [Intents and Intent Filters](https://developer.android.com/guide/components/intents-filters.md.txt) document.
+For more information, see the
+[Intents and Intent Filters](https://developer.android.com/guide/components/intents-filters.md.txt)
+document.
 
 #### Icons and labels
 
@@ -331,6 +333,7 @@ elements and attributes in the manifest file.
 
     For more information about how to add resources to your project, read
     [App resources overview](https://developer.android.com/guide/topics/resources/providing-resources.md.txt).
+
 
     To instead apply a value that's defined in a [theme](https://developer.android.com/guide/topics/ui/look-and-feel/themes), the first character
     must be `?` instead of `@`:

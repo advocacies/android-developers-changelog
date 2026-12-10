@@ -192,7 +192,7 @@ with add-ons, and the corresponding behaviour.
 
 The `subscriptionId` field isn't provided in [RTDN](https://developer.android.com/google/play/billing/rtdn-reference.md.txt) for purchases
 of subscription with add-ons, which contain multiple item entitlements.
-Instead, your can use the Play Developer APIs to get the purchase and
+Instead, you can use the Play Developer APIs to get the purchase and
 see the associated item entitlements.
 
 ## Price changes for existing subscribers
