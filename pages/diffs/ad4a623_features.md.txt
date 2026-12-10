@@ -1,0 +1,70 @@
+diff --git a/docs/about/versions/17/features.md b/docs/about/versions/17/features.md
+index 93eb38b..1900924 100644
+--- a/docs/about/versions/17/features.md
++++ b/docs/about/versions/17/features.md
+@@ -66,6 +66,7 @@ This API callback occurs prior to any system imposed enforcements. For
+ example, it can help developers collect debug data before the app is
+ terminated by the system for exceeding memory limits.
+ 
++
+ ```kotlin
+ fun registerAnomalyTrigger(context: Context) {
+     val profilingManager =
+@@ -88,6 +89,8 @@ fun registerAnomalyTrigger(context: Context) {
+ }
+ ```
+ 
++<br />
++
+ ### JobDebugInfo APIs
+ 
+ Android 17 introduces new `JobDebugInfo` APIs to help developers debug
+@@ -281,27 +284,30 @@ The following classes support semantic coloring:
+ 
+ The following example shows how to apply semantic styles to text in a notification:
+ 
++
+ ```kotlin
+-  val ssb = SpannableStringBuilder()
+-        .append("Colors: ")
+-        .append("NONE", Notification.createSemanticStyleAnnotation(SEMANTIC_STYLE_UNSPECIFIED), 0)
+-        .append(", ")
+-        .append("INFO", Notification.createSemanticStyleAnnotation(SEMANTIC_STYLE_INFO), 0)
+-        .append(", ")
+-        .append("SAFE", Notification.createSemanticStyleAnnotation(SEMANTIC_STYLE_SAFE), 0)
+-        .append(", ")
+-        .append("CAUTION", Notification.createSemanticStyleAnnotation(SEMANTIC_STYLE_CAUTION), 0)
+-        .append(", ")
+-        .append("DANGER", Notification.createSemanticStyleAnnotation(SEMANTIC_STYLE_DANGER), 0)
+-
+-    Notification.Builder(context, channelId)
+-          .setSmallIcon(R.drawable.ic_icon)
+-          .setContentTitle("Hello World!")
+-          .setContentText(ssb)
+-          .setOngoing(true)
+-              .setRequestPromotedOngoing(true)
++val ssb = SpannableStringBuilder()
++    .append("Colors: ")
++    .append("NONE", Notification.createSemanticStyleAnnotation(SEMANTIC_STYLE_UNSPECIFIED), 0)
++    .append(", ")
++    .append("INFO", Notification.createSemanticStyleAnnotation(SEMANTIC_STYLE_INFO), 0)
++    .append(", ")
++    .append("SAFE", Notification.createSemanticStyleAnnotation(SEMANTIC_STYLE_SAFE), 0)
++    .append(", ")
++    .append("CAUTION", Notification.createSemanticStyleAnnotation(SEMANTIC_STYLE_CAUTION), 0)
++    .append(", ")
++    .append("DANGER", Notification.createSemanticStyleAnnotation(SEMANTIC_STYLE_DANGER), 0)
++
++Notification.Builder(context, channelId)
++    .setSmallIcon(R.drawable.ic_icon)
++    .setContentTitle("Hello World!")
++    .setContentText(ssb)
++    .setOngoing(true)
++    .setRequestPromotedOngoing(true)
+ ```
+ 
++<br />
++
+ ### UWB Downlink-TDoA API for Android 17
+ 
+ Downlink Time Difference of Arrival (DL-TDoA) ranging lets a device determine

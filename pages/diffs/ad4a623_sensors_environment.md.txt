@@ -1,0 +1,17 @@
+diff --git a/docs/develop/sensors-and-location/sensors/sensors_environment.md b/docs/develop/sensors-and-location/sensors/sensors_environment.md
+index a404796..3558341 100644
+--- a/docs/develop/sensors-and-location/sensors/sensors_environment.md
++++ b/docs/develop/sensors-and-location/sensors/sensors_environment.md
+@@ -128,7 +128,6 @@ Where,
+ 
+ ### You should also read
+ 
+-- [Sensors](https://developer.android.com/guide/topics/sensors)
+-- [Sensors Overview](https://developer.android.com/guide/topics/sensors/sensors_overview)
+-- [Position Sensors](https://developer.android.com/guide/topics/sensors/sensors_position)
+-- [Motion Sensors](https://developer.android.com/guide/topics/sensors/sensors_motion)
+\ No newline at end of file
++- [Sensors Overview](https://developer.android.com/develop/sensors-and-location/sensors/sensors_overview.md.txt)
++- [Position Sensors](https://developer.android.com/develop/sensors-and-location/sensors/sensors_position.md.txt)
++- [Motion Sensors](https://developer.android.com/develop/sensors-and-location/sensors/sensors_motion.md.txt)
+\ No newline at end of file

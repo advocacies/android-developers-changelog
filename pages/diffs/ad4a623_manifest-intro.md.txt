@@ -1,0 +1,23 @@
+diff --git a/docs/guide/topics/manifest/manifest-intro.md b/docs/guide/topics/manifest/manifest-intro.md
+index c7ee9b7..448ae82 100644
+--- a/docs/guide/topics/manifest/manifest-intro.md
++++ b/docs/guide/topics/manifest/manifest-intro.md
+@@ -95,7 +95,9 @@ An app component can have any number of intent filters (defined with the
+ element), each one describing a different capability of that component.
+ 
+ 
+-For more information, see the [Intents and Intent Filters](https://developer.android.com/guide/components/intents-filters.md.txt) document.
++For more information, see the
++[Intents and Intent Filters](https://developer.android.com/guide/components/intents-filters.md.txt)
++document.
+ 
+ #### Icons and labels
+ 
+@@ -332,6 +334,7 @@ elements and attributes in the manifest file.
+     For more information about how to add resources to your project, read
+     [App resources overview](https://developer.android.com/guide/topics/resources/providing-resources.md.txt).
+ 
++
+     To instead apply a value that's defined in a [theme](https://developer.android.com/guide/topics/ui/look-and-feel/themes), the first character
+     must be `?` instead of `@`:
+ 
