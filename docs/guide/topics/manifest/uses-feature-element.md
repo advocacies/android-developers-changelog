@@ -662,7 +662,7 @@ must‑have.
 
 
     **Note:** See
-    [Distribute to cars](https://developer.android.com/training/cars/distribute.md.txt#declare_the_automotive_hardware_feature_in_your_apps_manifest)
+    [Distribute to cars](https://developer.android.com/training/cars/distribute.md.txt#automotive-manifest)
     for more information on this feature's usage and guidance for building apps for cars.
 
 

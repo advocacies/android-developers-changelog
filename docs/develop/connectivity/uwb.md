@@ -57,7 +57,7 @@ Timestamp Sequence (STS). Provisioned STS is more secure than a static STS
 configuration. Provisioned STS is supported on all UWB-enabled devices running
 Android 14 or higher.
 
-| Threat category | Static STS | Provisoned STS |
+| Threat category | Static STS | Provisioned STS |
 |---|---|---|
 | Air: Passive observer | Mitigated | Mitigated |
 | Air: Signal amplification | Mitigated | Mitigated |

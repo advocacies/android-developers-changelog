@@ -43,7 +43,7 @@ description:
     For more information on permissions, see the
     [Permissions](https://developer.android.com/guide/topics/manifest/manifest-intro.md.txt#perms)
     section in the app manifest overview and the
-    [Permissions on Android](https://developer.android.com/guide/topics/permissions) guide.
+    [Permissions on Android](https://developer.android.com/guide/topics/permissions/overview.md.txt) guide.
     A list of permissions defined by the base platform is at
     `android.Manifest.permission`.
 

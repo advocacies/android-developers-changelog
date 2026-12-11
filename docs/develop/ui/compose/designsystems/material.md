@@ -52,7 +52,7 @@ val Blue = Color(red = 0f, green = 0f, blue = 1f)
 While you can organize these however you like (as top-level constants, within a
 singleton, or defined inline), we **strongly** recommend specifying colors in
 your theme and retrieving the colors from there. This approach makes it possible
-to support [dark theme](https://developer.android.com/guide/topics/ui/look-and-feel/darktheme) and nested themes.
+to support [dark theme](https://developer.android.com/develop/ui/views/theming/darktheme.md.txt) and nested themes.
 ![Example of theme's color palette](https://developer.android.com/static/develop/ui/compose/images/theme-colors.png) **Figure 2.** The Material color system.
 
 Compose provides the [`Colors`](https://developer.android.com/reference/kotlin/androidx/compose/material/Colors.md.txt) class to model the [Material color
@@ -437,7 +437,7 @@ Surface(
 
 ## Default styles
 
-There is no equivalent concept in Compose of [default styles](https://developer.android.com/guide/topics/ui/look-and-feel/themes#Widgets) from Android
+There is no equivalent concept in Compose of [default styles](https://developer.android.com/develop/ui/views/theming/themes.md.txt#Widgets) from Android
 Views. You can provide similar functionality by creating your own `overload`
 composable functions that wrap Material components. For example, to create a
 style of button, wrap a button in your own composable function, directly setting

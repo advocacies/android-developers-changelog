@@ -78,4 +78,4 @@ introduced in:
 see also:
 :   `SearchManager`
 :   `Manifest.permission`
-:   [Security tips](https://developer.android.com/guide/topics/security/security)
+:   [Security tips](https://developer.android.com/privacy-and-security/security-tips.md.txt)

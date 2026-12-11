@@ -33,7 +33,7 @@ table lists these types of gestures:
 
 ## Respond to tap or click
 
-[`clickable`](https://developer.android.com/reference/kotlin/androidx/compose/foundation/package-summary.md.txt#(androidx.compose.ui.Modifier).clickable(kotlin.Boolean,kotlin.String,androidx.compose.ui.semantics.Role,kotlin.Function0)) is a commonly used modifier that makes a composable react to
+[`clickable`](https://developer.android.com/reference/kotlin/androidx/compose/foundation/clickable.modifier.md.txt#(androidx.compose.ui.Modifier).clickable(kotlin.Boolean,kotlin.String,androidx.compose.ui.semantics.Role,androidx.compose.foundation.interaction.MutableInteractionSource,kotlin.Function0)) is a commonly used modifier that makes a composable react to
 taps or clicks. This modifier also adds additional features, such as support for
 focus, mouse and stylus hovering, and a customizable visual indication when
 pressed. The modifier responds to "clicks" in the widest sense of the word-- not
@@ -78,9 +78,9 @@ The `clickable` modifier also adds additional behavior:
 - Supports keyboard or joystick interaction by allowing focus and pressing `Enter` or the center of the d-pad to interact.
 - Make the element hoverable, so it responds to the mouse or stylus hovering over it.
 
-## Long-press to show a contextual context menu
+## Long-press to show a context menu
 
-[`combinedClickable`](https://developer.android.com/reference/kotlin/androidx/compose/foundation/package-summary.md.txt#(androidx.compose.ui.Modifier).combinedClickable(androidx.compose.foundation.interaction.MutableInteractionSource,androidx.compose.foundation.Indication,kotlin.Boolean,kotlin.String,androidx.compose.ui.semantics.Role,kotlin.String,kotlin.Function0,kotlin.Function0,kotlin.Function0)) lets you add double tap or long-press behavior in
+[`combinedClickable`](https://developer.android.com/reference/kotlin/androidx/compose/foundation/combinedClickable.modifier.md.txt#(androidx.compose.ui.Modifier).combinedClickable(kotlin.Boolean,kotlin.String,androidx.compose.ui.semantics.Role,kotlin.String,kotlin.Function0,kotlin.Function0,kotlin.Boolean,androidx.compose.foundation.interaction.MutableInteractionSource,kotlin.Function0)) lets you add double tap or long-press behavior in
 addition to normal click behavior. You can use `combinedClickable` to show a
 context menu when a user touches and holds a grid image:
 
@@ -194,9 +194,9 @@ Let's look at the image detail screen again. A best practice is to make it
 possible to zoom in on the image by double tapping:
 
 As you can see in the video, zooming in occurs around the position of the tap
-event. The result is different when we zoom in on the left part of the image
-versus the right part. We can use the `pointerInput` modifier in combination
-with the `detectTapGestures` to incorporate the tap position into our
+event. The result is different when you zoom in on the left part of the image
+versus the right part. You can use the `pointerInput` modifier in combination
+with `detectTapGestures` to incorporate the tap position into your
 calculation:
 
 
@@ -240,5 +240,5 @@ private fun calculateOffset(tapOffset: Offset, size: IntSize): Offset {
 
 - Note: link text is displayed when JavaScript is off
 - [Understand gestures](https://developer.android.com/develop/ui/compose/touch-input/pointer-input/understand-gestures.md.txt)
-- [Material Design 2 in Compose](https://developer.android.com/develop/ui/compose/designsystems/material.md.txt)
+- [Material Design 3 in Compose](https://developer.android.com/develop/ui/compose/designsystems/material3.md.txt)
 - [Kotlin for Jetpack Compose](https://developer.android.com/develop/ui/compose/kotlin.md.txt)
