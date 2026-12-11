@@ -1,0 +1,13 @@
+diff --git a/docs/guide/topics/manifest/permission-element.md b/docs/guide/topics/manifest/permission-element.md
+index ce153ef..52ce777 100644
+--- a/docs/guide/topics/manifest/permission-element.md
++++ b/docs/guide/topics/manifest/permission-element.md
+@@ -25,7 +25,7 @@ description:
+     limit access to specific components or features of this or other applications.
+     For more information about how permissions work, see the
+     [Permissions](https://developer.android.com/guide/topics/manifest/manifest-intro.md.txt#perms)
+-    section in the app manifest overview and [Security tips](https://developer.android.com/guide/topics/security/security).
++    section in the app manifest overview and [Security tips](https://developer.android.com/privacy-and-security/security-tips.md.txt).
+ 
+ attributes:
+ :

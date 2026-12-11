@@ -1,0 +1,12 @@
+diff --git a/docs/games/pgs/android/android-signin.md b/docs/games/pgs/android/android-signin.md
+index 8a81ff7..3993c17 100644
+--- a/docs/games/pgs/android/android-signin.md
++++ b/docs/games/pgs/android/android-signin.md
+@@ -210,4 +210,4 @@ following steps:
+    "Game opted out of automatic profile creation prompt (using manifest)".
+ 
+ > [!CAUTION]
+-> **Caution:** Suppressing automatic profile creation prevents players without an existing Play Games Services profile from signing in automatically at launch. To maintain broad Play Games Services sign-in coverage for [Google Play Games Level Up](https://developer.android.com/games/guidelines.md.txt#play-games-identity) (`LU-PA-GAA`) and dependent features (Achievements, Game Stats, Sidekick, and Rewards), always initialize the Play Games Services v2 SDK on cold start in production---never gate initialization behind a **Settings** menu---and prompt unauthenticated players using `GamesSignInClient.signIn` at an early natural moment, such as after a tutorial or first gameplay session.
+\ No newline at end of file
++> **Caution:** Suppressing automatic profile creation prevents players without an existing Play Games Services profile from signing in automatically at launch. To maintain broad Play Games Services sign-in coverage for dependent features (such as Achievements, Game Stats, Sidekick, and Rewards), always initialize the Play Games Services v2 SDK on cold start in production---never gate initialization behind a **Settings** menu---and prompt unauthenticated players using `GamesSignInClient.signIn` at an early natural moment, such as after a tutorial or first gameplay session.
+\ No newline at end of file
