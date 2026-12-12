@@ -1,0 +1,38 @@
+diff --git a/docs/develop/ui/views/haptics/actuators.md b/docs/develop/ui/views/haptics/actuators.md
+index a45ef45..db48f79 100644
+--- a/docs/develop/ui/views/haptics/actuators.md
++++ b/docs/develop/ui/views/haptics/actuators.md
+@@ -123,6 +123,7 @@ device:
+ 
+ ### Kotlin
+ 
++
+ ```kotlin
+ val timings: LongArray = longArrayOf(50, 50, 50, 50, 50, 100, 350, 250)
+ val amplitudes: IntArray = intArrayOf(77, 79, 84, 99, 143, 255, 0, 255)
+@@ -131,6 +132,8 @@ val repeatIndex = -1 // Don't repeat.
+ vibrator.vibrate(VibrationEffect.createWaveform(timings, amplitudes, repeatIndex))
+ ```
+ 
++<br />
++
+ ### Java
+ 
+ ```java
+@@ -161,6 +164,7 @@ revised version:
+ 
+ ### Kotlin
+ 
++
+ ```kotlin
+ val timings: LongArray = longArrayOf(
+     25, 25, 50, 25, 25, 25, 25, 25, 25, 25, 75, 25, 25,
+@@ -175,6 +179,8 @@ val repeatIndex = -1 // Don't repeat.
+ vibrator.vibrate(VibrationEffect.createWaveform(timings, amplitudes, repeatIndex))
+ ```
+ 
++<br />
++
+ ### Java
+ 
+ ```java

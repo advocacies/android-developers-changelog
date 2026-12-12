@@ -1,0 +1,12 @@
+diff --git a/docs/google/play/billing/subscription-management-actions.md b/docs/google/play/billing/subscription-management-actions.md
+index 258a39e..dca5e90 100644
+--- a/docs/google/play/billing/subscription-management-actions.md
++++ b/docs/google/play/billing/subscription-management-actions.md
+@@ -388,4 +388,4 @@ update your backend state.
+ ## Testing
+ 
+ To test subscription management actions, see
+-[Test subscription management actions](https://developer.android.com/google/play/billing/test.md.txt#subscription-management-actions).
+\ No newline at end of file
++[Test subscription management actions](https://developer.android.com/google/play/billing/test/subscriptions.md.txt#subscription-management-actions).
+\ No newline at end of file
