@@ -1,0 +1,15 @@
+diff --git a/docs/topic/libraries/data-binding/binding-adapters.md b/docs/topic/libraries/data-binding/binding-adapters.md
+index 7c7fc55..1cc4daf 100644
+--- a/docs/topic/libraries/data-binding/binding-adapters.md
++++ b/docs/topic/libraries/data-binding/binding-adapters.md
+@@ -491,10 +491,6 @@ example:
+    android:layout_height="wrap_content"/>
+ ```
+ 
+-<br />
+-
+-<br />
+-
+ ## Additional resources
+ 
+ To learn more about data binding, see the following resources.

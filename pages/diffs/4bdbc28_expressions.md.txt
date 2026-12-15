@@ -1,0 +1,15 @@
+diff --git a/docs/topic/libraries/data-binding/expressions.md b/docs/topic/libraries/data-binding/expressions.md
+index 27aa57c..1998361 100644
+--- a/docs/topic/libraries/data-binding/expressions.md
++++ b/docs/topic/libraries/data-binding/expressions.md
+@@ -804,10 +804,6 @@ For example, the following layout isn't supported:
+ </layout>
+ ```
+ 
+-<br />
+-
+-<br />
+-
+ ## Additional resources
+ 
+ To learn more about data binding, consult the following additional resources.
