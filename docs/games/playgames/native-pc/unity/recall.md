@@ -50,7 +50,7 @@ Example `manifest.xml` contents:
 ```
 
 > [!NOTE]
-> **Note:** To use the PC SDK while developing in Play mode inside the Unity Editor without digitally signing your game executable or launching it from Google Play Games, place the `manifest.xml` file in the same folder as `Unity.exe` (for example, `C:\Program Files\Unity\Hub\Editor\UNITY_VERSION\Editor\manifest.xml`, where `UNITY_VERSION` is your installed Unity Editor version) and enable developer mode. For additional manifest and registry configuration steps, see the [developer mode setup guide](https://developer.android.com/games/playgames/native-pc/setup/developer_mode.md.txt).
+> **Note:** To use the PC SDK in Play mode inside the Unity Editor, see [Use the PC SDK while developing in Unity](https://developer.android.com/games/playgames/native-pc/unity/developer_mode.md.txt).
 
 ## Create the client
 

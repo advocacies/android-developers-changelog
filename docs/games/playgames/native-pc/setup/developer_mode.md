@@ -25,7 +25,7 @@ Games.
 
 ## Prerequisites
 
-- Obtain an early-access partner (EAP) GUID. This a secret key that allows your development team to use the SDK from within your game engine editor without needing to package or digitally sign your game executable or launch it from Google Play Games.
+- Obtain an early-access partner (EAP) GUID. This is a secret key that allows your development team to use the SDK from within your game engine editor without needing to package or digitally sign your game executable or launch it from Google Play Games.
 
 > [!NOTE]
 > **Note:** Work with your Google Partner to get an early-access partner GUID for your development team. **Prepared to start onboarding?** Reach out by email to [google-play-games-pc@google.com](mailto:google-play-games-pc@google.com). The onboarding specialists will assist you with the next steps.
@@ -48,16 +48,6 @@ Enable developer mode for your application by setting `IsDeveloperMode` to
 </Manifest>
 ```
 
-Place the `manifest.xml` file in the same directory as the executable that
-initializes the SDK. When you run your game in Play mode inside the Unity
-Editor, the initializing process is the Unity Editor itself, so place the
-`manifest.xml` file in the same folder as `Unity.exe` (for example,
-`C:\Program Files\Unity\Hub\Editor\UNITY_VERSION\Editor\manifest.xml`, where
-`UNITY_VERSION` is your installed Unity Editor version). Because that file
-applies to the Unity Editor installation, update or remove it when you switch
-projects. For standalone builds, place the `manifest.xml` file next to your
-built game executable instead.
-
 ## **Step 2**: Enable early access
 
 > [!WARNING]
@@ -73,17 +63,15 @@ terminal with the command:
     C:\> reg add "HKLM\Software\Google\Play Games Services" /v EarlyAccessPartnerGuid /t REG_SZ /d EAP GUID
 
 After you add or update the `EarlyAccessPartnerGuid` value, restart the
-**Google Play Games Services (VERSION)** background service in Windows
-**Services** , where `VERSION` is the installed service version, or restart
-Windows so the updated configuration takes effect immediately. If you use
-command-line tools or inspect service **Properties** , the internal Windows
-service name is `GooglePlayGamesServices-VERSION`. On older installations, the
-display name is **Google Play Games Services** and the internal Windows service
-name is `Google Play Games Services`. Restarting only the Google Play Games
-app window doesn't restart the background service. If you run an unsigned build
-before the background service syncs the updated registry value, SDK
-initialization fails with `InitializationError::kError` (C++) or
-`InitializationError.Error` (C#) and the message `Internal error`.
+**Google Play Games Services (VERSION)** service in Windows **Services** , where
+`VERSION` is the installed service version, or restart Windows. Restarting only
+the Google Play Games app window doesn't restart the service.
+
+> [!NOTE]
+> **Note:** The internal Windows service name is `GooglePlayGamesServices-VERSION`. On earlier installations, both the display name and the internal service name are `Google Play Games Services`.
+
+If SDK initialization fails in developer mode, see the
+[FAQ](https://developer.android.com/games/playgames/native-pc/faq.md.txt#Initialization).
 
 ## **Step 3**: Sign into Google Play Games for PC
 
@@ -91,12 +79,12 @@ When developer mode is enabled, the SDK uses the account signed into
 [Google Play Games for PC](https://play.google.com/googleplaygames) when making API
 calls. If multiple accounts are signed in, the active account will be used.
 
-If your game not been publicly released (has never published to the production
-release track inside of the Play Console), we recommend using a Google Account
-that has joined your game's internal testing group. Internal testers will have
-access to your game before release which is required for some SDK APIs to
-function. For example, completing a purchase with Play Billing. You may manage
-your app's internal testers inside of the
+If your game has not been publicly released (has never published to the
+production release track inside of the Play Console), we recommend using a
+Google Account that has joined your game's internal testing group. Internal
+testers will have access to your game before release which is required for some
+SDK APIs to function. For example, completing a purchase with Play Billing. You
+may manage your app's internal testers inside of the
 [Play Console](https://google.play/business/internal-testing/).
 
 ## Next steps
