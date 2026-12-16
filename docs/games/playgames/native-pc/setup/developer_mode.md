@@ -48,6 +48,16 @@ Enable developer mode for your application by setting `IsDeveloperMode` to
 </Manifest>
 ```
 
+Place the `manifest.xml` file in the same directory as the executable that
+initializes the SDK. When you run your game in Play mode inside the Unity
+Editor, the initializing process is the Unity Editor itself, so place the
+`manifest.xml` file in the same folder as `Unity.exe` (for example,
+`C:\Program Files\Unity\Hub\Editor\UNITY_VERSION\Editor\manifest.xml`, where
+`UNITY_VERSION` is your installed Unity Editor version). Because that file
+applies to the Unity Editor installation, update or remove it when you switch
+projects. For standalone builds, place the `manifest.xml` file next to your
+built game executable instead.
+
 ## **Step 2**: Enable early access
 
 > [!WARNING]
@@ -61,6 +71,19 @@ This can be done either using the Windows Registry Editor, or from an admin cmd
 terminal with the command:
 
     C:\> reg add "HKLM\Software\Google\Play Games Services" /v EarlyAccessPartnerGuid /t REG_SZ /d EAP GUID
+
+After you add or update the `EarlyAccessPartnerGuid` value, restart the
+**Google Play Games Services (VERSION)** background service in Windows
+**Services** , where `VERSION` is the installed service version, or restart
+Windows so the updated configuration takes effect immediately. If you use
+command-line tools or inspect service **Properties** , the internal Windows
+service name is `GooglePlayGamesServices-VERSION`. On older installations, the
+display name is **Google Play Games Services** and the internal Windows service
+name is `Google Play Games Services`. Restarting only the Google Play Games
+app window doesn't restart the background service. If you run an unsigned build
+before the background service syncs the updated registry value, SDK
+initialization fails with `InitializationError::kError` (C++) or
+`InitializationError.Error` (C#) and the message `Internal error`.
 
 ## **Step 3**: Sign into Google Play Games for PC
 
