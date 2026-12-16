@@ -1,0 +1,13 @@
+diff --git a/docs/guide/topics/resources/animation-resource.md b/docs/guide/topics/resources/animation-resource.md
+index 5a215f1..85c5f46 100644
+--- a/docs/guide/topics/resources/animation-resource.md
++++ b/docs/guide/topics/resources/animation-resource.md
+@@ -731,7 +731,7 @@ elements:
+             animation.
+ 
+     `<item>`
+-    :   A single frame of animation. Must be a child of a `<animation-list>` element.
++    :   A single frame of animation. Must be a child of an `<animation-list>` element.
+ 
+         Attributes:
+ 

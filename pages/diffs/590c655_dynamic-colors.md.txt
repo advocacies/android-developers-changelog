@@ -1,0 +1,13 @@
+diff --git a/docs/develop/ui/views/theming/dynamic-colors.md b/docs/develop/ui/views/theming/dynamic-colors.md
+index 8279b99..73cd93e 100644
+--- a/docs/develop/ui/views/theming/dynamic-colors.md
++++ b/docs/develop/ui/views/theming/dynamic-colors.md
+@@ -242,7 +242,7 @@ See Material 3's guidance on [harmonizing custom colors](https://m3.material.io/
+ ![](https://developer.android.com/static/develop/ui/views/theming/images/dynamic-color-icons-widgets.png)
+ 
+ In addition to enabling Dynamic Color theming on your app, you can also support
+-Dynanmic Color theming for
++Dynamic Color theming for
+ [widgets](https://developer.android.com/develop/ui/views/appwidgets/enhance.md.txt#dynamic-colors) starting in
+ Android 12, and for
+ [adaptive icons](https://developer.android.com/develop/ui/views/launch/icon_design_adaptive) starting in

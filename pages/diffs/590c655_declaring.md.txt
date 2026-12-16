@@ -1,0 +1,13 @@
+diff --git a/docs/training/package-visibility/declaring.md b/docs/training/package-visibility/declaring.md
+index f8150f8..21008fe 100644
+--- a/docs/training/package-visibility/declaring.md
++++ b/docs/training/package-visibility/declaring.md
+@@ -46,7 +46,7 @@ by adding a `<queries>` element in your [AAR manifest file](https://developer.an
+ declare in their own manifests.
+ 
+ If your library involves communication with a host app, such as using a
+-[bound service](https://developer.android.com/guide/components/bound-services), include a `<package>` element that specifies the host app's
++[bound service](https://developer.android.com/develop/background-work/services/bound-services.md.txt), include a `<package>` element that specifies the host app's
+ package name:
+ 
+ ```xml

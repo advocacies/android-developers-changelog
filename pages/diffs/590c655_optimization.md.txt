@@ -1,0 +1,21 @@
+diff --git a/docs/develop/ui/compose/graphics/images/optimization.md b/docs/develop/ui/compose/graphics/images/optimization.md
+index a385ecc..fa96d0c 100644
+--- a/docs/develop/ui/compose/graphics/images/optimization.md
++++ b/docs/develop/ui/compose/graphics/images/optimization.md
+@@ -139,6 +139,7 @@ into a composable can trigger unnecessary recompositions.
+ 
+ Pass a stable URL string or `@DrawableRes` `Int` into your composable instead:
+ 
++
+ ```kotlin
+ // Prefer this:
+ @Composable
+@@ -152,6 +153,8 @@ fun MyImage(painter: Painter) {
+ }
+ ```
+ 
++<br />
++
+ ## Recommended for you
+ 
+ - Note: link text is displayed when JavaScript is off
