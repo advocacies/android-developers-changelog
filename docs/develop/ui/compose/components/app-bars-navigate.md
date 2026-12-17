@@ -7,7 +7,7 @@ source: md.txt
 > Documentation index: https://developer.android.com/develop/ui/compose/components/llms.txt
 
 This guide demonstrates how you can make the navigation icon in a [top app
-bar](https://m3.material.io/components/top-app-bar/overview) perform navigation actions.
+bar](https://m3.material.io/components/app-bars/overview) perform navigation actions.
 
 > [!NOTE]
 > **Note:** The example on this page uses `CenterAlignedTopAppBar`, but this is applicable to any app bar component with a `navigationIcon` parameter.

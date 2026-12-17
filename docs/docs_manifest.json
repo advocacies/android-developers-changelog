@@ -176,8 +176,8 @@
     },
     "about/versions/14/get.md": {
       "original_url": "https://developer.android.com/about/versions/14/get",
-      "hash": "ca5bc9c36dda5f3cd019734d18b37e101a660725f7584ad057950c978ed1014c",
-      "last_updated": "2026-12-05T22:12:38.311326",
+      "hash": "dcb8aa0d2f01349ec1922af93dad43acdee67256f2841ef13d9981869af5d803",
+      "last_updated": "2026-12-17T19:35:24.844245",
       "fetch_method": "md.txt"
     },
     "studio/gemini/prompt-library.md": {
@@ -254,8 +254,8 @@
     },
     "games/agdk/game-activity/get-started.md": {
       "original_url": "https://developer.android.com/games/agdk/game-activity/get-started",
-      "hash": "9a65658e531eaf4b1aac7cce15ebe7085482365d27020605369a5ce62651c67e",
-      "last_updated": "2026-12-02T12:52:16.815488",
+      "hash": "4fe21187b362cc339618d2c2ebf0f7679535d3dae88b48a059187fe10943044b",
+      "last_updated": "2026-12-17T19:33:48.994310",
       "fetch_method": "md.txt"
     },
     "develop/ui/views/layout/improving-layouts.md": {
@@ -290,8 +290,8 @@
     },
     "develop/ui/compose/quick-guides/content/create-card-as-container.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/create-card-as-container",
-      "hash": "5f56bda27693da96fb77083f82d18afb0d76d0fecd41d9aa1d97aa41c3fe7b96",
-      "last_updated": "2026-12-16T07:16:51.135472",
+      "hash": "48661dd14e129e41799ebc170be73852acbebd1b36619697ffb4cb0a7eb1652b",
+      "last_updated": "2026-12-17T19:31:04.999120",
       "fetch_method": "md.txt"
     },
     "studio/profile/record-java-kotlin-allocations.md": {
@@ -380,9 +380,9 @@
     },
     "training/testing/local-tests.md": {
       "original_url": "https://developer.android.com/training/testing/local-tests",
-      "hash": "de45c7d5a25bf727068f8e9c31d2a82ccfdceb36145a9a3a7aeff86be5827e15",
-      "last_updated": "2026-12-16T22:29:25.351474",
-      "fetch_method": "html-scrape"
+      "hash": "e358a01938261e98eb752cd8796dbbb6dc3a7d038d00bbca9d0c053ad02f80ac",
+      "last_updated": "2026-12-17T19:30:46.564131",
+      "fetch_method": "md.txt"
     },
     "develop/ui/views/touch-and-input/input.md": {
       "original_url": "https://developer.android.com/develop/ui/views/touch-and-input/input",
@@ -902,8 +902,8 @@
     },
     "studio/releases/past-releases/as-4-1-0-release-notes.md": {
       "original_url": "https://developer.android.com/studio/releases/past-releases/as-4-1-0-release-notes",
-      "hash": "9c5ee240709af5673dd80cb947195cded20dc2b0f49f0db6d6b83ee498f34a0c",
-      "last_updated": "2026-12-02T12:49:29.407935",
+      "hash": "27b41b991672bb53d73a8626e9ab47b2f8e8a05ec0c15939ae99b53137e62c8c",
+      "last_updated": "2026-12-17T19:31:05.874351",
       "fetch_method": "md.txt"
     },
     "develop/ui/compose/layouts/adaptive/support-desktop-windowing.md": {
@@ -1424,8 +1424,8 @@
     },
     "guide/playcore/feature-delivery/on-demand.md": {
       "original_url": "https://developer.android.com/guide/playcore/feature-delivery/on-demand",
-      "hash": "9cd95898577f0631ab5a98f0003d05ad7173446ef2ae30ca00fa1d427236e8ac",
-      "last_updated": "2026-12-06T22:16:42.603812",
+      "hash": "2a2def59b3c22eac5bee748d61453e742bd82c438edd6955f316e9095846e73e",
+      "last_updated": "2026-12-17T19:35:14.025817",
       "fetch_method": "md.txt"
     },
     "develop/ui/views/touch-and-input/input-compatibility-on-large-screens.md": {
@@ -1604,8 +1604,8 @@
     },
     "develop/ui/compose/quick-guides/content/display-paging-list.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/display-paging-list",
-      "hash": "588b6c5466207e530da99f03a4141f820c34a7f587699880878a6f93681a8488",
-      "last_updated": "2026-12-16T07:18:16.786178",
+      "hash": "80060eb5c7e92afb540ad07dd457d1ed7086a6d55605c3f947236033eaca35c9",
+      "last_updated": "2026-12-17T19:32:27.018281",
       "fetch_method": "md.txt"
     },
     "guide/topics/connectivity/cross-device-sdk/device-discovery.md": {
@@ -1736,8 +1736,8 @@
     },
     "develop/ui/compose/quick-guides/content/create-chip.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/create-chip",
-      "hash": "d2a1b61c2ca6393fc43fbdd043c4305910127f73ffc1b16d44e63b174a595e52",
-      "last_updated": "2026-12-15T11:47:01.409763",
+      "hash": "bd8c1d2cf42966c1a0bcca760b9f81398517cda7f5791e99c73c0ae71deb8359",
+      "last_updated": "2026-12-17T19:29:21.373237",
       "fetch_method": "md.txt"
     },
     "studio/releases/fixed-bugs/studio/2025.1.3.md": {
@@ -1964,9 +1964,9 @@
     },
     "games/develop/all-screens.md": {
       "original_url": "https://developer.android.com/games/develop/all-screens",
-      "hash": "0e487e3102dab6e4e1ee488e372b63374b927198db97671a6ada0b45c7af1ed7",
-      "last_updated": "2026-12-16T22:31:11.649089",
-      "fetch_method": "html-scrape"
+      "hash": "b6a0563fe044ad9421dd24ff41ce50ec8e9a54cd5a03f28148671bed270fe34e",
+      "last_updated": "2026-12-17T19:32:16.792646",
+      "fetch_method": "md.txt"
     },
     "games/services/publishing/api/leaderboardConfigurations/update.md": {
       "original_url": "https://developer.android.com/games/services/publishing/api/leaderboardConfigurations/update",
@@ -2822,8 +2822,8 @@
     },
     "about/versions/15/get.md": {
       "original_url": "https://developer.android.com/about/versions/15/get",
-      "hash": "43f48b23733fe05f3579e331873a4a6a4cf631403a24090ba6ec5483c34a526c",
-      "last_updated": "2026-12-05T22:08:11.000316",
+      "hash": "0d8f399f07415c8f8112874d845fa21b4c95ae821a96303ca399ee2b9294d5c1",
+      "last_updated": "2026-12-17T19:31:04.855937",
       "fetch_method": "md.txt"
     },
     "develop/ui/compose/components/progress.md": {
@@ -3248,8 +3248,8 @@
     },
     "topic/libraries/architecture/viewmodel/viewmodel-apis.md": {
       "original_url": "https://developer.android.com/topic/libraries/architecture/viewmodel/viewmodel-apis",
-      "hash": "b90cca4aa781304d4c81a9b1fccc26c556bc460152865fb5b6eba42d243d29d6",
-      "last_updated": "2026-12-12T07:27:08.087094",
+      "hash": "aba5d1e2009064f733cd8a78d8ad7d7fa96805384a7228292b8bde6faa102f3d",
+      "last_updated": "2026-12-17T19:35:12.583472",
       "fetch_method": "md.txt"
     },
     "courses/pathways/android-development-with-kotlin-4.md": {
@@ -3320,8 +3320,8 @@
     },
     "develop/ui/compose/quick-guides/content/add-toggle-switch.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/add-toggle-switch",
-      "hash": "ec797326096c59649ec99d8a782725aeb9e692742035ac51add40a24b635040f",
-      "last_updated": "2026-12-15T11:47:44.077718",
+      "hash": "3fc860bc92ec14f5d4131df31cb38ffbcc4bb47936e74285cdc121e3af3e223e",
+      "last_updated": "2026-12-17T19:29:55.220640",
       "fetch_method": "md.txt"
     },
     "guide/topics/manifest/uses-native-library-element.md": {
@@ -4298,8 +4298,8 @@
     },
     "training/wearables/compose/navigation.md": {
       "original_url": "https://developer.android.com/training/wearables/compose/navigation",
-      "hash": "e2fa12b0d8f49bd3f158412c20d4b4d519252753c804609f4df843f19dfc0164",
-      "last_updated": "2026-11-28T22:03:40.366102",
+      "hash": "08496f5137d461cbb5e0264b6cc53745d7e12b45a9a4f2a3be5ebcc660c41643",
+      "last_updated": "2026-12-17T19:34:30.860824",
       "fetch_method": "md.txt"
     },
     "podcasts/apps-games-insights/succeeding-in-4x-strategy-games.md": {
@@ -4406,8 +4406,8 @@
     },
     "develop/ui/compose/quick-guides/content/create-bottom-sheet.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/create-bottom-sheet",
-      "hash": "c87d51fe5e7a00b04ece773905741890f7744894729259cb06c89ffb8082c184",
-      "last_updated": "2026-12-15T11:52:14.587053",
+      "hash": "133118563548f4e5b486c7587b11003b34e0c38cd24d65dfab56d3ff65130fb4",
+      "last_updated": "2026-12-17T19:34:39.286743",
       "fetch_method": "md.txt"
     },
     "privacy-and-security/risks/content-resolver.md": {
@@ -4910,8 +4910,8 @@
     },
     "studio/install.md": {
       "original_url": "https://developer.android.com/studio/install",
-      "hash": "4db447bdf8dbf3e6ed65d46ef22aa18d7c6ac01f935b0af4486afac8bd74d167",
-      "last_updated": "2026-12-11T07:31:11.942172",
+      "hash": "42e31f92a07a7294cd721a95b0dc2afcabcd2f5e90731edb967373bd2f349468",
+      "last_updated": "2026-12-17T19:35:58.278456",
       "fetch_method": "md.txt"
     },
     "studio/releases/fixed-bugs/studio/2023.3.2.md": {
@@ -4934,8 +4934,8 @@
     },
     "develop/devices/assistant/read-it.md": {
       "original_url": "https://developer.android.com/develop/devices/assistant/read-it",
-      "hash": "67621c8a8971d77ae0e94b297d09f0efa564b68a20ff62ec8d7ff175877deeac",
-      "last_updated": "2026-11-10T21:08:13.398642",
+      "hash": "4133cd99dbe7fc6e9f44c8bd64435ddee7a6edb9693ce10bb8030b4bd7f8c7d4",
+      "last_updated": "2026-12-17T19:29:55.778960",
       "fetch_method": "md.txt"
     },
     "google/play/billing/one-time-product-multi-purchase-options-offers.md": {
@@ -5666,8 +5666,8 @@
     },
     "about/versions/11/setup-sdk.md": {
       "original_url": "https://developer.android.com/about/versions/11/setup-sdk",
-      "hash": "6520e441d04d30837bc90242ebf23154f4dad482c54fb37959d8ee0adb67ec97",
-      "last_updated": "2026-12-05T22:07:15.534135",
+      "hash": "ad3218017bead9ee4dce3d2cfbc3dfaabba1d2247135b715e14459ac2e9ba6a0",
+      "last_updated": "2026-12-17T19:30:01.141202",
       "fetch_method": "md.txt"
     },
     "design/ui/wear/guides/m2-5/behaviors-and-patterns/permission.md": {
@@ -6200,14 +6200,14 @@
     },
     "ndk/guides/jni-tips.md": {
       "original_url": "https://developer.android.com/ndk/guides/jni-tips",
-      "hash": "722951a49283a3f49bc42d8e3176ddbfa37213b2880df7ada3c62d6c1159f98d",
-      "last_updated": "2026-12-01T05:27:29.491105",
+      "hash": "2c38e849d7293f2f18dc3a75811f07ae4bbb60e6eefc7f1d82ee36345a2d7a91",
+      "last_updated": "2026-12-17T19:36:01.471235",
       "fetch_method": "md.txt"
     },
     "training/cars/media/create-media-browser/content-hierarchy.md": {
       "original_url": "https://developer.android.com/training/cars/media/create-media-browser/content-hierarchy",
-      "hash": "f36d12f426e645a1558e09e050e0e3e1241d46e02c840ac38d970814bbb37406",
-      "last_updated": "2026-12-01T05:21:41.210641",
+      "hash": "d63355397621e177c9c21c5d2cfeb46aebfb5bafb925b268bea78da0cba8bf26",
+      "last_updated": "2026-12-17T19:30:03.589801",
       "fetch_method": "md.txt"
     },
     "develop/ui/compose/quick-guides/content/lazily-load-list.md": {
@@ -6608,14 +6608,14 @@
     },
     "google/play/billing/subscriptions.md": {
       "original_url": "https://developer.android.com/google/play/billing/subscriptions",
-      "hash": "4089d46147efc9f25831cef1611cae3d780474f7604507dbda60a2511356cb65",
-      "last_updated": "2026-12-12T07:22:09.890398",
+      "hash": "b58443129868485d5db32f3a471716486003a78b718109fa456168b0aabaed01",
+      "last_updated": "2026-12-17T19:30:57.787823",
       "fetch_method": "md.txt"
     },
     "google/play/integrity/native-setup.md": {
       "original_url": "https://developer.android.com/google/play/integrity/native-setup",
-      "hash": "c3844e98f4872719940a17cc9c34231d6d174bbfb5bc038737b1a5bb9494bd0c",
-      "last_updated": "2026-12-11T07:30:08.193177",
+      "hash": "1db0f3285fafcc39c1b7dd9fb569d7d23ea566298756da20349111a9d9c7261e",
+      "last_updated": "2026-12-17T19:35:26.967742",
       "fetch_method": "md.txt"
     },
     "jetpack/androidx/releases/drawerlayout.md": {
@@ -6758,8 +6758,8 @@
     },
     "guide/navigation/migrate.md": {
       "original_url": "https://developer.android.com/guide/navigation/migrate",
-      "hash": "742d6b6b2597a66e99c73411227624fc08403dd88aaa8d8f775d8e2565f03582",
-      "last_updated": "2026-12-12T07:23:55.081381",
+      "hash": "1f871528dd0a35b896b69c2c391c60bb50c70e869b2fcc636f9817a790bc0d31",
+      "last_updated": "2026-12-17T19:32:29.774446",
       "fetch_method": "md.txt"
     },
     "develop/ui/views/animations/additional-resources.md": {
@@ -7010,8 +7010,8 @@
     },
     "about/versions/10/migration.md": {
       "original_url": "https://developer.android.com/about/versions/10/migration",
-      "hash": "92c26b805c749f4769e9c59b133433d957f90fb55d31c47c32b7f15c7a12814a",
-      "last_updated": "2026-12-05T22:06:38.175845",
+      "hash": "52d00ea15e3c24711e3485250cbba98265a5bb76fbd3964d269b167271c0c66b",
+      "last_updated": "2026-12-17T19:29:10.343962",
       "fetch_method": "md.txt"
     },
     "about/versions/oreo.md": {
@@ -7238,8 +7238,8 @@
     },
     "develop/ui/compose/quick-guides/content/create-button.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/create-button",
-      "hash": "3f4d0fdea25b99fa301acbb4caaad02e9b75ae16122af23b2a73cc303ab083d0",
-      "last_updated": "2026-12-15T11:51:36.241984",
+      "hash": "53412bcdae36cf88dfeaede1b6de1f32b38a3636b449d75c352b83c3e63246f6",
+      "last_updated": "2026-12-17T19:33:45.988577",
       "fetch_method": "md.txt"
     },
     "develop/connectivity/wifi/wifi-save-network-passpoint-config.md": {
@@ -7376,8 +7376,8 @@
     },
     "develop/ui/compose/graphics/draw/overview.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/graphics/draw/overview",
-      "hash": "311ebf90a43605638bb027ff7db086c19ba2c6a24753ac3db01cca1f197f911f",
-      "last_updated": "2026-12-01T05:26:35.335904",
+      "hash": "89d4237890651f7b0bb2830f2b573383fe69af7f4093ab09f32dd6145006285f",
+      "last_updated": "2026-12-17T19:35:25.429901",
       "fetch_method": "md.txt"
     },
     "develop/ui/compose/layouts/adaptive/support-connected-displays.md": {
@@ -7904,8 +7904,8 @@
     },
     "about/versions/17/get.md": {
       "original_url": "https://developer.android.com/about/versions/17/get",
-      "hash": "4dc494c6ad40efcfb3d1b003c07179c52f47187705a2ac69a4e719f773bd2ccf",
-      "last_updated": "2026-12-05T22:08:01.807138",
+      "hash": "fef639ee2791c5db1413dff5724ff58990d82505a8ccd5249366ec49200ad29b",
+      "last_updated": "2026-12-17T19:30:51.812380",
       "fetch_method": "md.txt"
     },
     "topic/performance/threads.md": {
@@ -8252,8 +8252,8 @@
     },
     "google/play/billing/play-developer-apis-release-notes.md": {
       "original_url": "https://developer.android.com/google/play/billing/play-developer-apis-release-notes",
-      "hash": "694e4fcb17fcb55bb692feeefb38d48c3d7b78da1248de6174e23e9ea25aadca",
-      "last_updated": "2026-12-09T01:11:42.558200",
+      "hash": "aa10cc3cc15d6314c61cbf44bf7c3b3dacf78c40f715831cca65149c2255d182",
+      "last_updated": "2026-12-17T19:35:33.867785",
       "fetch_method": "md.txt"
     },
     "develop/background-work/background-tasks/persistent/threading/listenableworker.md": {
@@ -8378,8 +8378,8 @@
     },
     "media/camera/camerax/camera1-to-camerax.md": {
       "original_url": "https://developer.android.com/media/camera/camerax/camera1-to-camerax",
-      "hash": "805ae026a0357d5f4cf92a1a88ff7d9af5b73f1fe28ad0d5340839397757f8a8",
-      "last_updated": "2026-12-12T07:27:14.891167",
+      "hash": "96c134e5a4c5653367c590ec584be7377f6c9f9d88f1764a153aff0c612eec39",
+      "last_updated": "2026-12-17T19:35:20.225591",
       "fetch_method": "md.txt"
     },
     "develop/ui/compose/adopt/for-large-teams.md": {
@@ -8756,8 +8756,8 @@
     },
     "training/basics/intents/limit-play-loading.md": {
       "original_url": "https://developer.android.com/training/basics/intents/limit-play-loading",
-      "hash": "be01ea26159a12e13fbaf61bfd79a8d1e02ddabc6b94ad27146d66d35e7edbfe",
-      "last_updated": "2026-12-15T11:49:45.338212",
+      "hash": "b8be2dcc05c50cca74100a658d9ab98335c4e03267bb93df7b1f58375523eefc",
+      "last_updated": "2026-12-17T19:32:09.322516",
       "fetch_method": "md.txt"
     },
     "tools/mksdcard.md": {
@@ -9026,8 +9026,8 @@
     },
     "about/versions/17/setup-sdk.md": {
       "original_url": "https://developer.android.com/about/versions/17/setup-sdk",
-      "hash": "57deb121376a5770cbf8ec7bab324a02364ec9e765307d4a9aadd017a28f99c2",
-      "last_updated": "2026-12-05T22:07:56.157277",
+      "hash": "21aea0b6d95c8e6e518b66e8de9c7a8aeeff75023dec95aa74ca883a78ac9c67",
+      "last_updated": "2026-12-17T19:31:07.836193",
       "fetch_method": "md.txt"
     },
     "develop/ui/compose/accessibility/scalable-content.md": {
@@ -9062,8 +9062,8 @@
     },
     "games/optimize/vitals.md": {
       "original_url": "https://developer.android.com/games/optimize/vitals",
-      "hash": "62af0d3ba5c8612518e5e5a0c04138155eec8d1b22d322c0110e50c46edbd749",
-      "last_updated": "2026-10-09T20:01:51.855305",
+      "hash": "ccca2d4d31026712936800fd1080d05516c0e48ebad7a92c3dc6a15a72855815",
+      "last_updated": "2026-12-17T19:30:57.033928",
       "fetch_method": "md.txt"
     },
     "developer-verification/guides/google-play-console.md": {
@@ -9260,8 +9260,8 @@
     },
     "about/versions/12/12L/get.md": {
       "original_url": "https://developer.android.com/about/versions/12/12L/get",
-      "hash": "99918137699a056c692b2cf8044652039516b08211fca99a975a93e49ac5f6e2",
-      "last_updated": "2026-12-05T22:11:12.057775",
+      "hash": "9287fff9820fe68669b462830b6d52e0d0a3d8d60471d75bad0cc0c2ec6c838c",
+      "last_updated": "2026-12-17T19:33:43.816777",
       "fetch_method": "md.txt"
     },
     "identity/sign-in/credential-provider.md": {
@@ -9284,8 +9284,8 @@
     },
     "about/versions/android-3.0-highlights.md": {
       "original_url": "https://developer.android.com/about/versions/android-3.0-highlights",
-      "hash": "fc1912e5d690850bf274c16b5190e73ee7990ad9438ef31d1c734fb1a95f8176",
-      "last_updated": "2026-12-01T05:26:41.452250",
+      "hash": "1ed9d469bc177b48bb9cca592863527107c86e4711abdb76f571158e54f9487c",
+      "last_updated": "2026-12-17T19:35:28.767545",
       "fetch_method": "md.txt"
     },
     "games/services/unity/v2/api/interface/google-play-games/basic-api/saved-game/i-saved-game-metadata.md": {
@@ -9566,8 +9566,8 @@
     },
     "google/play/billing/rtdn-reference.md": {
       "original_url": "https://developer.android.com/google/play/billing/rtdn-reference",
-      "hash": "c935cb4d61647042d2f1d5b2fbcaae36eae8bb49cfc99848042e3378e0070ffc",
-      "last_updated": "2026-12-15T11:48:34.341725",
+      "hash": "822c9c8c6373cef9f906cc499969e1d6457b1d9bc998b5d87cea7fddf6cfb20b",
+      "last_updated": "2026-12-17T19:31:02.588123",
       "fetch_method": "md.txt"
     },
     "courses/quizzes/jetpack-compose-for-android-developers-4/jetpack-compose-for-android-developers-4.md": {
@@ -9686,8 +9686,8 @@
     },
     "google/play/integrity/setup.md": {
       "original_url": "https://developer.android.com/google/play/integrity/setup",
-      "hash": "979348d8f08e1ea7a2e0083727c1b83de4e5381495511270f7b10057198664d8",
-      "last_updated": "2026-12-16T22:30:20.405945",
+      "hash": "d6fa552b0a2eeecc72e94f6561167691bfce457cf215f857ec2bb73ac6787ba2",
+      "last_updated": "2026-12-17T19:31:33.805436",
       "fetch_method": "md.txt"
     },
     "training/wearables/data/events.md": {
@@ -9746,8 +9746,8 @@
     },
     "guide/playcore/in-app-updates/native.md": {
       "original_url": "https://developer.android.com/guide/playcore/in-app-updates/native",
-      "hash": "99bcaa2d56027e81367a9718dc21c19f3718023f63ed21beea9dbbd6f04f6661",
-      "last_updated": "2026-12-06T22:13:40.396276",
+      "hash": "645e4ae0b96b1be2d4a65647e42ad215e65a97b8aa515a90b4e2dce6cd5ae475",
+      "last_updated": "2026-12-17T19:31:41.543323",
       "fetch_method": "md.txt"
     },
     "develop/xr/jetpack-xr-sdk/ai-glasses/support-different-types.md": {
@@ -10016,8 +10016,8 @@
     },
     "studio/run/emulator-commandline.md": {
       "original_url": "https://developer.android.com/studio/run/emulator-commandline",
-      "hash": "2fa155a450b311a772a679350ec4b142c88166a7290c861904b92b34a21eb59a",
-      "last_updated": "2026-12-16T07:21:51.428754",
+      "hash": "12c30910a025dd649387fed54dc0bc8173947f02f2fd6e9a8b7c9c5d8d0b990b",
+      "last_updated": "2026-12-17T19:36:00.257758",
       "fetch_method": "md.txt"
     },
     "design/ui/ai-glasses/guides/surfaces/ai-in-your-app.md": {
@@ -10400,14 +10400,14 @@
     },
     "topic/modularization/patterns.md": {
       "original_url": "https://developer.android.com/topic/modularization/patterns",
-      "hash": "60b6138d84f42a791e0146045ab4716626cfaaaad7204c4a897d5855b052bb34",
-      "last_updated": "2026-12-16T07:17:29.073913",
+      "hash": "666b638fd14174a9b172e25e4711dcd85c14b8461375af8e96a7bdae906441a8",
+      "last_updated": "2026-12-17T19:31:44.799692",
       "fetch_method": "md.txt"
     },
     "develop/ui/compose/quick-guides/content/create-scrollable-grid.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/create-scrollable-grid",
-      "hash": "9881a64c10decacf17942a332a4b0f6f455ac66e1b8e69978dda32bd53e70edd",
-      "last_updated": "2026-12-16T07:21:50.250816",
+      "hash": "130dbe3e0bc5c0c306840fde33734b8c1c0ef7a662c99a2b97a0b4ca313d3fbf",
+      "last_updated": "2026-12-17T19:36:15.696755",
       "fetch_method": "md.txt"
     },
     "courses/quizzes/android-ai-overview.md": {
@@ -10466,8 +10466,8 @@
     },
     "about/versions/oreo/android-8.0-migration.md": {
       "original_url": "https://developer.android.com/about/versions/oreo/android-8.0-migration",
-      "hash": "47ecded501b6ccc43db1ba3fb6df7451f5f8e8313fd47618aca19cf8ace7da00",
-      "last_updated": "2026-12-05T22:08:48.883139",
+      "hash": "b34e2119569d9a806a3a67823517c775ad33579026acb01fb614840c79c46911",
+      "last_updated": "2026-12-17T19:31:40.437441",
       "fetch_method": "md.txt"
     },
     "training/app-links/tools.md": {
@@ -10538,8 +10538,8 @@
     },
     "about/versions/17/behavior-changes-17.md": {
       "original_url": "https://developer.android.com/about/versions/17/behavior-changes-17",
-      "hash": "b8264a376260c67082729b3483545659ef545cb678adb2b70df4fe90575de3bb",
-      "last_updated": "2026-12-10T05:25:27.892201",
+      "hash": "1017026c4f8911cba7ab396fe2eada059bb59be3ca904452baa67e3645d4bab9",
+      "last_updated": "2026-12-17T19:31:36.491605",
       "fetch_method": "md.txt"
     },
     "develop/ui/views/layout/webapps/jsengine.md": {
@@ -10976,8 +10976,8 @@
     },
     "studio/publish/insights.md": {
       "original_url": "https://developer.android.com/studio/publish/insights",
-      "hash": "3290823a2bb611862a9af91e2f91b92a660ffb3b15864169ac3581d9d441f689",
-      "last_updated": "2026-11-24T23:44:56.206452",
+      "hash": "a60e999400e4027415e23bb9f60c9e376c6529a1906487033af4b6ff45cc36eb",
+      "last_updated": "2026-12-17T19:31:42.401811",
       "fetch_method": "md.txt"
     },
     "about/versions/11/privacy/permissions.md": {
@@ -11510,8 +11510,8 @@
     },
     "latest-updates.md": {
       "original_url": "https://developer.android.com/latest-updates",
-      "hash": "56e8544c31d77297fbeb4fa48422ac9263436acc8d457147e27024ea10c0764f",
-      "last_updated": "2026-12-16T22:33:24.444537",
+      "hash": "cf6c0e12385066987bfc184e4d2cd3a9c30f20a46814848c9972d70fa1ae3fdd",
+      "last_updated": "2026-12-17T19:34:46.870753",
       "fetch_method": "md.txt"
     },
     "design/ui/cars/guides/templates/map-content-template.md": {
@@ -11552,8 +11552,8 @@
     },
     "develop/devices/assistant/assistant-sharing.md": {
       "original_url": "https://developer.android.com/develop/devices/assistant/assistant-sharing",
-      "hash": "abac405782930feef7aa105d59bb2b110498df015c9f1817b806f7f14c5cd321",
-      "last_updated": "2026-11-10T21:08:14.987695",
+      "hash": "c9aab1206c196acabfb28e2c3ea7dd0c777fa36cb5c1e17d1bd0d4e638553845",
+      "last_updated": "2026-12-17T19:29:52.893729",
       "fetch_method": "md.txt"
     },
     "games/pgs/android/migrate-to-v2.md": {
@@ -11978,8 +11978,8 @@
     },
     "google/play/integrity/overview.md": {
       "original_url": "https://developer.android.com/google/play/integrity/overview",
-      "hash": "0797b4ee07cf04ccea361153e8544dde04d8a9e9f7a82e9d59cfc656b525504a",
-      "last_updated": "2026-11-13T21:12:35.486152",
+      "hash": "e6eac7a892997c4ebe481f530270349f402e512dcccd6fde346df6de8c1377f7",
+      "last_updated": "2026-12-17T19:34:34.847638",
       "fetch_method": "md.txt"
     },
     "media/media3/transformer/multi-asset.md": {
@@ -12146,8 +12146,8 @@
     },
     "training/data-storage/shared/photo-picker/embedded.md": {
       "original_url": "https://developer.android.com/training/data-storage/shared/photo-picker/embedded",
-      "hash": "b59beb4ff93ce4ccba48e89ff36a6fb02df6471f8520059afdb0f6da5a79ea15",
-      "last_updated": "2026-12-11T07:24:33.359478",
+      "hash": "25f35e985165b41f12e5cc35a23b0e86c75833113620e948e0300bd4c1e3f612",
+      "last_updated": "2026-12-17T19:29:55.670492",
       "fetch_method": "md.txt"
     },
     "training/data-storage/use-cases.md": {
@@ -13418,8 +13418,8 @@
     },
     "guide/topics/manifest/activity-alias-element.md": {
       "original_url": "https://developer.android.com/guide/topics/manifest/activity-alias-element",
-      "hash": "86dc7aea67fe569de18a7a0562dea92866a4556d08a51a9758f344ffaacdeca4",
-      "last_updated": "2026-12-02T12:52:15.538292",
+      "hash": "550b49e01613a158393db869b3c3c64d2e87980046803fd04e6e897a350461c7",
+      "last_updated": "2026-12-17T19:33:51.075785",
       "fetch_method": "md.txt"
     },
     "studio/profile/cpu-profiler.md": {
@@ -13880,8 +13880,8 @@
     },
     "studio/nightly.md": {
       "original_url": "https://developer.android.com/studio/nightly",
-      "hash": "784e4769a7dfc2e73b04807188b4ea498e5c8071ade923e2e20ecb8488049edc",
-      "last_updated": "2026-12-16T22:34:09.949610",
+      "hash": "71ba9a4b7d07c678ebda39d666371698758f1cbd0a75883d4258b54b5aff341d",
+      "last_updated": "2026-12-17T19:35:32.564069",
       "fetch_method": "md.txt"
     },
     "develop/xr/jetpack-xr-sdk/arcore/hands.md": {
@@ -13904,8 +13904,8 @@
     },
     "training/data-storage/shared/photo-picker.md": {
       "original_url": "https://developer.android.com/training/data-storage/shared/photo-picker",
-      "hash": "f72ba8ede37b8b94da71527c6e10fade3ff9070cac769f0382bc9d56b0426ab5",
-      "last_updated": "2026-12-11T07:25:26.197171",
+      "hash": "4fad8a2c8ec2bf704ffd39e00eeea545f6a994372e2a1860f2701249bf65c805",
+      "last_updated": "2026-12-17T19:31:06.387707",
       "fetch_method": "md.txt"
     },
     "topic/performance/power/battery-historian.md": {
@@ -14204,8 +14204,8 @@
     },
     "google/play/billing/lifecycle/one-time.md": {
       "original_url": "https://developer.android.com/google/play/billing/lifecycle/one-time",
-      "hash": "a85729deab30e1301e8a9ce28b7a9b4ab9e0740895b9c67b304f734a164d3064",
-      "last_updated": "2026-12-16T07:19:40.951837",
+      "hash": "8f18e82c9a2a8437c13ab57b78008b1ec05df54fc50f6542b81de966cc8546e9",
+      "last_updated": "2026-12-17T19:33:47.335796",
       "fetch_method": "md.txt"
     },
     "security_at_android_dot_com.txt.md": {
@@ -14342,8 +14342,8 @@
     },
     "studio.md": {
       "original_url": "https://developer.android.com/studio",
-      "hash": "30d8512ad7de40f55a0c9a32bab35b63d1749eefad7c16bd2c860481cdd5a1ce",
-      "last_updated": "2026-12-09T01:08:43.136261",
+      "hash": "245b4e5f1029e18c576cc0db0c4777384f68a4bdb6965fd4880663b2bb4dc6fd",
+      "last_updated": "2026-12-17T19:32:21.952094",
       "fetch_method": "md.txt"
     },
     "studio/releases/past-releases/as-3-3-0-release-notes.md": {
@@ -14630,8 +14630,8 @@
     },
     "about/versions/16/features.md": {
       "original_url": "https://developer.android.com/about/versions/16/features",
-      "hash": "86da2179ef5b37967e9c52557dcde32aa03837793f0264661ee32d6a3bd840cc",
-      "last_updated": "2026-12-05T22:12:43.610930",
+      "hash": "2acb8cab1d91dea3a5b827a4c97ddea383520d02173f39c27b5f353620ac2a58",
+      "last_updated": "2026-12-17T19:35:12.618385",
       "fetch_method": "md.txt"
     },
     "jetpack/androidx/releases/work.md": {
@@ -14894,8 +14894,8 @@
     },
     "about/versions/16/setup-sdk.md": {
       "original_url": "https://developer.android.com/about/versions/16/setup-sdk",
-      "hash": "fe867613960c07ed7a822079cc63b1b1b2beb27463427662a06f12c855cfc130",
-      "last_updated": "2026-12-05T22:12:37.553884",
+      "hash": "3bed4d09c0e5be1511c3b0d69046e3ffbdc27f7d1c444ade46a7473b901159f1",
+      "last_updated": "2026-12-17T19:35:13.643037",
       "fetch_method": "md.txt"
     },
     "training/wearables/watch-faces/self-tag.md": {
@@ -15218,8 +15218,8 @@
     },
     "about/versions/16/get.md": {
       "original_url": "https://developer.android.com/about/versions/16/get",
-      "hash": "349e8e3cf5fc085c417473c8638c527ed8cc90c58dd321552107762c3a2f6a52",
-      "last_updated": "2026-12-05T22:09:45.000183",
+      "hash": "51349d5407f9e7dae7afd9f6ac0d1d36504a25eb06b66e2a9b6af3ab7991a3ec",
+      "last_updated": "2026-12-17T19:32:23.601493",
       "fetch_method": "md.txt"
     },
     "jetpack/androidx/releases/annotation.md": {
@@ -15320,8 +15320,8 @@
     },
     "topic/modularization.md": {
       "original_url": "https://developer.android.com/topic/modularization",
-      "hash": "edbd90952ef9b809e855b3fa1d5c9891845032a245a1c0dfa7190124879e3b16",
-      "last_updated": "2026-06-28T16:09:14.062247",
+      "hash": "9995a39585e796175ce2aca3c3796e2273f382772cd6991f55a752fddefef862",
+      "last_updated": "2026-12-17T19:32:13.882574",
       "fetch_method": "md.txt"
     },
     "about/versions/16/qpr2/feedback.md": {
@@ -15764,8 +15764,8 @@
     },
     "media/optimize/audio-focus.md": {
       "original_url": "https://developer.android.com/media/optimize/audio-focus",
-      "hash": "452e49148e27a488b6b3a42db6c9e4b7251919ec6b2f35f86ce62a61c9290e5d",
-      "last_updated": "2026-11-19T22:34:08.782761",
+      "hash": "3cb89ffe4edd349124290c399b315b8bf8fa6f5740cefeaf431beea394b55050",
+      "last_updated": "2026-12-17T19:32:13.550366",
       "fetch_method": "md.txt"
     },
     "design/ui/wear/guides/m2-5/components/buttons.md": {
@@ -16010,8 +16010,8 @@
     },
     "studio/releases.md": {
       "original_url": "https://developer.android.com/studio/releases",
-      "hash": "f30b3d7ba1d0fff44017f6adb530e414d14458710fec2db45c50c1b166ec39c4",
-      "last_updated": "2026-12-11T07:30:28.219064",
+      "hash": "4486f464edca8c4299fb0d3a82f501dd93c756174fb3856768f4a9739b504565",
+      "last_updated": "2026-12-17T19:35:26.343717",
       "fetch_method": "md.txt"
     },
     "games/pgs/android/troubleshooting.md": {
@@ -16466,8 +16466,8 @@
     },
     "guide/playcore/in-app-review/native.md": {
       "original_url": "https://developer.android.com/guide/playcore/in-app-review/native",
-      "hash": "8bd06b06cdb2d4812e2c43559ff71490e33456101da59fb13f4d6b3bc85d3399",
-      "last_updated": "2026-12-06T22:17:22.081953",
+      "hash": "75029aa9255f793e1c92d6fa14e05bb643a8c45aab30c6f01aa16fcb5cb4c85e",
+      "last_updated": "2026-12-17T19:36:19.513732",
       "fetch_method": "md.txt"
     },
     "studio/platform/debug.md": {
@@ -16496,8 +16496,8 @@
     },
     "develop/ui/compose/quick-guides/content/display-app-bar.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/display-app-bar",
-      "hash": "7608dc3654d9973daefdd02ef86ba9e71b48448670b96173fdbce026f7bc3f52",
-      "last_updated": "2026-12-15T11:53:49.400695",
+      "hash": "a7491d9f2f0c200552cbe7a4c3fce86c81e6e55d5875288b8f13b23168507475",
+      "last_updated": "2026-12-17T19:35:58.139727",
       "fetch_method": "md.txt"
     },
     "training/package-visibility.md": {
@@ -16604,8 +16604,8 @@
     },
     "training/wearables/tiles/debug.md": {
       "original_url": "https://developer.android.com/training/wearables/tiles/debug",
-      "hash": "e13986064c06c1a46a02d0db589386e218be78e6aa9dfdff9d8ff17b8459191a",
-      "last_updated": "2026-12-16T22:31:52.234782",
+      "hash": "f46f72ff8cdbf87f325e265ca7834a963608ab8f64e2ea7d34297079990b412c",
+      "last_updated": "2026-12-17T19:33:06.946233",
       "fetch_method": "md.txt"
     },
     "stories/instant-apps/vimeo.md": {
@@ -17708,8 +17708,8 @@
     },
     "games/pgs/unity/achievements.md": {
       "original_url": "https://developer.android.com/games/pgs/unity/achievements",
-      "hash": "14434d182ba8fdacbb71ed950cb8bff6e70d6ed8c90a6a6ee36bcf62aaa56b2c",
-      "last_updated": "2026-12-12T07:21:15.952387",
+      "hash": "aafce46af68f3778078dfaefe190900149b883492a8ce10c783c3fbba3726a69",
+      "last_updated": "2026-12-17T19:30:02.179966",
       "fetch_method": "md.txt"
     },
     "design/ui/ai-glasses.md": {
@@ -17822,8 +17822,8 @@
     },
     "topic/libraries/architecture/viewmodel/viewmodel-savedstate.md": {
       "original_url": "https://developer.android.com/topic/libraries/architecture/viewmodel/viewmodel-savedstate",
-      "hash": "e47ec9787bf6c275e1221c2cf168ff83b025b4ac681979cb0b95d4f977101e13",
-      "last_updated": "2026-12-12T07:22:54.566492",
+      "hash": "860aabff93b144d5c2c021d1c9c69646de86dad41f190b97621090a4df3e481e",
+      "last_updated": "2026-12-17T19:31:43.414732",
       "fetch_method": "md.txt"
     },
     "training/app-links/configure-assetlinks.md": {
@@ -18008,8 +18008,8 @@
     },
     "guide/topics/manifest/manifest-intro.md": {
       "original_url": "https://developer.android.com/guide/topics/manifest/manifest-intro",
-      "hash": "cc8d17f75f438175e89f2b5f7953b3454bb1e4aa794f11632a8288eb209b7e0b",
-      "last_updated": "2026-12-11T07:27:56.245714",
+      "hash": "197c4e3a911f54de2ac7a5bc9fdfb70bf5415db6ef60551bafefd0b049005edd",
+      "last_updated": "2026-12-17T19:33:14.689584",
       "fetch_method": "md.txt"
     },
     "media/grow/media-projection.md": {
@@ -18056,8 +18056,8 @@
     },
     "develop/ui/compose/quick-guides/content/create-scaffold.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/create-scaffold",
-      "hash": "f2b4b2d280782afa358bc2dce01207416e37c21b77a9b98f95a8634de1baeef5",
-      "last_updated": "2026-12-15T11:53:46.923708",
+      "hash": "0add00901afc33825e5f2dca0de7294154d4445426ea0870b9ad232529eee872",
+      "last_updated": "2026-12-17T19:36:08.446055",
       "fetch_method": "md.txt"
     },
     "develop/ui/compose/text/style-text.md": {
@@ -18434,8 +18434,8 @@
     },
     "games/pgs/android/achievements.md": {
       "original_url": "https://developer.android.com/games/pgs/android/achievements",
-      "hash": "c9a53aca90f5229c75acb4b61592c68a93d09aa94e2987eef06dcde42d4b5586",
-      "last_updated": "2026-12-01T05:23:05.304477",
+      "hash": "a43cf09807a34691f4c8a980a8fabe3ebc9e790a42b8cdc8ba4de64c2388b12d",
+      "last_updated": "2026-12-17T19:31:44.136807",
       "fetch_method": "md.txt"
     },
     "courses/quizzes/android-week3-privacy-trust-security/android-11-week-3.md": {
@@ -18584,8 +18584,8 @@
     },
     "develop/ui/compose/components/app-bars-navigate.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/components/app-bars-navigate",
-      "hash": "31aa2bb6ab384f4b4093a46c0644478eb6cc613ee5763f0762f8855c2083f889",
-      "last_updated": "2026-12-16T22:33:21.680476",
+      "hash": "7b23abc4fb9700a2ace604ff531d964c3a696767c2b53e9d5524c3ce53cba3a0",
+      "last_updated": "2026-12-17T19:34:34.939708",
       "fetch_method": "md.txt"
     },
     "tools/avdmanager.md": {
@@ -18620,8 +18620,8 @@
     },
     "about/versions/jelly-bean.md": {
       "original_url": "https://developer.android.com/about/versions/jelly-bean",
-      "hash": "d5fb2ad790498b83103c60fdd8ae8fadbac6ddfbe5cd7425a66b4d832a236dba",
-      "last_updated": "2026-12-02T12:54:21.878163",
+      "hash": "13fd6a66eab74c3a7fc83e197edf7ecddbe75abb71bd4ffb97ebfd171193aac5",
+      "last_updated": "2026-12-17T19:35:58.852547",
       "fetch_method": "md.txt"
     },
     "stories/instant-apps/king.md": {
@@ -18644,8 +18644,8 @@
     },
     "studio/releases/archives.md": {
       "original_url": "https://developer.android.com/studio/releases/archives",
-      "hash": "7e3ecc3e12a2df0ce0d649976453711f35a7e7a091f2cbd1d2c283d5b7769945",
-      "last_updated": "2026-12-16T07:20:34.504072",
+      "hash": "e599fb7f484ac5da761bda2bea90b0d134da3cc27c361950b7cefbcda8d13ed2",
+      "last_updated": "2026-12-17T19:34:44.885945",
       "fetch_method": "md.txt"
     },
     "podcasts/apps-games-insights/playing-the-long-game-for-a-happy-ma-marriage.md": {
@@ -19046,8 +19046,8 @@
     },
     "privacy-and-security/security-tips.md": {
       "original_url": "https://developer.android.com/privacy-and-security/security-tips",
-      "hash": "e4d9964fbfdfd69b8cc9b6b60d4bf762e1970d0c6b0300d477c9a6cfd410f3eb",
-      "last_updated": "2026-12-01T05:27:32.408398",
+      "hash": "34309300aed4f112a7b259caaacc0c51a0cfe7ab179e049694899b939bec96cf",
+      "last_updated": "2026-12-17T19:36:20.106954",
       "fetch_method": "md.txt"
     },
     "develop/ui/compose/layouts/custom.md": {
@@ -19100,8 +19100,8 @@
     },
     "studio/archive.md": {
       "original_url": "https://developer.android.com/studio/archive",
-      "hash": "fe3c533dc45db96cb5af55c3f3e72197db0044cc05eba2900bab28fedd63779e",
-      "last_updated": "2026-12-16T07:17:32.009174",
+      "hash": "962ba3fa4d8d56c3c3379ad3b44de4cdb151cd4e8ea0b06b6c690ab4883d475a",
+      "last_updated": "2026-12-17T19:31:39.116569",
       "fetch_method": "md.txt"
     },
     "kotlin/overview.md": {
@@ -19172,8 +19172,8 @@
     },
     "google/play/integrity/classic.md": {
       "original_url": "https://developer.android.com/google/play/integrity/classic",
-      "hash": "138c2bfdece83715ca66582a8e4ecd76476e488efce7d6a776416e4eb31176f1",
-      "last_updated": "2026-11-13T21:14:16.231620",
+      "hash": "2bc7d61d6b4ddca8511ca39b92cd4bf2ca6bc658b2270a44de9782c195dafa7a",
+      "last_updated": "2026-12-17T19:35:58.683001",
       "fetch_method": "md.txt"
     },
     "develop/devices/assistant/intents.md": {
@@ -19268,8 +19268,8 @@
     },
     "topic/libraries/architecture/viewmodel.md": {
       "original_url": "https://developer.android.com/topic/libraries/architecture/viewmodel",
-      "hash": "2efe1e33e3375e398dcb45164fa8c28c6e5c5a896a0cdcbc65302bd3087f1596",
-      "last_updated": "2026-12-12T07:23:32.865102",
+      "hash": "17e481c4b9de4c3c29b51c5cfa61de2728f182f8b135b4832c79086493a15480",
+      "last_updated": "2026-12-17T19:32:23.574205",
       "fetch_method": "md.txt"
     },
     "develop/ui/views/components/settings/components-and-attributes.md": {
@@ -20348,8 +20348,8 @@
     },
     "about/versions/15/features.md": {
       "original_url": "https://developer.android.com/about/versions/15/features",
-      "hash": "04a77f7f35f12ff615e58535972dafb373675959d0ed464d97ffdcfa49e72526",
-      "last_updated": "2026-12-06T22:16:51.556892",
+      "hash": "84b6f13af39a79311b75f2aba27fd3942dbf95f870bec972859776579c6ba6f5",
+      "last_updated": "2026-12-17T19:35:13.287067",
       "fetch_method": "md.txt"
     },
     "develop/ui/compose/graphics/draw/shadows.md": {
@@ -20414,14 +20414,14 @@
     },
     "media/optimize/sharing.md": {
       "original_url": "https://developer.android.com/media/optimize/sharing",
-      "hash": "32c365457d9e5e595e60fd6a1addd5a2eb65bff5ed8970220eeef37c29e6c9d9",
-      "last_updated": "2026-11-13T21:09:56.803312",
+      "hash": "f99b5608e8be8a199cb2949fe5dcea61a5f87e958915931b99bff089dcaebee8",
+      "last_updated": "2026-12-17T19:32:14.265387",
       "fetch_method": "md.txt"
     },
     "google/play/billing/getting-ready.md": {
       "original_url": "https://developer.android.com/google/play/billing/getting-ready",
-      "hash": "d2a146c7983703cf2122d43c02ad17ab84983e80cd59eedce66855ac834fe199",
-      "last_updated": "2026-12-15T11:49:59.084738",
+      "hash": "4936783972ed0f185a39aaf9a38df78ba9159e59ff3512bb8774038c55c22321",
+      "last_updated": "2026-12-17T19:32:29.676737",
       "fetch_method": "md.txt"
     },
     "training/tv/tif/ui.md": {
@@ -20822,8 +20822,8 @@
     },
     "games/pgs/integrate-achievements.md": {
       "original_url": "https://developer.android.com/games/pgs/integrate-achievements",
-      "hash": "d46c2d6cd38542e61ea12de2ab9b60da1491d4d0d9915e08592639a247d7fe6d",
-      "last_updated": "2026-12-15T11:51:23.862640",
+      "hash": "60c5eda2dec01ffd369729ccb96d5b90094ca0398506745983f35277035efd4c",
+      "last_updated": "2026-12-17T19:33:55.735571",
       "fetch_method": "md.txt"
     },
     "studio/write/vector-asset-studio.md": {
@@ -20936,8 +20936,8 @@
     },
     "about/versions/16/qpr2/get.md": {
       "original_url": "https://developer.android.com/about/versions/16/qpr2/get",
-      "hash": "a19ee313526966e954a937053d31b0c3531c86ab97b9ecae88a3625de38dbe27",
-      "last_updated": "2026-12-05T22:06:33.878331",
+      "hash": "4b47c88db7644c32fc615b600a3bbfef402c61801988884d1ac0e3822aad9eee",
+      "last_updated": "2026-12-17T19:29:04.255291",
       "fetch_method": "md.txt"
     },
     "develop/connectivity/satellite/constrained-networks.md": {
@@ -21044,8 +21044,8 @@
     },
     "develop/ui/compose/quick-guides/content/display-user-input.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/display-user-input",
-      "hash": "63e45425e891034b4c0f284c07d07902d4f2caca84dd4459718026d7ffba3571",
-      "last_updated": "2026-12-15T11:51:31.954924",
+      "hash": "1135deaaa4d3fd5c0b80cd630ee6144f095ce421a272a35a8aa2ceac843436d4",
+      "last_updated": "2026-12-17T19:34:01.450755",
       "fetch_method": "md.txt"
     },
     "develop/ui/compose/touch-input/stylus-input.md": {
@@ -21074,8 +21074,8 @@
     },
     "develop/ui/compose/quick-guides/content/create-progress-indicator.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/create-progress-indicator",
-      "hash": "16a4128257b2c23bf8ae898465e5025247fc25bf070a27991bb5e77c6b330a8c",
-      "last_updated": "2026-12-15T11:48:16.625943",
+      "hash": "6afc3bf7dbdee6e1a943a345005ad936aa4d08542b5ef61e0d6f77c565de4499",
+      "last_updated": "2026-12-17T19:31:02.989755",
       "fetch_method": "md.txt"
     },
     "develop/ui/views/notifications/navigation.md": {
@@ -21092,8 +21092,8 @@
     },
     "media/implement/surfaces/wear-os.md": {
       "original_url": "https://developer.android.com/media/implement/surfaces/wear-os",
-      "hash": "a367cd5bb5e185f46099eac665896c23364b9c243c381d0a2cdf23499d1b6758",
-      "last_updated": "2026-12-10T05:26:34.148688",
+      "hash": "73f7a606f5519c7da70bc83a08b6efc699331198a1d4f53aa4edf30652e7e889",
+      "last_updated": "2026-12-17T19:32:16.789682",
       "fetch_method": "md.txt"
     },
     "games/playgames/native-pc/downloads.md": {
@@ -21194,9 +21194,9 @@
     },
     "training/dependency-injection/hilt-multi-module.md": {
       "original_url": "https://developer.android.com/training/dependency-injection/hilt-multi-module",
-      "hash": "adc7c2f7c353296dd62eec98082d6933dbcd2f888e6b8ad5d0aed0fe0ce258c9",
-      "last_updated": "2026-12-16T22:31:03.778956",
-      "fetch_method": "html-scrape"
+      "hash": "cb03b16d25189d7abffd7de7c8beb2e862ec178365437c96d0eed5402db127e7",
+      "last_updated": "2026-12-17T19:32:14.011768",
+      "fetch_method": "md.txt"
     },
     "about/versions/kitkat.md": {
       "original_url": "https://developer.android.com/about/versions/kitkat",
@@ -21368,8 +21368,8 @@
     },
     "topic/libraries/architecture/paging/v3-overview.md": {
       "original_url": "https://developer.android.com/topic/libraries/architecture/paging/v3-overview",
-      "hash": "33a52bdf16f766e6178b96b1765b6c7ac68e82d7f7f518402512610c236aacc3",
-      "last_updated": "2026-12-12T07:21:57.243805",
+      "hash": "b8d41202f99319224eec095e88d845187d89d64ffb63881070b11b6a7a445dca",
+      "last_updated": "2026-12-17T19:31:02.708005",
       "fetch_method": "md.txt"
     },
     "courses/pathways/android-week5-languages.md": {
@@ -22562,8 +22562,8 @@
     },
     "studio/preview.md": {
       "original_url": "https://developer.android.com/studio/preview",
-      "hash": "3f2847053f37f685ed47d1ac6f67836c4ca1c0c28cc2f6f552eac12d382b34c0",
-      "last_updated": "2026-12-16T07:17:41.454551",
+      "hash": "8511331f767c71bb6b3ad2f55fe0f0931826900128736ae803454b230d6329e9",
+      "last_updated": "2026-12-17T19:31:35.621416",
       "fetch_method": "md.txt"
     },
     "games/agdk/get-agdk.md": {
@@ -22700,8 +22700,8 @@
     },
     "studio/releases/past-releases/as-3-4-0-release-notes.md": {
       "original_url": "https://developer.android.com/studio/releases/past-releases/as-3-4-0-release-notes",
-      "hash": "30c2815dddbd0582aea9e9eea6dc0414d02163e613ebe1305bb59859010d1526",
-      "last_updated": "2026-12-02T12:49:59.382727",
+      "hash": "4dd939ded396f7d0b5931e29bba64291e3ee3273eed95caacc71403a39f0558a",
+      "last_updated": "2026-12-17T19:31:34.075456",
       "fetch_method": "md.txt"
     },
     "develop/ui/compose/tooling/stacktraces.md": {
@@ -23084,8 +23084,8 @@
     },
     "games/pgs/achievements.md": {
       "original_url": "https://developer.android.com/games/pgs/achievements",
-      "hash": "24325d93ae134889be283c7e48ac246ac9657c39aa85764036863330a3cdfaa0",
-      "last_updated": "2026-12-12T07:24:24.788456",
+      "hash": "5634697d0c55d6f14ebb8f5bff73125439c7377c0ee19f57a67649009d553cae",
+      "last_updated": "2026-12-17T19:33:07.664704",
       "fetch_method": "md.txt"
     },
     "games/services/management/api/scores/reset.md": {
@@ -23378,9 +23378,9 @@
     },
     "about/versions/17/download.md": {
       "original_url": "https://developer.android.com/about/versions/17/download",
-      "hash": "ef274c5572b9f48a1efa6f16889d9ddf1f65475cb911557276f29deaf92a74ca",
-      "last_updated": "2026-12-16T22:30:17.779518",
-      "fetch_method": "html-scrape"
+      "hash": "bf68ec228c28a5cff864b7cd2863eb7bbad7409d2bd31fe1d6b4ba4f544bdb5c",
+      "last_updated": "2026-12-17T19:31:41.395391",
+      "fetch_method": "md.txt"
     },
     "design/ui/wear/guides/m2-5/components/chips.md": {
       "original_url": "https://developer.android.com/design/ui/wear/guides/m2-5/components/chips",
@@ -23606,8 +23606,8 @@
     },
     "topic/libraries/architecture/viewmodel/viewmodel-factories.md": {
       "original_url": "https://developer.android.com/topic/libraries/architecture/viewmodel/viewmodel-factories",
-      "hash": "d6b8c0794329d3d91cb7fa4c59250d4eac293ee7c58b214b5cf8b3eff8f133cd",
-      "last_updated": "2026-12-13T05:52:38.421530",
+      "hash": "daa53845edae48b6d3e7943cb4e3686dbcd0b2e39282ed851a87618f46d7ff2c",
+      "last_updated": "2026-12-17T19:34:34.728357",
       "fetch_method": "md.txt"
     },
     "develop/xr/jetpack-xr-sdk/ui-views.md": {
@@ -23642,8 +23642,8 @@
     },
     "guide/playcore/asset-delivery/integrate-native.md": {
       "original_url": "https://developer.android.com/guide/playcore/asset-delivery/integrate-native",
-      "hash": "472790fcf4bb7f03f136146f21a74dcc3359ac4dd68015a334f8e47b4d8d871f",
-      "last_updated": "2026-12-06T22:13:32.708651",
+      "hash": "e5e38e2ab04ad2a0084cc4c20d4d5bb0b7313dccad142b0e62b9e4fc6f836617",
+      "last_updated": "2026-12-17T19:31:28.999602",
       "fetch_method": "md.txt"
     },
     "gemini-in-android.md": {
@@ -23888,8 +23888,8 @@
     },
     "studio/preview/features.md": {
       "original_url": "https://developer.android.com/studio/preview/features",
-      "hash": "ff238abdf98296e5ce7f09474a1597eb83980862d0ccd19e4797e9439f061bfd",
-      "last_updated": "2026-12-16T07:20:33.826374",
+      "hash": "70d08a5454414f0dd16d3967ebf4a0b7a3ae65895e918bff5b6a93642fbad064",
+      "last_updated": "2026-12-17T19:34:35.118937",
       "fetch_method": "md.txt"
     },
     "studio/releases/past-releases/as-3-1-0-release-notes.md": {
@@ -24464,8 +24464,8 @@
     },
     "guide/playcore/feature-delivery.md": {
       "original_url": "https://developer.android.com/guide/playcore/feature-delivery",
-      "hash": "d6b5ab86328175880b28cd2077ce231088adfb41343363819955e7aee53f9cd8",
-      "last_updated": "2026-12-02T12:54:17.221719",
+      "hash": "97a3e1c86bc5878001643033d6bfb04c5649fc124006765e4ca337ee1b472e20",
+      "last_updated": "2026-12-17T19:36:03.891881",
       "fetch_method": "md.txt"
     },
     "ndk/guides/graphics/android-baseline-profile.md": {
@@ -24542,8 +24542,8 @@
     },
     "training/cars/testing/emulator.md": {
       "original_url": "https://developer.android.com/training/cars/testing/emulator",
-      "hash": "f3c4c5d674db702d68bb9d9fe91b957b310fc28d8ca4288443cd5c88a0f6fdb6",
-      "last_updated": "2026-12-16T07:17:33.774469",
+      "hash": "760f6374241d47672f464737c732a6dc46b0f530221d321781fb23f0fd6fec1a",
+      "last_updated": "2026-12-17T19:31:48.557548",
       "fetch_method": "md.txt"
     },
     "training/wearables/wff/time.md": {
@@ -25676,8 +25676,8 @@
     },
     "bench.md": {
       "original_url": "https://developer.android.com/bench",
-      "hash": "bc5eb3e14c08b6178f7402f8204df29e2a71d43ac35edca85a8f24b160f691cf",
-      "last_updated": "2026-12-08T04:00:53.912493",
+      "hash": "5decd00613b207e4c877617ff35cc73cb93cf47fa39246dda2036788a42eddd5",
+      "last_updated": "2026-12-17T19:35:20.103717",
       "fetch_method": "md.txt"
     },
     "bench/methodology.md": {
@@ -26522,14 +26522,14 @@
     },
     "blog/posts/supercharge-your-android-development-with-6-expert-tips-for-gemini-in-android-studio.md": {
       "original_url": "https://developer.android.com/blog/posts/supercharge-your-android-development-with-6-expert-tips-for-gemini-in-android-studio",
-      "hash": "2e943e406ab9265ef25fc0da74efcc5c3fbf6f543eff5516837596046da7c1f0",
-      "last_updated": "2026-12-16T22:32:52.829320",
+      "hash": "101ba01dfb52657f1f9b3d95217f81f8c7c193cb137127aee63fc9a4082e6de4",
+      "last_updated": "2026-12-17T19:34:01.726422",
       "fetch_method": "md.txt"
     },
     "blog/posts/android-studio-otter-2-feature-drop-is-stable.md": {
       "original_url": "https://developer.android.com/blog/posts/android-studio-otter-2-feature-drop-is-stable",
-      "hash": "d29c27d408b9772910bcacdfbd08e85a0aa741d002ac10b09df1e8c4c9c2a144",
-      "last_updated": "2026-12-16T22:33:37.127106",
+      "hash": "7f262c095392765df3b13555a427e6dff2500dc42b1c31494dc78a41c73168eb",
+      "last_updated": "2026-12-17T19:34:31.041290",
       "fetch_method": "md.txt"
     },
     "blog/authors/prateek-batra.md": {
@@ -26744,9 +26744,9 @@
     },
     "blog/authors/kristina-simakova.md": {
       "original_url": "https://developer.android.com/blog/authors/kristina-simakova",
-      "hash": "55759d7122c677f47a132fff2002add066140e086a777fd7c5a9971208f820a6",
-      "last_updated": "2026-12-16T22:31:04.863866",
-      "fetch_method": "html-scrape"
+      "hash": "5040c5088600bc3384162532b4eef3bc1607528fdfbabe4f20d166bdf6cc22f3",
+      "last_updated": "2026-12-17T19:32:11.809241",
+      "fetch_method": "md.txt"
     },
     "blog/latest/3.md": {
       "original_url": "https://developer.android.com/blog/latest/3",
@@ -26780,8 +26780,8 @@
     },
     "blog/posts/android-devices-extend-seamlessly-to-connected-displays.md": {
       "original_url": "https://developer.android.com/blog/posts/android-devices-extend-seamlessly-to-connected-displays",
-      "hash": "4a7bc830c5d643fc1ffb6d89e34a70e517a06da27c84157a006b9c183c5cd759",
-      "last_updated": "2026-12-16T22:31:07.148760",
+      "hash": "cdf1fbcecd9ec72c299cd6c7e9ec7d8607923505ddc75e7fd9aefb51f0d55e6f",
+      "last_updated": "2026-12-17T19:32:27.687512",
       "fetch_method": "md.txt"
     },
     "blog.md": {
@@ -27182,8 +27182,8 @@
     },
     "blog/posts/llm-flexibility-agent-mode-improvements-and-new-agentic-experiences-in-android-studio-otter-3-feature-drop.md": {
       "original_url": "https://developer.android.com/blog/posts/llm-flexibility-agent-mode-improvements-and-new-agentic-experiences-in-android-studio-otter-3-feature-drop",
-      "hash": "bb0de0dc4aee55b39d6ea8d760866a7f9d2d19da3dfe6ebf03a648ff85f7ccf5",
-      "last_updated": "2026-12-16T22:29:16.195717",
+      "hash": "425c76d1db57826a92d71668af6f2892ea29cc7e629a8cfd5a18c357009afec6",
+      "last_updated": "2026-12-17T19:31:01.397823",
       "fetch_method": "md.txt"
     },
     "blog/topics/jetpack-navigation.md": {
@@ -27230,8 +27230,8 @@
     },
     "blog/posts/go-from-prompt-to-working-prototype-with-android-studio-panda-2.md": {
       "original_url": "https://developer.android.com/blog/posts/go-from-prompt-to-working-prototype-with-android-studio-panda-2",
-      "hash": "3c439ef239de99eeb7cc416d2e7365ca26c1ad9488b0645bff06ee2afb49c926",
-      "last_updated": "2026-12-16T22:32:47.753327",
+      "hash": "69fe0901f2da3702757967849d54bbb1d5a5f09c869d07660ea7fc31f22566ed",
+      "last_updated": "2026-12-17T19:33:56.277159",
       "fetch_method": "md.txt"
     },
     "blog/posts/introducing-android-xr-sdk-developer-preview.md": {
@@ -27380,8 +27380,8 @@
     },
     "blog/posts/gemini-3-is-now-available-for-ai-assistance-in-android-studio.md": {
       "original_url": "https://developer.android.com/blog/posts/gemini-3-is-now-available-for-ai-assistance-in-android-studio",
-      "hash": "58ab849ac780f238070774a500bd7ac81bf672159ead6c4da5b5c2cea91a514c",
-      "last_updated": "2026-12-16T22:33:18.027152",
+      "hash": "5ebac42ecf2db4bf25ec86cbcd60117aeccdf7e0da967224355e580006b843bc",
+      "last_updated": "2026-12-17T19:34:31.338809",
       "fetch_method": "md.txt"
     },
     "blog/authors/amrit-sanjeev.md": {
@@ -27956,8 +27956,8 @@
     },
     "agents/skills/performance/r8-analyzer/skill.md": {
       "original_url": "https://developer.android.com/agents/skills/performance/r8-analyzer/skill",
-      "hash": "a9bb56873f7ccc79e67d2b8d9c51cf52c8a8ea40db7a1f908f8861fef5dd9c94",
-      "last_updated": "2026-10-23T18:53:53.143601",
+      "hash": "b256954268c4184ee6a9d2e9994f8290e1e87f48d4a39c8f7446196367807de5",
+      "last_updated": "2026-12-17T19:34:45.119142",
       "fetch_method": "md.txt"
     },
     "docs/quality-guidelines/archive/adaptive/tier-2-2026-04-07.md": {
@@ -28094,8 +28094,8 @@
     },
     "blog/posts/the-fourth-beta-of-android-17.md": {
       "original_url": "https://developer.android.com/blog/posts/the-fourth-beta-of-android-17",
-      "hash": "e021dafc5144c7f570961b8f0fc39a93d9a1a336af3f746a970e9b74a8f465dd",
-      "last_updated": "2026-12-16T22:28:11.244140",
+      "hash": "f3bfe3867e19374847a22491d2a2de60ae693dbf2dba080aedc06cbd4d97f5a8",
+      "last_updated": "2026-12-17T19:30:12.133255",
       "fetch_method": "md.txt"
     },
     "tools/agents.md": {
@@ -28214,8 +28214,8 @@
     },
     "blog/posts/level-up-your-development-with-planning-mode-and-next-edit-prediction-in-android-studio-panda-4.md": {
       "original_url": "https://developer.android.com/blog/posts/level-up-your-development-with-planning-mode-and-next-edit-prediction-in-android-studio-panda-4",
-      "hash": "98f5197438aa41fc9510eaa481b60e6474c45025bfa538b7be1c56bf0435b997",
-      "last_updated": "2026-12-16T22:31:05.314179",
+      "hash": "103cc626d88d9db8fd38f69bb46538dc81a0e8aa520f26ccba0a825f72e110d6",
+      "last_updated": "2026-12-17T19:32:14.841668",
       "fetch_method": "md.txt"
     },
     "topic/libraries/architecture/views/paging/v3-network-db-views.md": {
@@ -28286,8 +28286,8 @@
     },
     "about/versions/17/qpr1/get.md": {
       "original_url": "https://developer.android.com/about/versions/17/qpr1/get",
-      "hash": "3c5d79ff785888b7bc3b149403677eb4272b2cf14447f26578fb20ac913868e3",
-      "last_updated": "2026-12-05T22:09:45.771541",
+      "hash": "5974860a5f87914a2f51c0e129711b8f740d2d3f316ce2bf358e946939172c52",
+      "last_updated": "2026-12-17T19:32:21.035069",
       "fetch_method": "md.txt"
     },
     "about/versions/17/qpr1/feedback.md": {
@@ -28508,8 +28508,8 @@
     },
     "topic/libraries/architecture/views/viewmodel/viewmodel-apis-views.md": {
       "original_url": "https://developer.android.com/topic/libraries/architecture/views/viewmodel/viewmodel-apis-views",
-      "hash": "5102041b35857f266532ec6a31814c53a92457ebd93653eb2bd6733d8dc0ed48",
-      "last_updated": "2026-10-24T17:48:01.202651",
+      "hash": "02bbfec0109e5989126cf53503b5a68855c04e12748ab6311f40a6651badc01c",
+      "last_updated": "2026-12-17T19:33:50.733982",
       "fetch_method": "md.txt"
     },
     "agents/skills/android-cli/base/skill.md": {
@@ -28826,14 +28826,14 @@
     },
     "agents/skills/xr/display-glasses-with-jetpack-compose-glimmer/references/stack-source.md": {
       "original_url": "https://developer.android.com/agents/skills/xr/display-glasses-with-jetpack-compose-glimmer/references/stack-source",
-      "hash": "caabdd6673c98d7cb81ccf1c3aac9f73d953586a5cdceda7b68d553f18cd34ab",
-      "last_updated": "2026-12-01T05:26:48.743662",
+      "hash": "68987565b5a247cdf9a6fb0c258a0b849ff0a8f055f8e7186500d3c57334d4ac",
+      "last_updated": "2026-12-17T19:35:29.656327",
       "fetch_method": "md.txt"
     },
     "agents/skills/xr/display-glasses-with-jetpack-compose-glimmer/references/stackstate-source.md": {
       "original_url": "https://developer.android.com/agents/skills/xr/display-glasses-with-jetpack-compose-glimmer/references/stackstate-source",
-      "hash": "f0342304e68d3223f0432581841409ad6a7873486283b18bdd3dd1522e703f4a",
-      "last_updated": "2026-12-01T05:20:40.111743",
+      "hash": "90ca12f5d0f851174216b9f8f24428aabf434fe8783ec99b298cac6b262aea2c",
+      "last_updated": "2026-12-17T19:29:20.255041",
       "fetch_method": "md.txt"
     },
     "agents/skills/xr/display-glasses-with-jetpack-compose-glimmer/references/button-source.md": {
@@ -29684,8 +29684,8 @@
     },
     "training/wearables/widgets.md": {
       "original_url": "https://developer.android.com/training/wearables/widgets",
-      "hash": "1ac0513997be50f49351b8b42dfa4a65c2ab46a24c10e27649aa32484d911a40",
-      "last_updated": "2026-05-19T17:35:25.765553",
+      "hash": "fbafa297c45b4e3e4521305ecae71befd38af3a507ea5da27178b3bd6540957c",
+      "last_updated": "2026-12-17T19:36:17.751090",
       "fetch_method": "md.txt"
     },
     "android-performance-analyzer/view/data.md": {
@@ -30008,8 +30008,8 @@
     },
     "blog/posts/build-native-android-apps-in-google-ai-studio.md": {
       "original_url": "https://developer.android.com/blog/posts/build-native-android-apps-in-google-ai-studio",
-      "hash": "09b3f43d2c7553435e76683fb450cd076ce4bfaee652ca682c7fe02bd369cfe9",
-      "last_updated": "2026-12-16T22:31:58.137266",
+      "hash": "35344c115d860f694dcddaff6892bb22a878ff4e73291bd43332d36f26eb3968",
+      "last_updated": "2026-12-17T19:33:07.892977",
       "fetch_method": "md.txt"
     },
     "blog/posts/android-xr-updates-for-unity-unreal-and-godot.md": {
@@ -30110,8 +30110,8 @@
     },
     "develop/xr/unreal/setup.md": {
       "original_url": "https://developer.android.com/develop/xr/unreal/setup",
-      "hash": "fcd38fd64447773d61a36c552771da0077023d503b3ba61eb82430e2674e4ead",
-      "last_updated": "2026-12-11T07:28:54.479600",
+      "hash": "c767e2d604def3dc39c5621a0276c5c7df6616a3a9e929996b7469b44592b29e",
+      "last_updated": "2026-12-17T19:34:02.229358",
       "fetch_method": "md.txt"
     },
     "blog/authors/thomas-weathers.md": {
@@ -31508,8 +31508,8 @@
     },
     "about/versions/17/qpr2/get.md": {
       "original_url": "https://developer.android.com/about/versions/17/qpr2/get",
-      "hash": "9f1d8445f62bb981deb8f5ba8514432aa537d41fab4271ee1a539da034f062c8",
-      "last_updated": "2026-12-05T22:07:13.315783",
+      "hash": "b2102d5f2ec04cbb7acf62435adc700bdb6ced960271088fbe295967bfd376d5",
+      "last_updated": "2026-12-17T19:29:52.696514",
       "fetch_method": "md.txt"
     },
     "google/play/age-signals/v3/use-age-signals-api.md": {
@@ -32768,8 +32768,8 @@
     },
     "ai-in-android.md": {
       "original_url": "https://developer.android.com/ai-in-android",
-      "hash": "e51764c5d71e5277eeb291e34a98b4d06926ae6aa0fc1d59d77cd9f8cf740d73",
-      "last_updated": "2026-12-11T07:27:51.033123",
+      "hash": "b6b4ad1187f016461be16b627f257b61de3ff519c401bd002292c8bd6ca267cd",
+      "last_updated": "2026-12-17T19:33:11.246628",
       "fetch_method": "md.txt"
     },
     "develop/ui/views/layout/webapps/manage-webview-memory.md": {
@@ -32942,8 +32942,8 @@
     },
     "games/develop/vulkan/detect-rendering-api.md": {
       "original_url": "https://developer.android.com/games/develop/vulkan/detect-rendering-api",
-      "hash": "3f16de3169d0b84d2edd4192396cdab0310ccbdfcd9be0bdffe425ac0070fe71",
-      "last_updated": "2026-12-08T03:56:14.988076",
+      "hash": "0dc9bfde2f35b23e0eeec7382f8337bcaa0e4b0a6bd2dff9f20d9eeb8aaefc2e",
+      "last_updated": "2026-12-17T19:31:00.011904",
       "fetch_method": "md.txt"
     },
     "jetpack/androidx/releases/compose-remote-foundation.md": {
@@ -32996,9 +32996,9 @@
     },
     "develop/adaptive-apps/cookbook/grid-ui-overlay.md": {
       "original_url": "https://developer.android.com/develop/adaptive-apps/cookbook/grid-ui-overlay",
-      "hash": "64384e13e52d92b30b550973867d08f56d26a806b35076c8de8eeb594a70d04d",
-      "last_updated": "2026-12-16T22:31:03.714210",
-      "fetch_method": "html-scrape"
+      "hash": "7ca29288d7c4d094793a5cc647231a05f06be3ae8e386f121a58a9503018512e",
+      "last_updated": "2026-12-17T19:32:16.635186",
+      "fetch_method": "md.txt"
     },
     "topic/performance/vitals/code-optimization.md": {
       "original_url": "https://developer.android.com/topic/performance/vitals/code-optimization",
@@ -33398,8 +33398,8 @@
     },
     "google/play/vitals/memory-usage.md": {
       "original_url": "https://developer.android.com/google/play/vitals/memory-usage",
-      "hash": "cf985e22b02f82b7ec8204ec1a3e99d1ef2bc65d045ae5b3d1bd49db5c01cdf1",
-      "last_updated": "2026-12-02T12:50:39.066746",
+      "hash": "ccd74a600ebf1a2c926998976b1233ec084d8530c9f06460c5460faa19e1f9fd",
+      "last_updated": "2026-12-17T19:32:29.053512",
       "fetch_method": "md.txt"
     },
     "google/play/vitals/code-optimization.md": {
@@ -33560,8 +33560,8 @@
     },
     "google/play/vitals.md": {
       "original_url": "https://developer.android.com/google/play/vitals",
-      "hash": "a24bc53493a5dfcfe44c521162902fcd3ec426388cd6f48195b942ec8c83dec7",
-      "last_updated": "2026-10-09T20:04:28.021680",
+      "hash": "54737bcb7c31e34ccb79a10c1f51d125acac1f17ce25e8f11f0584726fd8f2d1",
+      "last_updated": "2026-12-17T19:31:28.477255",
       "fetch_method": "md.txt"
     },
     "topic/performance/issues/code-optimization.md": {
@@ -34220,8 +34220,8 @@
     },
     "about/versions/17/qpr3/get.md": {
       "original_url": "https://developer.android.com/about/versions/17/qpr3/get",
-      "hash": "f3a41cc32d6decc3f3e50cb733cf973df33f368600a0105bdf1357a1db58f9d1",
-      "last_updated": "2026-12-16T22:33:25.916915",
+      "hash": "86fef33ec4d4cf941e08b4aba3ff6ee16afc16df5930a30f04709f2a31f3f991",
+      "last_updated": "2026-12-17T19:34:26.838402",
       "fetch_method": "md.txt"
     },
     "about/versions/17/qpr3/release-notes.md": {
@@ -34796,8 +34796,8 @@
     },
     "agents/skills/profilers/android-profiler/skill.md": {
       "original_url": "https://developer.android.com/agents/skills/profilers/android-profiler/skill",
-      "hash": "a79b0249459a261ee8ba116d1332c1bcf2927e55c4ef4c95c2a992569ea58933",
-      "last_updated": "2026-12-15T11:49:03.914516",
+      "hash": "1ba33b8986c3837ed3a879454a010c69f1472a35d93102029062e654ba1061eb",
+      "last_updated": "2026-12-17T19:31:40.000805",
       "fetch_method": "md.txt"
     },
     "agents/skills/profilers/android-profiler/analysis/workflows/perfetto-trace-analysis/references/hints/hints_cpu.md": {
@@ -34898,8 +34898,8 @@
     },
     "agents/skills/profilers/android-profiler/references/perfetto/sql.md": {
       "original_url": "https://developer.android.com/agents/skills/profilers/android-profiler/references/perfetto/sql",
-      "hash": "f144f446cd2c07064a0c37c08d94190545e94f1b37f800f4eff48e8e93fe8405",
-      "last_updated": "2026-11-24T01:59:40.042396",
+      "hash": "ab41161423c4bc953e71613a773ee9f590a40af19dda94664958ed877e591688",
+      "last_updated": "2026-12-17T19:30:45.799728",
       "fetch_method": "md.txt"
     },
     "agents/skills/profilers/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/native_heap.pftxt.rawcontent.md": {
@@ -35066,8 +35066,8 @@
     },
     "studio/preview/backup-restore-testing-release-notes.md": {
       "original_url": "https://developer.android.com/studio/preview/backup-restore-testing-release-notes",
-      "hash": "d089f43b311b4511845e2776ac081433ac43db87c358552f4e0c6064f0000c38",
-      "last_updated": "2026-12-09T01:10:20.289006",
+      "hash": "54b64a87664d6bbcef91010b5bb6af124dac08c02156619bfec96776a7d7f232",
+      "last_updated": "2026-12-17T19:33:51.625226",
       "fetch_method": "md.txt"
     },
     "distribute/age-appropriate-experiences/regional-protections.md": {
@@ -35078,8 +35078,8 @@
     },
     "studio/preview/backup-restore-testing.md": {
       "original_url": "https://developer.android.com/studio/preview/backup-restore-testing",
-      "hash": "d2fc47bd6ad27bc12ec6b98265a8b05e6fae41c14054f2c319362db4314b8268",
-      "last_updated": "2026-12-09T01:10:10.862177",
+      "hash": "b41355f50047007c9a3aa639b736a68fe735bcc8255be6e6cc5bd7555179d7a4",
+      "last_updated": "2026-12-17T19:33:55.332303",
       "fetch_method": "md.txt"
     },
     "distribute/age-appropriate-experiences.md": {
@@ -35186,8 +35186,8 @@
     },
     "agents/skills/xr/projected-hardware/skill.md": {
       "original_url": "https://developer.android.com/agents/skills/xr/projected-hardware/skill",
-      "hash": "5e118caba52bfc9b3e6a4ef86389c06f62e0d2256692923e0c516eab09484c0d",
-      "last_updated": "2026-11-12T21:43:58.130508",
+      "hash": "4428f45ce47a223afc9b68b8c69a8ba9403c876c4e0b0d42fede7eeec18467a8",
+      "last_updated": "2026-12-17T19:33:09.573505",
       "fetch_method": "md.txt"
     },
     "develop/xr/jetpack-xr-sdk/glasses/input-routing-audio.md": {
@@ -35348,8 +35348,8 @@
     },
     "studio/releases/fixed-bugs/studio/2026.2.3.md": {
       "original_url": "https://developer.android.com/studio/releases/fixed-bugs/studio/2026.2.3",
-      "hash": "4974bdebae6538d1f930a58641ef7cecbc8868fd3ae4504c13db63d8c25be6b0",
-      "last_updated": "2026-12-01T05:23:13.001814",
+      "hash": "764fdca742ddf24facbf0a1d184c711f9c654462d140dbe1d83280aef27d5537",
+      "last_updated": "2026-12-17T19:31:31.420791",
       "fetch_method": "md.txt"
     },
     "cli.md": {
@@ -35366,8 +35366,8 @@
     },
     "agents/skills/performance/r8-analyzer/scripts/analyze.py.rawcontent.md": {
       "original_url": "https://developer.android.com/agents/skills/performance/r8-analyzer/scripts/analyze.py.rawcontent",
-      "hash": "09f4f2ae95ca4e5de666ef003d181fb0c9c5db6995318cad8f736e544370cb31",
-      "last_updated": "2026-11-10T21:08:14.357023",
+      "hash": "91aeb0baa440401f18ec4d37b7fa4e87c9d27e96dae415b6c51bc857d338e48e",
+      "last_updated": "2026-12-17T19:29:58.352757",
       "fetch_method": "md.txt"
     },
     "agents/skills/jetpack-compose/ink/ink-app-builder/references/persistence-and-advanced.md": {
@@ -35666,9 +35666,9 @@
     },
     "tools/agents/android-cli/commands/signals_heaps_list.md": {
       "original_url": "https://developer.android.com/tools/agents/android-cli/commands/signals_heaps_list",
-      "hash": "64641f764471242cae029c2246651d06ba24d582abc0cdb2d5bcb5d172c7d7a2",
-      "last_updated": "2026-12-16T22:31:05.501204",
-      "fetch_method": "html-scrape"
+      "hash": "9adebc65232762a299471e043c3da74ddd86af2e93c5f89a6b73a9000d795b14",
+      "last_updated": "2026-12-17T19:32:30.520110",
+      "fetch_method": "md.txt"
     },
     "tools/agents/android-cli/commands/profiler_session_status.md": {
       "original_url": "https://developer.android.com/tools/agents/android-cli/commands/profiler_session_status",
@@ -37676,8 +37676,8 @@
     },
     "jetpack/androidx/releases/credentials-agesignals.md": {
       "original_url": "https://developer.android.com/jetpack/androidx/releases/credentials-agesignals",
-      "hash": "16422b3c0475f1030e126f01be6cb1c8803a4304117cb9c3fde28f89790f8f34",
-      "last_updated": "2026-12-03T17:04:14.011489",
+      "hash": "a004ea1d8c8460a11770aaed279ef0efd1776c615c9ae682a75004faea9e8526",
+      "last_updated": "2026-12-17T19:34:30.469977",
       "fetch_method": "md.txt"
     },
     "identity/providers/people-directory/expose-contacts.md": {
@@ -37706,8 +37706,8 @@
     },
     "agents/skills/profilers/android-profiler/workflows/system-trace-analysis/system-trace-analysis.md": {
       "original_url": "https://developer.android.com/agents/skills/profilers/android-profiler/workflows/system-trace-analysis/system-trace-analysis",
-      "hash": "edfbbbca812acf50bb82ddfc912a6f2228146cdf64fb1d14893a80d76ac8ea87",
-      "last_updated": "2026-12-15T11:47:33.888697",
+      "hash": "4af79a518d886698362386aab5f359c0ab27db7505622ab2f9086944f64e5a52",
+      "last_updated": "2026-12-17T19:30:04.858455",
       "fetch_method": "md.txt"
     },
     "agents/skills/device-ai/ml-kit-genai-prompt-api/references/function-calling.md": {
@@ -37742,8 +37742,8 @@
     },
     "about/versions/18/features-and-changes.md": {
       "original_url": "https://developer.android.com/about/versions/18/features-and-changes",
-      "hash": "8b7578882629f0d057561dbe561401fa5f2f62f719c64ad7ea350d9c0fecb15b",
-      "last_updated": "2026-12-05T22:08:03.291960",
+      "hash": "9744fb5e0887d4967044368f62b637a9c2dccc6b3e52ec45f943462de64f10e5",
+      "last_updated": "2026-12-17T19:31:08.379821",
       "fetch_method": "md.txt"
     },
     "agents/skills/device-ai/ml-kit-genai-decision/references/edge-triage-and-calibration.md": {
@@ -38000,8 +38000,8 @@
     },
     "develop/xr/jetpack-xr-sdk/glasses/camera.md": {
       "original_url": "https://developer.android.com/develop/xr/jetpack-xr-sdk/glasses/camera",
-      "hash": "21bbdf3c045781078af3199674d56e388511181b74e3d76c3efb0b9b67137e37",
-      "last_updated": "2026-12-11T07:26:21.484616",
+      "hash": "2389bb4a2720e5001fd16c19f8a3b6145d5eb5b5ce094939b1617b2ce30bb6f3",
+      "last_updated": "2026-12-17T19:31:36.601555",
       "fetch_method": "md.txt"
     },
     "develop/xr/jetpack-xr-sdk/glasses/display.md": {
@@ -38018,14 +38018,14 @@
     },
     "google/play/billing/test/regions-and-promos.md": {
       "original_url": "https://developer.android.com/google/play/billing/test/regions-and-promos",
-      "hash": "983ff651182971253f5083a2f0c81f7bbd9ad5553bbcfd787ab3e2cbffcc3b1b",
-      "last_updated": "2026-12-12T07:26:08.399160",
+      "hash": "600df0d2ff162087eea5eb44d5cda94e4930ca547d9dbeaf3b86e77766c83e3e",
+      "last_updated": "2026-12-17T19:34:37.790657",
       "fetch_method": "md.txt"
     },
     "google/play/billing/test/setup.md": {
       "original_url": "https://developer.android.com/google/play/billing/test/setup",
-      "hash": "458bb4d137aa2a6600028fe96ed41bc1618d92051af7fa5c22f28e58bb251085",
-      "last_updated": "2026-12-12T07:26:14.364356",
+      "hash": "fb530abe04f67f4235cb45ee4faae8dd28a54aa0e408cfa7217cfd6470d45d8c",
+      "last_updated": "2026-12-17T19:34:37.606999",
       "fetch_method": "md.txt"
     },
     "blog/topics/android-xr/2.md": {
@@ -38036,8 +38036,8 @@
     },
     "develop/xr/jetpack-xr-sdk/glasses/camera-crop.md": {
       "original_url": "https://developer.android.com/develop/xr/jetpack-xr-sdk/glasses/camera-crop",
-      "hash": "df1d10336d6dc883676da993ee0fe3161ee95e30a5525b7176a74cfae5331bf0",
-      "last_updated": "2026-12-11T07:30:18.631031",
+      "hash": "f29b932c91fc589d914b22dfd4c84141aa06530f03cc889096653023bb546ef8",
+      "last_updated": "2026-12-17T19:35:16.437394",
       "fetch_method": "md.txt"
     },
     "blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today.md": {
@@ -38108,8 +38108,8 @@
     },
     "agents/skills/profilers/android-profiler/workflows/recording/recording.md": {
       "original_url": "https://developer.android.com/agents/skills/profilers/android-profiler/workflows/recording/recording",
-      "hash": "f204922f465247e0b7cfbb301ff0e6151eb84a6acbff7c29ca17f2c21ced0c28",
-      "last_updated": "2026-12-15T11:49:45.340386",
+      "hash": "a9fa2736197ee19b7e045dc02c063a08e21521d5ce625e690487c7e79f60effa",
+      "last_updated": "2026-12-17T19:32:20.643110",
       "fetch_method": "md.txt"
     },
     "agents/skills/profilers/android-profiler/workflows/recording/references/example-configs/cpu_profile.pftxt.rawcontent.md": {
@@ -38207,7 +38207,139 @@
       "hash": "76ac3d2d1fcd458ea5265ce929ae31867316bf8edbe1a9ffe90268eb837450d7",
       "last_updated": "2026-12-16T22:34:46.739016",
       "fetch_method": "md.txt"
+    },
+    "agents/skills/performance/bitmap-memory-analyzer/references/perfetto-agent-workflows.md": {
+      "original_url": "https://developer.android.com/agents/skills/performance/bitmap-memory-analyzer/references/perfetto-agent-workflows",
+      "hash": "8b87e7e4bc752e42c0db6036c71a324db4b01b643dc2ae372505b5e34f691af6",
+      "last_updated": "2026-12-17T19:29:10.718870",
+      "fetch_method": "md.txt"
+    },
+    "identity/age-signals/implement.md": {
+      "original_url": "https://developer.android.com/identity/age-signals/implement",
+      "hash": "a8285c6aa37434a28b6746098bea3d196db89f05c6ad6a3be3cb3225750f2908",
+      "last_updated": "2026-12-17T19:29:17.487604",
+      "fetch_method": "md.txt"
+    },
+    "identity/age-signals.md": {
+      "original_url": "https://developer.android.com/identity/age-signals",
+      "hash": "85f0775249a3f793f13af8d569028ad043ac1919b3f84d9c9a9efb9473b8a2a3",
+      "last_updated": "2026-12-17T19:29:57.349224",
+      "fetch_method": "md.txt"
+    },
+    "agents/skills/performance/r8-analyzer/references/configuration.md": {
+      "original_url": "https://developer.android.com/agents/skills/performance/r8-analyzer/references/configuration",
+      "hash": "03f61562d5da81f7b4763ec7df5d0beec528cffdbfd1068051f4c2922f2d324d",
+      "last_updated": "2026-12-17T19:30:51.746062",
+      "fetch_method": "md.txt"
+    },
+    "agents/skills/profilers/android-profiler/workflows/system-trace-analysis/references/gpu.md": {
+      "original_url": "https://developer.android.com/agents/skills/profilers/android-profiler/workflows/system-trace-analysis/references/gpu",
+      "hash": "febcc1522d1fb37905c4a42a8c633d03e13b4cf1800ab37e0c35259fd33bc30d",
+      "last_updated": "2026-12-17T19:30:56.949616",
+      "fetch_method": "md.txt"
+    },
+    "identity/age-signals/use-with-play.md": {
+      "original_url": "https://developer.android.com/identity/age-signals/use-with-play",
+      "hash": "9d96c0eef2fa182fa43e06c32ef2237ddf7e8008ec06d7f9c5fbc443b3b659c1",
+      "last_updated": "2026-12-17T19:31:42.728010",
+      "fetch_method": "md.txt"
+    },
+    "training/data-storage/shared/photo-picker/highlight-media.md": {
+      "original_url": "https://developer.android.com/training/data-storage/shared/photo-picker/highlight-media",
+      "hash": "5ae6e6f717c644c734644a15abe083020a6043ac4e7b1a0f615aeff4a1489a09",
+      "last_updated": "2026-12-17T19:32:19.000341",
+      "fetch_method": "md.txt"
+    },
+    "agents/skills/performance/bitmap-memory-analyzer/references/hardware-matrix.md": {
+      "original_url": "https://developer.android.com/agents/skills/performance/bitmap-memory-analyzer/references/hardware-matrix",
+      "hash": "1080b194463a06319b145698d2a400698f4377ca85a68f77958104ef88bf9c7e",
+      "last_updated": "2026-12-17T19:32:23.318129",
+      "fetch_method": "md.txt"
+    },
+    "training/data-storage/shared/photo-picker/customize.md": {
+      "original_url": "https://developer.android.com/training/data-storage/shared/photo-picker/customize",
+      "hash": "b41e5304f86e6d5bbe2058e59fea2b979e7fb87fdec5283a8389cce20ff7e6f7",
+      "last_updated": "2026-12-17T19:32:24.857650",
+      "fetch_method": "md.txt"
+    },
+    "agents/skills/performance/bitmap-memory-analyzer/references/companion-skills-and-ci.md": {
+      "original_url": "https://developer.android.com/agents/skills/performance/bitmap-memory-analyzer/references/companion-skills-and-ci",
+      "hash": "3b080696449abd9619e2a44b675191cdedb5f19a44222a9af3e7957d9eeedaca",
+      "last_updated": "2026-12-17T19:32:32.682679",
+      "fetch_method": "md.txt"
+    },
+    "studio/releases/fixed-bugs/studio/2026.3.2.md": {
+      "original_url": "https://developer.android.com/studio/releases/fixed-bugs/studio/2026.3.2",
+      "hash": "81b6a3242783656f178f39d739a2b74f2a6db83e2a1831120590604d4e07c3de",
+      "last_updated": "2026-12-17T19:33:04.144482",
+      "fetch_method": "md.txt"
+    },
+    "agents/skills/performance/bitmap-memory-analyzer/references/common-memory-defects.md": {
+      "original_url": "https://developer.android.com/agents/skills/performance/bitmap-memory-analyzer/references/common-memory-defects",
+      "hash": "b4020544e978c75dc0f8bac30486a0bfdc44ef24880574a35e580f0c65d6f323",
+      "last_updated": "2026-12-17T19:33:08.586357",
+      "fetch_method": "md.txt"
+    },
+    "agents/skills/performance/r8-analyzer/references/report-format.md": {
+      "original_url": "https://developer.android.com/agents/skills/performance/r8-analyzer/references/report-format",
+      "hash": "6b22d671644d37d32b8cb5277d015159bafea800fe29a2704c2c02067d22cf9e",
+      "last_updated": "2026-12-17T19:33:11.222421",
+      "fetch_method": "md.txt"
+    },
+    "agents/skills/performance/r8-analyzer/references/inspect-rules.md": {
+      "original_url": "https://developer.android.com/agents/skills/performance/r8-analyzer/references/inspect-rules",
+      "hash": "73e20f20c1c275ee4fa2ff5af9745dc6cb300b9dbefa44d1cfd4b3e30a387570",
+      "last_updated": "2026-12-17T19:33:12.096400",
+      "fetch_method": "md.txt"
+    },
+    "identity/age-signals/test.md": {
+      "original_url": "https://developer.android.com/identity/age-signals/test",
+      "hash": "a39d11b3cdd94f69dc46f1da2e30ff497933ca8eaa46470796631df61e20ea19",
+      "last_updated": "2026-12-17T19:33:44.374052",
+      "fetch_method": "md.txt"
+    },
+    "agents/skills/performance/bitmap-memory-analyzer/references/bitmap-inefficiency-taxonomy.md": {
+      "original_url": "https://developer.android.com/agents/skills/performance/bitmap-memory-analyzer/references/bitmap-inefficiency-taxonomy",
+      "hash": "cbd3f9b00977b4d26065ea0b0c3151a57b28d90d63c17b3cef10905bbd43e2f3",
+      "last_updated": "2026-12-17T19:33:50.736427",
+      "fetch_method": "md.txt"
+    },
+    "agents/skills/performance/bitmap-memory-analyzer/skill.md": {
+      "original_url": "https://developer.android.com/agents/skills/performance/bitmap-memory-analyzer/skill",
+      "hash": "6ba2d877eacbf0c80bc07c6861838cb397d9cf9c1fb4b6befbaaa4dcfb8c0f03",
+      "last_updated": "2026-12-17T19:33:51.277878",
+      "fetch_method": "md.txt"
+    },
+    "agents/skills/performance/bitmap-memory-analyzer/references/findings.md": {
+      "original_url": "https://developer.android.com/agents/skills/performance/bitmap-memory-analyzer/references/findings",
+      "hash": "c1a761c156b60d10948d9cb3751f43afa23ca9524fa41fdda482c89efad3f80e",
+      "last_updated": "2026-12-17T19:34:30.290851",
+      "fetch_method": "md.txt"
+    },
+    "agents/skills/performance/bitmap-memory-analyzer/references/image-loaders.md": {
+      "original_url": "https://developer.android.com/agents/skills/performance/bitmap-memory-analyzer/references/image-loaders",
+      "hash": "30235fe016bdfd4226a20656dd3851d0fc5f0076dabdbadb4252b11ccc1a002d",
+      "last_updated": "2026-12-17T19:34:32.809900",
+      "fetch_method": "md.txt"
+    },
+    "training/data-storage/shared/photo-picker/standard.md": {
+      "original_url": "https://developer.android.com/training/data-storage/shared/photo-picker/standard",
+      "hash": "fe25a8e8983eb18104cbb5ae4b3576f76bb0097fec4680d67936a6e212b357e1",
+      "last_updated": "2026-12-17T19:35:16.227738",
+      "fetch_method": "md.txt"
+    },
+    "agents/skills/performance/r8-analyzer/references/full-build-config-analyzer.md": {
+      "original_url": "https://developer.android.com/agents/skills/performance/r8-analyzer/references/full-build-config-analyzer",
+      "hash": "bd571f9fe1a105eccaeecfd80c2745365222efa99d70261c9cbb9e52107fc145",
+      "last_updated": "2026-12-17T19:36:11.012935",
+      "fetch_method": "md.txt"
+    },
+    "training/data-storage/shared/photo-picker/filter-media.md": {
+      "original_url": "https://developer.android.com/training/data-storage/shared/photo-picker/filter-media",
+      "hash": "63452026deca2c287d6eab4b29f1d3ba9f07a322aa819b2832a67e6d9990f8d3",
+      "last_updated": "2026-12-17T19:36:19.055406",
+      "fetch_method": "md.txt"
     }
   },
-  "last_updated": "2026-12-16T22:35:01.701128"
+  "last_updated": "2026-12-17T19:36:20.108659"
 }
