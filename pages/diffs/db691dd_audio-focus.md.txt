@@ -1,0 +1,14 @@
+diff --git a/docs/media/optimize/audio-focus.md b/docs/media/optimize/audio-focus.md
+index ab81268..10d43e4 100644
+--- a/docs/media/optimize/audio-focus.md
++++ b/docs/media/optimize/audio-focus.md
+@@ -441,7 +441,7 @@ private var delayedStopRunnable = Runnable {
+ <br />
+ 
+ To ensure the delayed stop does not kick in if the user restarts playback, call
+-`mHandler.removeCallbacks(mDelayedStopRunnable)` in response to any state
++`handler.removeCallbacks(delayedStopRunnable)` in response to any state
+ changes. For example, call `removeCallbacks()` in your Callback's `onPlay()`,
+ `onSkipToNext()`, etc. You should also call this method in your service's
+ `onDestroy()` callback when cleaning up the resources used by your service.
+\ No newline at end of file

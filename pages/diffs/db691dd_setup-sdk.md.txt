@@ -1,0 +1,13 @@
+diff --git a/docs/about/versions/17/setup-sdk.md b/docs/about/versions/17/setup-sdk.md
+index e65c070..9528ff7 100644
+--- a/docs/about/versions/17/setup-sdk.md
++++ b/docs/about/versions/17/setup-sdk.md
+@@ -19,7 +19,7 @@ versions of Android Studio. For the best development experience with the Android
+ 
+ <br />
+ 
+-[Get Android Studio](https://developer.android.com/studio)
++[Get Android Studio](https://developer.android.com/studio.md.txt)
+ 
+ ## Update your app's build configuration
+ 

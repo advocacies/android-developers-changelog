@@ -1,0 +1,13 @@
+diff --git a/docs/google/play/billing/subscriptions.md b/docs/google/play/billing/subscriptions.md
+index 6678e45..230bba2 100644
+--- a/docs/google/play/billing/subscriptions.md
++++ b/docs/google/play/billing/subscriptions.md
+@@ -588,7 +588,7 @@ BillingResult billingResult = billingClient.launchBillingFlow(activity, billingF
+ 
+ #### Replacement recommendations
+ 
+-The following table shows diferrent proration scenarios along with what we
++The following table shows different proration scenarios along with what we
+ recommend for each scenario:
+ 
+ | Scenario | Recommended replacement mode | Result |
