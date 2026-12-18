@@ -1,0 +1,13 @@
+diff --git a/docs/games/playgames/input-sdk-start.md b/docs/games/playgames/input-sdk-start.md
+index 97b9c0a..4eaf6b6 100644
+--- a/docs/games/playgames/input-sdk-start.md
++++ b/docs/games/playgames/input-sdk-start.md
+@@ -557,7 +557,7 @@ different points in your game. To do this:
+ 1. Group your `InputActions` with logically-related actions using `InputGroups`
+ 2. Assign these `InputGroups` to an `InputContext` for the different parts of your game
+ 
+-`InputGroups` that belong to the same`InputContext`cannot have conflicting
++`InputGroups` that belong to the same `InputContext` cannot have conflicting
+ `InputActions` where the same key is used. It is a good practice to assign each
+ `InputGroup` to a single `InputContext`.
+ 
