@@ -232,7 +232,7 @@ Center](https://support.google.com/googleplay/android-developer/answer/9844486).
 
 #### Can I see my ANR and crashes insights in the IDE?
 
-Yes, from [Android Studio Meerkat](https://developer.android.com/studio.md.txt), when viewing reports in App
+Yes, from [Android Studio Meerkat](https://developer.android.com/studio), when viewing reports in App
 Quality Insights, click the **Insights** tab. Gemini provides a summary of the
 crash, generates insights, and links to useful documentation. If you also
 provide Gemini with access to local code context, Gemini can provide more
