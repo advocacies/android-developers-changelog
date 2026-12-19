@@ -30,7 +30,6 @@ the `pointerInteropFilter` modifier:
 
 ```kotlin
 @Composable
-@OptIn(ExperimentalComposeUiApi::class)
 fun DrawArea(modifier: Modifier = Modifier) {
     Canvas(
         modifier = modifier
@@ -38,7 +37,6 @@ fun DrawArea(modifier: Modifier = Modifier) {
             .pointerInteropFilter {
                 viewModel.processMotionEvent(it)
             }
-
     ) {
         // Drawing code here.
     }
