@@ -1,0 +1,13 @@
+diff --git a/docs/games/optimize/adpf/gamemode/gamemode-interventions.md b/docs/games/optimize/adpf/gamemode/gamemode-interventions.md
+index e682e3d..8f6c39b 100644
+--- a/docs/games/optimize/adpf/gamemode/gamemode-interventions.md
++++ b/docs/games/optimize/adpf/gamemode/gamemode-interventions.md
+@@ -66,7 +66,7 @@ information, see the [FPS throttling overview](https://developer.android.com/gam
+ 
+ ## Evaluate Game Mode interventions
+ 
+-This sections uses the [adb](https://developer.android.com/studio/command-line/adb) command.
++This section uses the [adb](https://developer.android.com/studio/command-line/adb) command.
+ 
+ ## Set up the modes
+ 

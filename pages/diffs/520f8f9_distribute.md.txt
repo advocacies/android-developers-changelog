@@ -1,0 +1,13 @@
+diff --git a/docs/distribute.md b/docs/distribute.md
+index de38fef..bfa38bd 100644
+--- a/docs/distribute.md
++++ b/docs/distribute.md
+@@ -234,7 +234,7 @@ Guides
+ 
+ ### [Android App Bundles](http://developer.android.com/guide/app-bundle.md.txt)
+ 
+-Build and publish you app bundles Guides
++Build and publish your app bundles Guides
+ 
+ ### [Brand \& marketing](http://developer.android.com/distribute/marketing-tools)
+ 

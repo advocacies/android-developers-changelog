@@ -1,0 +1,24 @@
+diff --git a/docs/agents/skills/wear/wear-compose-m3/references/material3/ListHeaderSample.kt.md b/docs/agents/skills/wear/wear-compose-m3/references/material3/ListHeaderSample.kt.md
+index 0becbb5..a4d78b4 100644
+--- a/docs/agents/skills/wear/wear-compose-m3/references/material3/ListHeaderSample.kt.md
++++ b/docs/agents/skills/wear/wear-compose-m3/references/material3/ListHeaderSample.kt.md
+@@ -31,7 +31,6 @@ import androidx.compose.runtime.Composable
+ import androidx.compose.ui.Alignment
+ import androidx.compose.ui.Modifier
+ import androidx.compose.ui.res.painterResource
+-import androidx.compose.ui.tooling.preview.Preview
+ import androidx.wear.compose.foundation.lazy.TransformingLazyColumn
+ import androidx.wear.compose.foundation.lazy.rememberTransformingLazyColumnState
+ import androidx.wear.compose.material3.AppScaffold
+@@ -46,9 +45,10 @@ import androidx.wear.compose.material3.SurfaceTransformation
+ import androidx.wear.compose.material3.Text
+ import androidx.wear.compose.material3.lazy.rememberTransformationSpec
+ import androidx.wear.compose.material3.lazy.transformedHeight
++import androidx.wear.compose.ui.tooling.preview.WearPreviewSmallRound
+ 
+ @Sampled
+-@Preview
++@WearPreviewSmallRound
+ @Composable
+ fun ListHeaderSample() {
+     val transformationSpec = rememberTransformationSpec()

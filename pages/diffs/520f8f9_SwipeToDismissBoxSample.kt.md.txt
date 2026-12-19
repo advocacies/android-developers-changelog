@@ -1,0 +1,38 @@
+diff --git a/docs/agents/skills/wear/wear-compose-m3/references/material3/SwipeToDismissBoxSample.kt.md b/docs/agents/skills/wear/wear-compose-m3/references/material3/SwipeToDismissBoxSample.kt.md
+index 3aba41b..de4e91c 100644
+--- a/docs/agents/skills/wear/wear-compose-m3/references/material3/SwipeToDismissBoxSample.kt.md
++++ b/docs/agents/skills/wear/wear-compose-m3/references/material3/SwipeToDismissBoxSample.kt.md
+@@ -52,10 +52,12 @@ import androidx.wear.compose.material3.FilledTonalButton
+ import androidx.wear.compose.material3.MaterialTheme
+ import androidx.wear.compose.material3.SwipeToDismissBox
+ import androidx.wear.compose.material3.Text
++import androidx.wear.compose.ui.tooling.preview.WearPreviewSmallRound
+ 
++@WearPreviewSmallRound
+ @Sampled
+ @Composable
+-fun SimpleSwipeToDismissBox(navigateBack: () -> Unit) {
++fun SimpleSwipeToDismissBox(navigateBack: () -> Unit = {}) {
+     SwipeToDismissBox(onDismissed = navigateBack) { isBackground ->
+         if (isBackground) {
+             Box(
+@@ -74,6 +76,7 @@ fun SimpleSwipeToDismissBox(navigateBack: () -> Unit) {
+     }
+ }
+ 
++@WearPreviewSmallRound
+ @Sampled
+ @Composable
+ fun StatefulSwipeToDismissBox() {
+@@ -146,9 +149,10 @@ fun StatefulSwipeToDismissBox() {
+     }
+ }
+ 
++@WearPreviewSmallRound
+ @Sampled
+ @Composable
+-fun EdgeSwipeForSwipeToDismiss(navigateBack: () -> Unit) {
++fun EdgeSwipeForSwipeToDismiss(navigateBack: () -> Unit = {}) {
+     val state = rememberSwipeToDismissBoxState()
+ 
+     // When using Modifier.edgeSwipeToDismiss, it is required that the element on which the

@@ -1,0 +1,20 @@
+diff --git a/docs/develop/ui/compose/touch-input/stylus-input/advanced-stylus-features.md b/docs/develop/ui/compose/touch-input/stylus-input/advanced-stylus-features.md
+index 1699945..d859435 100644
+--- a/docs/develop/ui/compose/touch-input/stylus-input/advanced-stylus-features.md
++++ b/docs/develop/ui/compose/touch-input/stylus-input/advanced-stylus-features.md
+@@ -30,7 +30,6 @@ the `pointerInteropFilter` modifier:
+ 
+ ```kotlin
+ @Composable
+-@OptIn(ExperimentalComposeUiApi::class)
+ fun DrawArea(modifier: Modifier = Modifier) {
+     Canvas(
+         modifier = modifier
+@@ -38,7 +37,6 @@ fun DrawArea(modifier: Modifier = Modifier) {
+             .pointerInteropFilter {
+                 viewModel.processMotionEvent(it)
+             }
+-
+     ) {
+         // Drawing code here.
+     }
