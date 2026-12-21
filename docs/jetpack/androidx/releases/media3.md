@@ -12,7 +12,7 @@ source: md.txt
 
 | Latest Update | Stable Release | Release Candidate | Beta Release | Alpha Release |
 |---|---|---|---|---|
-| November 25, 2026 | [1.11.1](https://developer.android.com/jetpack/androidx/releases/media3.md.txt#1.11.1) | [1.12.0-rc01](https://developer.android.com/jetpack/androidx/releases/media3.md.txt#1.12.0-rc01) | - | - |
+| December 21, 2026 | [1.11.1](https://developer.android.com/jetpack/androidx/releases/media3.md.txt#1.11.1) | [1.12.0-rc02](https://developer.android.com/jetpack/androidx/releases/media3.md.txt#1.12.0-rc02) | - | - |
 
 ## Declaring dependencies
 
@@ -206,6 +206,20 @@ Your feedback helps make Jetpack better. You can use the
 to questions, known issues and feature requests, and to file new issues.
 
 ## Version 1.12.0
+
+### Version 1.12.0-rc02
+
+December 21, 2026
+
+Version 1.12.0-rc02 contains the following
+[commits](https://github.com/androidx/media/commits/1.12.0-rc02).
+
+- Audio:
+  - Fix an issue during consecutive offloaded audio playback where `AudioTrack` timestamps could continue polling at 10-second intervals across a track transition, losing up to 10 seconds from the reported playback position.
+- Session:
+  - Add a Gradle dependency constraint requiring `androidx.mediarouter:mediarouter` `1.9.1` or later when also used by the app, avoiding `BadParcelableException` and `ClassCastException` crashes when unparceling route descriptor bundles on API 30+.
+- Cast extension:
+  - Update `androidx.mediarouter:mediarouter` dependency to `1.9.1`, fixing a race condition when selecting a newly visible route via the system output switcher, crashes when unparceling route descriptor bundles with unknown `Parcelable` classes or unexpected types, and accessibility click activation in `MediaRouteChooserDialog`.
 
 ### Version 1.12.0-rc01
 
