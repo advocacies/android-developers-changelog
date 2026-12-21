@@ -1,0 +1,13 @@
+diff --git a/docs/studio/publish/insights.md b/docs/studio/publish/insights.md
+index 521f643..2cee49f 100644
+--- a/docs/studio/publish/insights.md
++++ b/docs/studio/publish/insights.md
+@@ -40,7 +40,7 @@ Use the `play-policy-insights` [Android skill](https://developer.android.com/too
+ <br />
+ 
+ To see if there are any Play Policy Insights for your project, go to **Code \>
+-Inspect for Play Policy Insights** Insights appear in the **Problems** tool
++Inspect for Play Policy Insights** . Insights appear in the **Problems** tool
+ window and also as lint warnings in the corresponding files.
+ ![](https://developer.android.com/static/studio/images/publish/ppi-window.png)
+ 

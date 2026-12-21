@@ -1,0 +1,15 @@
+diff --git a/docs/jetpack/androidx/versions/all-channel.md b/docs/jetpack/androidx/versions/all-channel.md
+index ebde392..caaa598 100644
+--- a/docs/jetpack/androidx/versions/all-channel.md
++++ b/docs/jetpack/androidx/versions/all-channel.md
+@@ -33,6 +33,10 @@ To get the latest product updates delivered to you in an RSS feed, add the URL o
+ 
+ These Jetpack libraries have been recently updated.
+ 
++## December 21, 2026
++
++- [Media3 Version 1.12.0-rc02](https://developer.android.com/jetpack/androidx/releases/media3.md.txt#1.12.0-rc02)
++
+ ## December 18, 2026
+ 
+ - [Activity Version 1.13.1](https://developer.android.com/jetpack/androidx/releases/activity.md.txt#1.13.1)
