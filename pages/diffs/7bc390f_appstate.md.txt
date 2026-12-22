@@ -1,0 +1,13 @@
+diff --git a/docs/topic/libraries/architecture/appstate.md b/docs/topic/libraries/architecture/appstate.md
+index f8c1596..4e0d640 100644
+--- a/docs/topic/libraries/architecture/appstate.md
++++ b/docs/topic/libraries/architecture/appstate.md
+@@ -48,7 +48,7 @@ and Gradle plugins in your `libs.versions.toml` file:
+ ```toml
+ [versions]
+ appstate = "1.0.0-alpha01"
+-kotlin = "2.4.10"
++kotlin = "2.5.0"
+ kotlinxSerializationCore = "1.11.0"
+ 
+ [libraries]
