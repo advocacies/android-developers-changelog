@@ -25,7 +25,7 @@ ready](https://developer.android.com/about/versions/12/12L/summary#get-apps-read
 
 To set up a 12L virtual device, follow these steps:
 
-1. Install [Android Studio Chipmunk \| 2021.2.1 or higher](https://developer.android.com/studio.md.txt).
+1. Install [Android Studio Chipmunk \| 2021.2.1 or higher](https://developer.android.com/studio).
 
 2. In Android Studio, click **Tools \> SDK Manager**.
 
@@ -35,6 +35,7 @@ To set up a 12L virtual device, follow these steps:
 
 4. In Android Studio, click **Tools \> Device Manager** , then click **Create
    device** in the **Device Manager** panel.
+
 
    ![](https://developer.android.com/static/images/about/versions/12/12L-create-avd.png)
 5. Select a device definition with a large screen, such as the **Pixel C** in
