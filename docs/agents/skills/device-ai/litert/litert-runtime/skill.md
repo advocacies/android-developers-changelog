@@ -52,6 +52,16 @@ dependencies {
 }
 ```
 
+For both runtimes, add a keep rule. Without it, an app built with R8 crashes
+where LiteRT should throw `LiteRtException`, and the CPU fallback of Step 3
+doesn't run. With Android Gradle plugin 9.3 or later, put the rule in
+`app/src/main/keepRules/rules.keep`. With an earlier version, put it in
+`app/proguard-rules.pro`, and make sure that `proguardFiles` in
+`app/build.gradle.kts` lists that file.
+
+    # LiteRT's native code finds these classes by name.
+    -keep class com.google.ai.edge.litert.* { *; }
+
 Place bundled models at `app/src/main/assets/model.tflite` (AGP stores `.tflite`
 files uncompressed by default). Deliver a model that exceeds the base APK size
 limit through [Play for On-Device AI](https://developer.android.com/google/play/on-device-ai.md.txt) as an AI pack, or download it into
@@ -64,6 +74,29 @@ Step 2. Obtain the pack's directory from the AI Delivery library
 (`com.google.android.play:ai-delivery`) using
 `AiPackManagerFactory.getInstance(context).getPackLocation(name)?.assetsPath()`,
 which returns `null` until the pack has finished downloading.
+
+`filePath` is the path of the `.tflite` file itself, not of the directory that
+holds it. For a model in an AI pack, join its filename to the directory that
+`assetsPath()` returns: `File(assetsPath, "model.tflite").path`.
+
+
+```kotlin
+// Loads a model from an on-disk path, such as a fast-follow or on-demand AI
+// pack directory or a file downloaded into context.filesDir, in place of the
+// asset call in Classifier. Pass the process-wide Environment so the GPU
+// accelerator library loads once.
+fun createCompiledModelFromFile(
+    filePath: String,
+    accelerator: Accelerator,
+    environment: Environment
+): CompiledModel = CompiledModel.create(
+    filePath,
+    CompiledModel.Options(accelerator),
+    environment
+)
+```
+
+<br />
 
 With 2.4.1, nothing is added to `gradle.properties`: `litert` 2.4.1 declares
 the namespace `com.google.ai.edge.litert.impl` and its dependency `litert-api`
@@ -87,14 +120,18 @@ import com.google.ai.edge.litert.Accelerator
 import com.google.ai.edge.litert.CompiledModel
 import com.google.ai.edge.litert.Environment
 import com.google.ai.edge.litert.TensorBuffer
+```
 
+
+```kotlin
+// Replace with your model's input element count (here 224 x 224 x 3 RGB).
 const val INPUT_SIZE = 224 * 224 * 3
 private val environment by lazy { Environment.create() }
 
 class Classifier(context: Context, accelerator: Accelerator) : AutoCloseable {
     private val model = CompiledModel.create(
         context.assets,
-        "model.tflite",
+        "model.tflite", // File in app/src/main/assets/.
         CompiledModel.Options(accelerator),
         environment
     )
@@ -125,6 +162,8 @@ class Classifier(context: Context, accelerator: Accelerator) : AutoCloseable {
 }
 ```
 
+<br />
+
 `Accelerator.CPU` requires nothing from the device. `Accelerator.GPU` compiles
 the graph for the GPU; when the GPU can't execute the model, the constructor
 throws `LiteRtException` (from `create` for an operator the GPU doesn't support,
@@ -152,9 +191,14 @@ import android.content.Context
 import com.google.ai.edge.litert.Accelerator
 import com.google.ai.edge.litert.CompiledModel
 import java.io.File
+```
 
+
+```kotlin
 fun stageModelAsset(
-    context: Context, assetName: String = "model.tflite", version: String = "v1"
+    context: Context,
+    assetName: String = "model.tflite",
+    version: String = "v1"
 ): File =
     File(context.noBackupFilesDir, "$version-$assetName").also { file ->
         if (!file.isFile) {
@@ -189,6 +233,8 @@ fun memoryOptions(
     }
 ```
 
+<br />
+
 - **Weight cache (`xnnPackWeightCachePath`)**: Written on the first load (\~1x an FP32 or \~2x an FP16 model's file size) and mapped on later loads, moving packed FP32 weights off the heap. Version the cache filename and delete outdated caches.
 - **Transient indirection buffer (`xnnPackFlags = 0x23`)** : Default `0x3` plus flag `0x20`, replacing per-operator convolution pointer tables with one shared buffer (byte-identical outputs, \~1% latency overhead at 4 threads, \~3% single-threaded). Because the value replaces the default, `0x20` alone leaves `int8` and `uint8` operators to fallback kernels. `cpuOptions` is ignored on the GPU.
 - **Close after a task**: Closing frees the runtime workspace; recreating with a warm cache takes \~20 ms, whereas the first inference after any load pays a full warm-up run, so close when the next use isn't imminent.
@@ -213,7 +259,10 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+```
 
+
+```kotlin
 data class UiState(
     val ready: Boolean = false,
     val accelerator: Accelerator = Accelerator.CPU,
@@ -278,6 +327,8 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 }
 ```
 
+<br />
+
 One single-thread executor owns the model: creation, inference, and closing
 execute only on it, never on the main thread. The `ViewModel` keeps its own
 scope because `viewModelScope` is canceled before `onCleared` runs, so a close
@@ -305,7 +356,10 @@ import androidx.compose.runtime.getValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.google.ai.edge.litert.Accelerator
+```
 
+
+```kotlin
 @Composable
 fun MainScreen(
     bitmap: Bitmap,
@@ -328,6 +382,8 @@ fun MainScreen(
 }
 ```
 
+<br />
+
 ### Step 4: Preprocess inputs to match the model contract
 
 Convert the `Bitmap` into the model's input with `preprocess`. Match the
@@ -338,7 +394,10 @@ that look like a broken model:
 
 ```kotlin
 import android.graphics.Bitmap
+```
 
+
+```kotlin
 fun preprocess(
     bitmap: Bitmap,
     size: Int = 224,
@@ -361,6 +420,8 @@ fun preprocess(
     return out
 }
 ```
+
+<br />
 
 The scaled bitmap is copied to `Bitmap.Config.ARGB_8888` because `ImageDecoder`
 returns `Bitmap.Config.HARDWARE` bitmaps by default on Android 9 and higher
@@ -405,11 +466,15 @@ instead:
    the signature has more than one input or output, you must follow the
    signature rules in [migration](https://developer.android.com/agents/skills/device-ai/litert/litert-runtime/references/migration.md.txt):
 
+
    ```kotlin
    inputs += model.createInputBuffers("serving_default")
    outputs += model.createOutputBuffers("serving_default")
    model.run(inputs, outputs, "serving_default")
    ```
+
+   <br />
+
 6. **Verify in two stages**: The build passes and the searches for legacy
    references print nothing; then the migrated output matches the golden
    output on a device.
@@ -439,6 +504,7 @@ Migration mandates that apply to every migrated app:
 
 - \[ \] Is `minSdk` set to `24` or higher, and does `app/build.gradle.kts` add one runtime only: `com.google.android.gms:play-services-litert:17.0.0` with `kotlinx-coroutines-play-services` (Google Play services), or both `com.google.ai.edge.litert:litert:2.4.1` and `com.google.ai.edge.litert:litert-gpu:2.4.1` (bundled)?
 - \[ \] On the Google Play services runtime, does every `CompiledModel.create` call get its `Environment` from `PlayServicesEnvironment`, with `setEnableGpu(true)`?
+- \[ \] Does the keep rules file of the release build have the rule from Step 1?
 - \[ \] Are all legacy `org.tensorflow:tensorflow-lite*` dependencies and `org.tensorflow.lite.*` imports removed?
 - \[ \] Do `CompiledModel.create`, `model.run`, and `close` all execute on the same single-thread background dispatcher?
 - \[ \] Are `TensorBuffer` instances allocated once, reused across calls, and closed before `model.close`, including when `init` or warm-up throws?

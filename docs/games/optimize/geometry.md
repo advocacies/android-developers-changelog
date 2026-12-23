@@ -6,12 +6,13 @@ source: md.txt
 
 > Documentation index: https://developer.android.com/games/optimize/llms.txt
 
-3D Games that run well on the largest number of devices begin with 3D art that has
-been designed to best take advantage of graphics processors. This guide
-highlights optimizations and best practices for 3D assets on mobile to make
-your game perform better and minimize power consumption.
+3D Games that run well on the largest number of devices begin with 3D art that
+has been designed to best take advantage of graphics processors. This guide
+highlights optimizations and best practices for 3D assets on mobile to make your
+game perform better and minimize power consumption.
 
-[Portions of this article are based on work contributed and copyrighted by Arm Limited.](https://developer.arm.com/documentation/102448/0100/What-is-geometry)
+[Portions of this article are based on work contributed and copyrighted by Arm
+Limited.](https://developer.arm.com/documentation/102448/0100/What-is-geometry)
 
 ## Definition of geometry
 
@@ -40,7 +41,7 @@ Use the following sections to learn more about geometry:
 
 - [Triangle and polygon usage](https://developer.android.com/games/optimize/geometry.md.txt#triangle-and-polygon-usage)
 - [Level of detail (LOD)](https://developer.android.com/games/optimize/geometry.md.txt#level-of-detail)
-- [Best practices](https://developer.android.com/games/optimize/geometry.md.txt#best-practices)
+- [Additional optimization techniques](https://developer.android.com/games/optimize/geometry.md.txt#best-practices)
 
 ## Triangle and polygon usage
 
@@ -64,21 +65,16 @@ triangles you use the more devices the game can be run on without a powerful
 GPU.
 
 The following image shows that you can maintain quality with fewer triangles:
-
-![The object on the left has 584 triangles, while the object on the right has 704.](https://developer.android.com/static/images/games/triangle-comparison.png)
-
-**Figure 2.** Comparison of two objects with different triangle counts that look
-the same in shaded mode. In the object on the left, edges were removed that
-don't contribute to the silhouette.
+![The object on the left has 584 triangles, while the object on the right has 704.](https://developer.android.com/static/images/games/triangle-comparison.png) **Figure 2.** Comparison of two objects with different triangle counts that look the same in shaded mode. In the object on the left, edges were removed that don't contribute to the silhouette.
 
 On mobile platforms, a common maximum number of vertices for an individual mesh
 is 65,535. To ensure maximum compatibility you must stay below this number.
 
 The reason for this limit is that all GPUs only guarantee support for 16-bit
-indices, which can represent a range from 0 to 65,535 vertices. Most, but not all,
-modern GPUs support 32-bit indices, that represent a range from 0 to 4,294,967,295
-vertices. If you exceed the supported range when you use 16-bit indices it
-results in missing or incorrectly rendered geometry.
+indices, which can represent a range from 0 to 65,535 vertices. Most, but not
+all, modern GPUs support 32-bit indices, that represent a range from 0 to
+4,294,967,295 vertices. If you exceed the supported range when you use 16-bit
+indices it results in missing or incorrectly rendered geometry.
 
 Always view and test the game on any devices you intend to release on instead of
 a PC monitor. Some models with a high level of detail might not render correctly
@@ -88,11 +84,7 @@ We recommend using more triangles on foreground objects and fewer on
 background objects. This is more beneficial for games with a static camera point
 of view (POV). The following example shows an appropriate use of detail on
 different objects.
-
-![Details in foreground objects are created with triangles. Background details are baked into flat surfaces.](https://developer.android.com/static/images/games/foreground-and-background.png)
-
-**Figure 3.** This example shows the high level of detail on foreground objects
-compared to background objects.
+![Details in foreground objects are created with triangles. Background details are baked into flat surfaces.](https://developer.android.com/static/images/games/foreground-and-background.png) **Figure 3.** This example shows the high level of detail on foreground objects compared to background objects.
 
 The maximum number of triangles you should use for a model varies based on the
 device and content. If there are more objects on the screen, use fewer triangles
@@ -223,11 +215,7 @@ placed further away in the scene.
 We recommend that you use LOD whenever possible. Focus on the silhouette of the
 object. It's best to focus on flat areas to target for vertex reduction. The
 following image shows use of LOD, applied to the robot model.
-
-![On the left, there's the robot with the most detail and largest number of triangles. To the right, the robot is further away, has less detail, and uses fewer triangles.](https://developer.android.com/static/images/games/vertices-at-distance.png)
-
-**Figure 12.** Comparison of the number of vertices used as the LOD
-changes.
+![On the left, there's the robot with the most detail and largest number of triangles. To the right, the robot is further away, has less detail, and uses fewer triangles.](https://developer.android.com/static/images/games/vertices-at-distance.png) **Figure 12.** Comparison of the number of vertices used as the LOD changes.
 
 In Figure 12, it's hard to see the difference between the same object that
 consists of 200 triangles or 2,000 triangles at a distance. An object with more
@@ -284,9 +272,9 @@ There are two ways to create LOD meshes: manually and automatically.
 - LOD meshes can be created automatically.
   - You can use a modifier inside a 3D package such as ProOptimizer within 3ds Max or Generate LOD Meshes within Maya.
   - You can use LOD generation software such as Simplygon or InstaLOD.
-  - Some game engines have an automatic LOD generation feature that allows you to create and apply LOD meshes.
+  - Some game engines have an automatic LOD generation feature that lets you create and apply LOD meshes.
 
-## Best practices
+## Additional optimization techniques
 
 There are additional techniques to reduce the resources required for your game
 that also maintain the graphical fidelity.
@@ -297,10 +285,7 @@ Use smoothing groups or custom vertex normals to define the hardness of an edge
 and alter the look of a model. A smoothing group helps create better shading on
 low poly art direction. A smoothing group also affects the UV islands splitting
 and quality of normal maps when you bake.
-
-![An example of a smoothing group. On the left, the robot has a smoothing group applied.](https://developer.android.com/static/images/games/smoothing-group.png)
-
-**Figure 17.** Comparison of a model with and without a smoothing group.
+![An example of a smoothing group. On the left, the robot has a smoothing group applied.](https://developer.android.com/static/images/games/smoothing-group.png) **Figure 17.** Comparison of a model with and without a smoothing group.
 
 If you implement a smoothing group on a 3D model, it must be exported from the
 3D software and imported into the engine.
