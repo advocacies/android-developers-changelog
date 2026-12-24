@@ -13880,8 +13880,8 @@
     },
     "studio/nightly.md": {
       "original_url": "https://developer.android.com/studio/nightly",
-      "hash": "1f31998f955245c5991e7d1dcd80782f0957935a98c24cfd9b98f0bca3f2182a",
-      "last_updated": "2026-12-23T20:27:22.279324",
+      "hash": "006d37f60190c641606e2c814422ef8cf2cfeadba42644f8bace9fef3f42ce36",
+      "last_updated": "2026-12-24T20:30:58.689102",
       "fetch_method": "md.txt"
     },
     "develop/xr/jetpack-xr-sdk/arcore/hands.md": {
@@ -28142,8 +28142,8 @@
     },
     "tools/agents/android-skills/browse.md": {
       "original_url": "https://developer.android.com/tools/agents/android-skills/browse",
-      "hash": "c264097a290caf443740cf27c5be8d625d3a5103a8038e789fe83f052f223c80",
-      "last_updated": "2026-12-21T22:23:42.397847",
+      "hash": "2a6742bca2af66521fbd9bbf10c111f9c986bbc6602e2a3db0296b914115eaac",
+      "last_updated": "2026-12-24T20:29:29.526030",
       "fetch_method": "md.txt"
     },
     "blog/authors/adarsh-fernando.md": {
@@ -37538,8 +37538,8 @@
     },
     "topic/performance/memory/bitmaps.md": {
       "original_url": "https://developer.android.com/topic/performance/memory/bitmaps",
-      "hash": "8a71c71a5225ed6c7c66e100b2d5fe4bd027d75f3310c821ca2d7bfa646ad3ae",
-      "last_updated": "2026-11-25T23:33:18.727328",
+      "hash": "6a2fd1e71a232e5b5f577b1b4fdc7fc93b0ff1b907bf27fb6c91f39513fc8c55",
+      "last_updated": "2026-12-24T20:31:46.438400",
       "fetch_method": "md.txt"
     },
     "develop/ui/views/layout/webapps/trace-webview.md": {
@@ -38090,8 +38090,8 @@
     },
     "training/cars/apps/library/customization.md": {
       "original_url": "https://developer.android.com/training/cars/apps/library/customization",
-      "hash": "40a90f6c05795efe8493a60fb741bb6afa81850b261930934eff7c377b6b0238",
-      "last_updated": "2026-12-12T07:29:04.090355",
+      "hash": "6748a675b5d9f595157b2307e060276c751333668c81a1dedbf28b0e84752918",
+      "last_updated": "2026-12-24T20:31:36.440803",
       "fetch_method": "md.txt"
     },
     "agents/skills/profilers/android-profiler/workflows/recording/references/perfetto.md": {
@@ -38419,5 +38419,5 @@
       "fetch_method": "md.txt"
     }
   },
-  "last_updated": "2026-12-23T20:28:02.498585"
+  "last_updated": "2026-12-24T20:31:55.388847"
 }
