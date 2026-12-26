@@ -290,8 +290,8 @@
     },
     "develop/ui/compose/quick-guides/content/create-card-as-container.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/create-card-as-container",
-      "hash": "36ccfa88178354c2fbc6e8e352d846698cc4868d3d3d829d219d9457942085c2",
-      "last_updated": "2026-12-21T22:20:54.565900",
+      "hash": "96ef2d620830f46dd574525b12f93111ef0b6f13417932e07cebe55a9f98c670",
+      "last_updated": "2026-12-26T19:16:35.321537",
       "fetch_method": "md.txt"
     },
     "studio/profile/record-java-kotlin-allocations.md": {
@@ -1604,8 +1604,8 @@
     },
     "develop/ui/compose/quick-guides/content/display-paging-list.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/display-paging-list",
-      "hash": "7f4df115006e1e2c80bb097d9df9bf5c55fa8f844fee5e0ad4210913b0965256",
-      "last_updated": "2026-12-23T20:24:30.090194",
+      "hash": "9030f6adbabd12df08e682a1c0e8961a6785f6e508c11930ec44ba66277dc0fd",
+      "last_updated": "2026-12-26T19:18:13.562621",
       "fetch_method": "md.txt"
     },
     "guide/topics/connectivity/cross-device-sdk/device-discovery.md": {
@@ -1736,8 +1736,8 @@
     },
     "develop/ui/compose/quick-guides/content/create-chip.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/create-chip",
-      "hash": "b90134c3d6b8bbc798cfee775e1a8044dac744d8128257bc76f3e29c9cf7c556",
-      "last_updated": "2026-12-21T22:19:17.011567",
+      "hash": "3d15bb1fb6a2f978fd1203b7047a947f05622c5832b4601be46ce653242c8c16",
+      "last_updated": "2026-12-26T19:15:07.181211",
       "fetch_method": "md.txt"
     },
     "studio/releases/fixed-bugs/studio/2025.1.3.md": {
@@ -4406,8 +4406,8 @@
     },
     "develop/ui/compose/quick-guides/content/create-bottom-sheet.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/create-bottom-sheet",
-      "hash": "87936753505d702d182873a22d05f4a93e7bbc322b96496748180880e11a0d41",
-      "last_updated": "2026-12-19T19:04:26.333829",
+      "hash": "2af88b577338d0fae59603f1d76a7d11e507eb983fbc431eb7041858eaae45d1",
+      "last_updated": "2026-12-26T19:20:12.985373",
       "fetch_method": "md.txt"
     },
     "privacy-and-security/risks/content-resolver.md": {
@@ -7238,8 +7238,8 @@
     },
     "develop/ui/compose/quick-guides/content/create-button.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/create-button",
-      "hash": "cad12c5929e90278420d20e696475633d03e6608ec2be7561467c5cec39795f5",
-      "last_updated": "2026-12-22T20:43:03.926298",
+      "hash": "7d5ef592b5bcadc25108d302bd3576f2749885108b12d00c662e484b606f61e1",
+      "last_updated": "2026-12-26T19:19:21.254467",
       "fetch_method": "md.txt"
     },
     "develop/connectivity/wifi/wifi-save-network-passpoint-config.md": {
@@ -10130,8 +10130,8 @@
     },
     "develop/ui/compose/quick-guides/content/create-navigation-drawer.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/create-navigation-drawer",
-      "hash": "56d5149741ae65b8cc3f0acba70efe6f44704715f322c9277b4c3071eeed4f24",
-      "last_updated": "2026-12-19T19:01:24.539463",
+      "hash": "96b7cdea2b1c10b30c268925c1006db59b72182bf067efd838951be24442d1b8",
+      "last_updated": "2026-12-26T19:17:10.170162",
       "fetch_method": "md.txt"
     },
     "work/device-management-policy.md": {
@@ -10766,8 +10766,8 @@
     },
     "develop/ui/compose/quick-guides/content/display-top-app-bar.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/display-top-app-bar",
-      "hash": "f52ff391ddf91cbaab9627bfaaede9199853df457541cfb3813c6901a3950b52",
-      "last_updated": "2026-12-20T19:02:46.958243",
+      "hash": "257939c6d8918418ba0decca839f7a39b6a568df93411ddae08dffd22e235c60",
+      "last_updated": "2026-12-26T19:19:00.658216",
       "fetch_method": "md.txt"
     },
     "guide/topics/androidgo.md": {
@@ -16496,8 +16496,8 @@
     },
     "develop/ui/compose/quick-guides/content/display-app-bar.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/display-app-bar",
-      "hash": "7608dc3654d9973daefdd02ef86ba9e71b48448670b96173fdbce026f7bc3f52",
-      "last_updated": "2026-12-25T20:27:06.001388",
+      "hash": "45df9b3d052ed527b94523d166ea086c7e9d15b7540781796d77db14a1e7844b",
+      "last_updated": "2026-12-26T19:21:33.718420",
       "fetch_method": "md.txt"
     },
     "training/package-visibility.md": {
@@ -20378,8 +20378,8 @@
     },
     "develop/ui/compose/quick-guides/content/create-snackbar-notification.md": {
       "original_url": "https://developer.android.com/develop/ui/compose/quick-guides/content/create-snackbar-notification",
-      "hash": "b66d542ee471f51bd5e0215a68cd785bdfd4b51df9cab13bc243ad6af17c9bb1",
-      "last_updated": "2026-12-23T20:27:22.025347",
+      "hash": "1845d3cad034d030066efc2cf74a6b9139030a8162863aa473f1a6be734dd623",
+      "last_updated": "2026-12-26T19:20:49.158210",
       "fetch_method": "md.txt"
     },
     "identity/sign-in/credential-manager-siwg.md": {
@@ -37538,8 +37538,8 @@
     },
     "topic/performance/memory/bitmaps.md": {
       "original_url": "https://developer.android.com/topic/performance/memory/bitmaps",
-      "hash": "6a2fd1e71a232e5b5f577b1b4fdc7fc93b0ff1b907bf27fb6c91f39513fc8c55",
-      "last_updated": "2026-12-24T20:31:46.438400",
+      "hash": "539e37295a267145f5e76bc1f6694afeec837d0b3fd2098e2bbac634c6ce8609",
+      "last_updated": "2026-12-26T19:21:49.279156",
       "fetch_method": "md.txt"
     },
     "develop/ui/views/layout/webapps/trace-webview.md": {
@@ -38437,5 +38437,5 @@
       "fetch_method": "md.txt"
     }
   },
-  "last_updated": "2026-12-25T20:27:16.136874"
+  "last_updated": "2026-12-26T19:21:50.887760"
 }
