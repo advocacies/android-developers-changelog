@@ -7286,8 +7286,8 @@
     },
     "media/grow/spatial-audio.md": {
       "original_url": "https://developer.android.com/media/grow/spatial-audio",
-      "hash": "edf9e5d1dcc99112f917dd91c3a27d45a8c33ac086ae921bdec22f0e442b2926",
-      "last_updated": "2026-11-19T22:37:19.398696",
+      "hash": "b206cd9f63ac7fd455ccf046b3a1c8fd534d30b7ebd5cd79fe08d2d053ae202d",
+      "last_updated": "2026-12-31T21:15:33.325389",
       "fetch_method": "md.txt"
     },
     "training/app-links/add-applinks.md": {
@@ -13880,8 +13880,8 @@
     },
     "studio/nightly.md": {
       "original_url": "https://developer.android.com/studio/nightly",
-      "hash": "ad67605ccce2cf2a6f88f9a72f028303acc8888158c02268da1bf13aff1c7dd7",
-      "last_updated": "2026-12-30T23:53:33.726782",
+      "hash": "926a2c42b11dad436be447d695fe684c2127ce98b44ff10713faed6a5bab66d3",
+      "last_updated": "2026-12-31T21:15:50.447053",
       "fetch_method": "md.txt"
     },
     "develop/xr/jetpack-xr-sdk/arcore/hands.md": {
@@ -14762,8 +14762,8 @@
     },
     "media/grow/good-better-best.md": {
       "original_url": "https://developer.android.com/media/grow/good-better-best",
-      "hash": "c1db10bd7624cce2046816037df1a37b7fdbb0a45545d34b1d1257bec1b42ea4",
-      "last_updated": "2026-11-13T21:08:26.103363",
+      "hash": "2cdf97cfcad9012fac44adc9f3569b9427266dd7fd87a646a35eb3f4cb8b7a16",
+      "last_updated": "2026-12-31T21:10:46.258195",
       "fetch_method": "md.txt"
     },
     "develop/ui/compose/animation/resources.md": {
@@ -29714,8 +29714,8 @@
     },
     "design/ui/cars/guides/components/minimized-control-panel/minimized-control-panel.md": {
       "original_url": "https://developer.android.com/design/ui/cars/guides/components/minimized-control-panel/minimized-control-panel",
-      "hash": "6ec28b96492cf586b388ff627e48ccd9b1bfb55f005f7ef98ae9ace1a7d9e0fb",
-      "last_updated": "2026-12-12T07:25:28.185564",
+      "hash": "4a2fd6daa5024e2aed07cdd63483cae031803ed2296a203c9a762b0b0677d889",
+      "last_updated": "2026-12-31T21:13:55.135145",
       "fetch_method": "md.txt"
     },
     "android-performance-analyzer.md": {
@@ -30926,8 +30926,8 @@
     },
     "develop/ui/views/layout/webapps/optimize-webview-startup.md": {
       "original_url": "https://developer.android.com/develop/ui/views/layout/webapps/optimize-webview-startup",
-      "hash": "82f227928b96672780f75e13a5d90f44d970a93ab88c17f1c8cb578e68536507",
-      "last_updated": "2026-12-02T12:47:56.088845",
+      "hash": "cf633f4906ad7bfcd0137c1c8a6266404a5712fdb2caf33ef4b08a560775df67",
+      "last_updated": "2026-12-31T21:08:58.956548",
       "fetch_method": "md.txt"
     },
     "training/wearables/get-started/debug-wifi.md": {
@@ -34208,8 +34208,8 @@
     },
     "develop/adaptive-apps/guides/googlebook/overview.md": {
       "original_url": "https://developer.android.com/develop/adaptive-apps/guides/googlebook/overview",
-      "hash": "75eaec4e01fc6ed0fb57f0a78a790a2a2a8aae14260f2b8264fd694a964dfede",
-      "last_updated": "2026-10-03T18:30:43.253975",
+      "hash": "138cf4e95d261db63e079b567d814b737036353fb8a75934f908833bbe14de71",
+      "last_updated": "2026-12-31T21:11:02.342729",
       "fetch_method": "md.txt"
     },
     "about/versions/17/qpr3/feedback.md": {
@@ -38465,7 +38465,13 @@
       "hash": "ffe709a32c3939656e5ea2eeafcd9ec47ea98451384959e562532150f0e9c027",
       "last_updated": "2026-12-29T21:47:01.675747",
       "fetch_method": "md.txt"
+    },
+    "develop/adaptive-apps/guides/googlebook/spatial-audio.md": {
+      "original_url": "https://developer.android.com/develop/adaptive-apps/guides/googlebook/spatial-audio",
+      "hash": "ccf3854a08adff78b421e78d930c0f9ceb748c91118efdc8845e2cb80b8d5878",
+      "last_updated": "2026-12-31T21:16:40.985430",
+      "fetch_method": "md.txt"
     }
   },
-  "last_updated": "2026-12-30T23:54:30.682739"
+  "last_updated": "2026-12-31T21:16:43.581896"
 }
